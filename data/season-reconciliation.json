@@ -1,41 +1,41 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T09:05:54+09:00",
+  "generated_at": "2026-12-01T16:00:36+09:00",
   "scope": "時価総額80億円以上1000億円未満。JPX決算予定日2026年10月〜11月。時価総額は現時点値であり過去再現ではない",
   "coverage": {
-    "frozen_snapshots": 24,
+    "frozen_snapshots": 4,
     "invalid_snapshots": 0,
-    "outcome_keys": 1493,
-    "matched": 21,
+    "outcome_keys": 1496,
+    "matched": 4,
     "pending_past_events": 0,
-    "eligible_season": 24,
-    "elapsed_events": 21,
-    "progress_fraction": 0.875
+    "eligible_season": 4,
+    "elapsed_events": 4,
+    "progress_fraction": 1.0
   },
   "overall": {
-    "n": 21,
-    "up": 3,
-    "down": 18,
-    "up_rate": 0.1429,
-    "mean_pct": -6.443
+    "n": 4,
+    "up": 0,
+    "down": 4,
+    "up_rate": 0.0,
+    "mean_pct": -4.095
   },
   "checks": [
     {
       "factor": "volume_ratio_5_20",
       "threshold": 1.5,
       "high": {
-        "n": 5,
-        "up": 1,
-        "down": 4,
-        "up_rate": 0.2,
-        "mean_pct": -9.01
+        "n": 1,
+        "up": 0,
+        "down": 1,
+        "up_rate": 0.0,
+        "mean_pct": -2.15
       },
       "low": {
-        "n": 16,
-        "up": 2,
-        "down": 14,
-        "up_rate": 0.125,
-        "mean_pct": -5.641
+        "n": 3,
+        "up": 0,
+        "down": 3,
+        "up_rate": 0.0,
+        "mean_pct": -4.743
       },
       "exploratory_sample_ready": false
     },
@@ -43,18 +43,18 @@
       "factor": "return_5d_pct",
       "threshold": 0,
       "high": {
-        "n": 6,
+        "n": 3,
         "up": 0,
-        "down": 6,
+        "down": 3,
         "up_rate": 0.0,
-        "mean_pct": -9.075
+        "mean_pct": -4.743
       },
       "low": {
-        "n": 15,
-        "up": 3,
-        "down": 12,
-        "up_rate": 0.2,
-        "mean_pct": -5.39
+        "n": 1,
+        "up": 0,
+        "down": 1,
+        "up_rate": 0.0,
+        "mean_pct": -2.15
       },
       "exploratory_sample_ready": false
     }
@@ -81,286 +81,6 @@
   "invalid_snapshots": [],
   "matched": [
     {
-      "code": "2334",
-      "name": "イオレ",
-      "earnings_date": "2026-11-13",
-      "captured_at": "2026-10-23T21:48:16+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 2.1785,
-        "return_5d_pct": -13.074
-      },
-      "next_session_date": "2026-11-16",
-      "next_close_pct": -5.13,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "6036",
-      "name": "ＫｅｅＰｅｒ技研",
-      "earnings_date": "2026-11-13",
-      "captured_at": "2026-11-11T22:14:44+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.7702,
-        "return_5d_pct": 1.217
-      },
-      "next_session_date": "2026-11-16",
-      "next_close_pct": -0.39,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "2158",
-      "name": "ＦＲＯＮＴＥＯ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 2.5775,
-        "return_5d_pct": 4.085
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -10.24,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "3905",
-      "name": "データセクション",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.6939,
-        "return_5d_pct": 46.88
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -26.67,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "3983",
-      "name": "オロ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.8115,
-        "return_5d_pct": -3.338
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -4.97,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "4031",
-      "name": "片倉コープアグリ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.4661,
-        "return_5d_pct": 0.0
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -7.09,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "4346",
-      "name": "ＮＥＸＹＺ．Ｇｒｏｕｐ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.2679,
-        "return_5d_pct": -2.013
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": 2.02,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "4376",
-      "name": "くふうカンパニーホールディングス",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.8756,
-        "return_5d_pct": -1.667
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -4.95,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "4393",
-      "name": "バンク・オブ・イノベーション",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.8355,
-        "return_5d_pct": -2.388
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -11.86,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "4651",
-      "name": "サニックスホールディングス",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.8671,
-        "return_5d_pct": -0.433
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -8.55,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "6039",
-      "name": "日本動物高度医療センター",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.7526,
-        "return_5d_pct": -2.871
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -4.66,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "6176",
-      "name": "ブランジスタ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.6406,
-        "return_5d_pct": -1.747
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -7.35,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "6561",
-      "name": "ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.2981,
-        "return_5d_pct": -2.586
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -2.66,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "6571",
-      "name": "キュービーネットホールディングス",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.7455,
-        "return_5d_pct": -0.393
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": 0.32,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "7033",
-      "name": "マネジメントソリューションズ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.7217,
-        "return_5d_pct": 0.237
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -4.43,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "7047",
-      "name": "ポート",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.2226,
-        "return_5d_pct": -8.68
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -25.49,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "7256",
-      "name": "河西工業",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.5019,
-        "return_5d_pct": -1.882
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -4.58,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "7273",
-      "name": "イクヨ",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 2.0855,
-        "return_5d_pct": -12.998
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": 1.94,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "7781",
-      "name": "平山ホールディングス",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.4607,
-        "return_5d_pct": -2.422
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -2.4,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
-      "code": "8737",
-      "name": "あかつき本社",
-      "earnings_date": "2026-11-16",
-      "captured_at": "2026-10-26T23:51:49+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.3553,
-        "return_5d_pct": -2.787
-      },
-      "next_session_date": "2026-11-17",
-      "next_close_pct": -2.53,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx"
-    },
-    {
       "code": "2590",
       "name": "ダイドーグループホールディングス",
       "earnings_date": "2026-11-26",
@@ -371,6 +91,48 @@
       },
       "next_session_date": "2026-11-27",
       "next_close_pct": -5.63,
+      "ohlc_complete": true,
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+    },
+    {
+      "code": "3031",
+      "name": "ラクーンホールディングス",
+      "earnings_date": "2026-11-30",
+      "captured_at": "2026-11-09T22:19:06+09:00",
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.6685,
+        "return_5d_pct": 1.926
+      },
+      "next_session_date": "2026-12-01",
+      "next_close_pct": -8.31,
+      "ohlc_complete": true,
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+    },
+    {
+      "code": "3329",
+      "name": "東和フードサービス",
+      "earnings_date": "2026-11-30",
+      "captured_at": "2026-11-09T22:19:06+09:00",
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.4396,
+        "return_5d_pct": 1.589
+      },
+      "next_session_date": "2026-12-01",
+      "next_close_pct": -0.29,
+      "ohlc_complete": true,
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+    },
+    {
+      "code": "4369",
+      "name": "トリケミカル研究所",
+      "earnings_date": "2026-11-30",
+      "captured_at": "2026-11-09T22:19:06+09:00",
+      "pre_event_factors": {
+        "volume_ratio_5_20": 1.526,
+        "return_5d_pct": -16.678
+      },
+      "next_session_date": "2026-12-01",
+      "next_close_pct": -2.15,
       "ohlc_complete": true,
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
     }

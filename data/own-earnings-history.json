@@ -1,48 +1,58 @@
 {
-  "schema": 4,
-  "updated_at": "2026-11-28T10:30:17+09:00",
+  "schema": 1,
+  "updated_at": "2026-12-01T15:09:49+09:00",
+  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
   "coverage": {
     "candidates": 20,
-    "with_history": 12,
-    "events": 21,
-    "new_events": 0
+    "with_history": 11,
+    "events": 20
   },
-  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
     {
-      "code": "4369",
-      "name": "トリケミカル研究所",
+      "code": "3491",
+      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "3854",
+      "name": "アイル",
       "events": [
         {
-          "event_date": "2026-08-31",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4369/140120131121062929",
-          "headline": "平成26年1月期第3四半期決算短信〔日本基準〕(非連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-08-28",
-          "baseline_close": 3135.0,
-          "next_session_date": "2026-09-01",
-          "next_close_pct": -1.91,
-          "after_3d_pct": -5.45,
-          "after_5d_pct": 0.64,
+          "event_date": "2026-09-07",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QbEluclRxUlN6UGRtQVVhNjE0T213akNVeE8tZnhQcjMxSDVXbU9id2NCYVNURmQ2TlZDYUY0cUVZY0Zkd3c1Z29hSGlHUXI0UUlpaTQ4TEEwZ2E5cWp6bEpmZUFpX3F4Ync?oc=5",
+          "headline": "アイル[3854]：2026年７月期 決算短信〔日本基準〕（連結） 2026年9月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-04",
+          "baseline_close": 2441.0,
+          "next_session_date": "2026-09-08",
+          "next_close_pct": -11.14,
+          "after_3d_pct": -12.78,
+          "after_5d_pct": -11.96,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/4369/ir: HTTP 403",
-        "https://irbank.net/4369: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "1436",
-      "name": "グリーンエナジー＆カンパニー",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/1436/ir: HTTP 403",
-        "https://irbank.net/1436: HTTP 403"
+      "code": "5971",
+      "name": "共和工業所",
+      "events": [
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrX2ZWMDRRTjZsNEM1SGpxWDFUUTNVbGw1cmtRQUk2YmJrWWNDX0o2Z0t3RlpEWFJadTlvUXltblZRSWNhMFBFejNoQnpLMHpPam1Mdm5wWmNaX1BZZ2ZvLXFzODNQNnIxeEE?oc=5",
+          "headline": "共和工業所[5971]：2027年4月期 第1四半期決算短信〔日本基準〕（連結） 2026年9月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 8700.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": -3.33,
+          "after_3d_pct": -0.46,
+          "after_5d_pct": -0.57,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2910",
@@ -118,107 +128,13 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2910/ir: HTTP 403",
-        "https://irbank.net/2910: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2751",
       "name": "テンポスホールディングス",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/2751/ir: HTTP 403",
-        "https://irbank.net/2751: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "5971",
-      "name": "共和工業所",
-      "events": [
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrX2ZWMDRRTjZsNEM1SGpxWDFUUTNVbGw1cmtRQUk2YmJrWWNDX0o2Z0t3RlpEWFJadTlvUXltblZRSWNhMFBFejNoQnpLMHpPam1Mdm5wWmNaX1BZZ2ZvLXFzODNQNnIxeEE?oc=5",
-          "headline": "共和工業所[5971]：2027年4月期 第1四半期決算短信〔日本基準〕（連結） 2026年9月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 8700.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": -3.33,
-          "after_3d_pct": -0.46,
-          "after_5d_pct": -0.57,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/5971/ir: HTTP 403",
-        "https://irbank.net/5971: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3031",
-      "name": "ラクーンホールディングス",
-      "events": [
-        {
-          "event_date": "2026-08-31",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/3031/140120131120062560",
-          "headline": "平成26年4月期第2四半期決算短信〔日本基準〕(連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-08-28",
-          "baseline_close": 655.0,
-          "next_session_date": "2026-09-01",
-          "next_close_pct": 5.65,
-          "after_3d_pct": 3.05,
-          "after_5d_pct": 2.29,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-11",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BcFZzU3ZRem9kaFJ1dWV6YVVuR19XQlRLWVhmNzFXOUdJaE8zVmhSTmRtM3JWak5BeE1HcS16c1NrLTM4czMyeUF0Ym1mYnJFR3d0dDhWeVBWcTN4ZGZabi1fblVMS2U4MlE?oc=5",
-          "headline": "ラクーンホールディングス[3031]：2026年４月期決算短信〔日本基準〕(連結) 2026年6月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-06-10",
-          "baseline_close": 639.0,
-          "next_session_date": "2026-06-12",
-          "next_close_pct": -11.11,
-          "after_3d_pct": -10.64,
-          "after_5d_pct": -10.8,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/3031/ir: HTTP 403",
-        "https://irbank.net/3031: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3854",
-      "name": "アイル",
-      "events": [
-        {
-          "event_date": "2026-09-07",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QbEluclRxUlN6UGRtQVVhNjE0T213akNVeE8tZnhQcjMxSDVXbU9id2NCYVNURmQ2TlZDYUY0cUVZY0Zkd3c1Z29hSGlHUXI0UUlpaTQ4TEEwZ2E5cWp6bEpmZUFpX3F4Ync?oc=5",
-          "headline": "アイル[3854]：2026年７月期 決算短信〔日本基準〕（連結） 2026年9月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-04",
-          "baseline_close": 2441.0,
-          "next_session_date": "2026-09-08",
-          "next_close_pct": -11.14,
-          "after_3d_pct": -12.78,
-          "after_5d_pct": -11.96,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/3854/ir: HTTP 403",
-        "https://irbank.net/3854: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "6387",
@@ -238,31 +154,13 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/6387/ir: HTTP 403",
-        "https://irbank.net/6387: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "3180",
-      "name": "ビューティガレージ",
+      "code": "1436",
+      "name": "グリーンエナジー＆カンパニー",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3180/ir: HTTP 403",
-        "https://irbank.net/3180: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3491",
-      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3491/ir: HTTP 403",
-        "https://irbank.net/3491: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "1873",
@@ -309,11 +207,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/1873/ir: HTTP 403",
-        "https://irbank.net/1873: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "6040",
@@ -360,21 +254,19 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/6040/ir: HTTP 403",
-        "https://irbank.net/6040: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "3180",
+      "name": "ビューティガレージ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "7678",
       "name": "あさくま",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/7678/ir: HTTP 403",
-        "https://irbank.net/7678: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "5132",
@@ -394,36 +286,39 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/5132/ir: HTTP 403",
-        "https://irbank.net/5132: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "3329",
-      "name": "東和フードサービス",
+      "code": "9692",
+      "name": "シーイーシー",
       "events": [
         {
-          "event_date": "2026-11-02",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/3329/140120131128065923",
-          "headline": "平成26年4月期第2四半期決算短信〔日本基準〕(非連結)（15:25）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-10-30",
-          "baseline_close": 2077.0,
-          "next_session_date": "2026-11-04",
-          "next_close_pct": 1.01,
-          "after_3d_pct": 1.11,
-          "after_5d_pct": 1.4,
+          "event_date": "2026-09-10",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uQm1OMC1RMEVBOS02Umt4VHoyOWdPTldHNDlYbzRTeWd0OUNPcUFMOVk3ckFOdHR2WFhLOXY1NmpMVkNJWXdCeTAtb25NQ25tME1XOTQ1RHFGemdvaG9XNkY5TmtQQjFlNlE?oc=5",
+          "headline": "シーイーシー[9692]：2027年１月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年9月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 2276.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": -7.47,
+          "after_3d_pct": -3.95,
+          "after_5d_pct": -1.76,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3329/ir: HTTP 403",
-        "https://irbank.net/3329: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "9632",
+      "name": "スバル興業",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "2217",
+      "name": "モロゾフ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "3662",
@@ -444,11 +339,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3662/ir: HTTP 403",
-        "https://irbank.net/3662: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7856",
@@ -466,43 +357,54 @@
           "after_3d_pct": 6.34,
           "after_5d_pct": 7.29,
           "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-12-08",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yamVvNV9jaEw4Y29BeTVNLXg2VVQybl82UFEwYWNPY3piOVAtNXJGZTRMUnRySEZndWFwdFZkcHBEMHFwMnljQXpGZGxKS056TVJkUnhBT2pTeDNxakkxQTREc3ZBTlU0Ymc?oc=5",
+          "headline": "萩原工業[7856]：2025年10月期 決算短信〔日本基準〕（連結） 2025年12月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2025-12-05",
+          "baseline_close": 1606.0,
+          "next_session_date": "2025-12-09",
+          "next_close_pct": 5.54,
+          "after_3d_pct": 2.05,
+          "after_5d_pct": 3.74,
+          "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7856/ir: HTTP 403",
-        "https://irbank.net/7856: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7777",
       "name": "スリー・ディー・マトリックス",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/7777/ir: HTTP 403",
-        "https://irbank.net/7777: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "4238",
       "name": "ミライアル",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/4238/ir: HTTP 403",
-        "https://irbank.net/4238: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "2217",
-      "name": "モロゾフ",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/2217/ir: HTTP 403",
-        "https://irbank.net/2217: HTTP 403"
+      "code": "2929",
+      "name": "ファーマフーズ",
+      "events": [
+        {
+          "event_date": "2026-09-11",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BV1NpMEJ3cWxrZElUR0ctQXl0TmtWUTVPam5xM0VFSGt2M0YxSDV6T094ekptb1NzbHpiZmdfMVU4T3hWd1NwY09wLUlLTUpUbmpVRWVpUW5aLWlZeHFwZlpWV2trMlJNWnc?oc=5",
+          "headline": "ファーマフーズ[2929]：2026年７月期 決算短信〔日本基準〕（連結） 2026年9月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-10",
+          "baseline_close": 622.0,
+          "next_session_date": "2026-09-14",
+          "next_close_pct": 11.09,
+          "after_3d_pct": 19.29,
+          "after_5d_pct": 17.36,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     }
   ]
 }

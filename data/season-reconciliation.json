@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T16:00:36+09:00",
+  "generated_at": "2026-12-02T22:58:01+09:00",
   "scope": "時価総額80億円以上1000億円未満。JPX決算予定日2026年10月〜11月。時価総額は現時点値であり過去再現ではない",
   "coverage": {
     "frozen_snapshots": 4,
@@ -14,10 +14,10 @@
   },
   "overall": {
     "n": 4,
-    "up": 0,
-    "down": 4,
-    "up_rate": 0.0,
-    "mean_pct": -4.095
+    "up": 1,
+    "down": 3,
+    "up_rate": 0.25,
+    "mean_pct": -4.65
   },
   "checks": [
     {
@@ -28,14 +28,14 @@
         "up": 0,
         "down": 1,
         "up_rate": 0.0,
-        "mean_pct": -2.15
+        "mean_pct": -5.06
       },
       "low": {
         "n": 3,
-        "up": 0,
-        "down": 3,
-        "up_rate": 0.0,
-        "mean_pct": -4.743
+        "up": 1,
+        "down": 2,
+        "up_rate": 0.3333,
+        "mean_pct": -4.513
       },
       "exploratory_sample_ready": false
     },
@@ -44,17 +44,17 @@
       "threshold": 0,
       "high": {
         "n": 3,
-        "up": 0,
-        "down": 3,
-        "up_rate": 0.0,
-        "mean_pct": -4.743
+        "up": 1,
+        "down": 2,
+        "up_rate": 0.3333,
+        "mean_pct": -4.513
       },
       "low": {
         "n": 1,
         "up": 0,
         "down": 1,
         "up_rate": 0.0,
-        "mean_pct": -2.15
+        "mean_pct": -5.06
       },
       "exploratory_sample_ready": false
     }
@@ -104,7 +104,7 @@
         "return_5d_pct": 1.926
       },
       "next_session_date": "2026-12-01",
-      "next_close_pct": -8.31,
+      "next_close_pct": -8.15,
       "ohlc_complete": true,
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
     },
@@ -118,7 +118,7 @@
         "return_5d_pct": 1.589
       },
       "next_session_date": "2026-12-01",
-      "next_close_pct": -0.29,
+      "next_close_pct": 0.24,
       "ohlc_complete": true,
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
     },
@@ -132,7 +132,7 @@
         "return_5d_pct": -16.678
       },
       "next_session_date": "2026-12-01",
-      "next_close_pct": -2.15,
+      "next_close_pct": -5.06,
       "ohlc_complete": true,
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
     }

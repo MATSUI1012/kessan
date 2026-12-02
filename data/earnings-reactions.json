@@ -1,18 +1,13 @@
 {
-  "schema": 2,
-  "description": "TDnet決算短信の掲載日付近の終値反応。開示時刻未確認、決算による因果効果や上昇確率は示さない。",
+  "schema": 1,
+  "description": "決算カレンダー日付付近の終値反応。実際の発表時刻未検証であり、決算による因果効果・上昇確率ではありません。",
   "sources": [
-    "TDnet決算短信開示一覧（掲載日）",
-    "既存の出典付き履歴"
+    "JPX保存済み発表予定日",
+    "Yahoo Finance決算カレンダー日付（取得可能な銘柄のみ）"
   ],
   "event_date_count": 4,
   "with_reactions": 1,
   "records": [
-    {
-      "code": "3491",
-      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-      "reactions": []
-    },
     {
       "code": "2910",
       "name": "ロック・フィールド",
@@ -68,8 +63,8 @@
       ]
     },
     {
-      "code": "3854",
-      "name": "アイル",
+      "code": "3491",
+      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "reactions": []
     },
     {
@@ -103,8 +98,18 @@
       "reactions": []
     },
     {
+      "code": "3854",
+      "name": "アイル",
+      "reactions": []
+    },
+    {
       "code": "3180",
       "name": "ビューティガレージ",
+      "reactions": []
+    },
+    {
+      "code": "7678",
+      "name": "あさくま",
       "reactions": []
     },
     {
@@ -123,13 +128,8 @@
       "reactions": []
     },
     {
-      "code": "2217",
-      "name": "モロゾフ",
-      "reactions": []
-    },
-    {
-      "code": "7678",
-      "name": "あさくま",
+      "code": "4599",
+      "name": "ステムリム",
       "reactions": []
     },
     {
@@ -138,13 +138,13 @@
       "reactions": []
     },
     {
-      "code": "7856",
-      "name": "萩原工業",
+      "code": "7777",
+      "name": "スリー・ディー・マトリックス",
       "reactions": []
     },
     {
-      "code": "7777",
-      "name": "スリー・ディー・マトリックス",
+      "code": "7856",
+      "name": "萩原工業",
       "reactions": []
     },
     {
@@ -153,17 +153,10 @@
       "reactions": []
     },
     {
-      "code": "2929",
-      "name": "ファーマフーズ",
+      "code": "2217",
+      "name": "モロゾフ",
       "reactions": []
     }
   ],
-  "generated_at": "2026-12-01T12:12:00+09:00",
-  "tdnet_days_requested": 152,
-  "tdnet_days_parsed": 0,
-  "tdnet_events_found": 0,
-  "tdnet_scan_diagnostics": {
-    "missing": 152,
-    "parsed": 0
-  }
+  "generated_at": "2026-12-02T19:48:06+09:00"
 }

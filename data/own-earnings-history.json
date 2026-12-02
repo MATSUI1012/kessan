@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T22:16:53+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-02T22:54:24+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
-    "with_history": 19,
-    "events": 98
+    "with_history": 20,
+    "events": 99
   },
   "records": [
     {
@@ -1051,8 +1051,22 @@
     {
       "code": "4599",
       "name": "ステムリム",
-      "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "events": [
+        {
+          "event_date": "2026-09-09",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tazRwcEhmU1JsNGx3TVFacW51TjBmVzMxb0QyWFBVdV9fM0dSSDZ3bURrM1IzQVVhTDlzamdNaG02ZlJCTDBmdjJ5Z29DbVRaaDlzWjRoWHJyYi11QzVMYkhwVWphVm5nVHc?oc=5",
+          "headline": "ステムリム[4599]：2026年７月期 決算短信〔日本基準〕（非連結） 2026年9月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-08",
+          "baseline_close": 330.0,
+          "next_session_date": "2026-09-10",
+          "next_close_pct": -27.58,
+          "after_3d_pct": -44.85,
+          "after_5d_pct": -46.36,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3662",

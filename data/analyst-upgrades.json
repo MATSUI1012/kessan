@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T21:45:28+09:00",
-  "window_start": "2026-10-02",
-  "window_end": "2026-12-02",
+  "updated_at": "2026-12-04T01:57:26+09:00",
+  "window_start": "2026-10-04",
+  "window_end": "2026-12-04",
   "description": "ニュース見出しを用いた暫定検出。原文の格付け変更・コンセンサス時系列を検証したものではない。目標株価の引き上げ単独では加点しない。",
   "records": [
     {
@@ -42,6 +42,15 @@
       "status": "確認できる上方修正記事なし"
     },
     {
+      "code": "9692",
+      "name": "シーイーシー",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
+    {
       "code": "6387",
       "name": "サムコ",
       "events": [],
@@ -62,15 +71,6 @@
     {
       "code": "1873",
       "name": "日本ハウスホールディングス",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
-      "code": "6040",
-      "name": "日本スキー場開発",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -114,8 +114,8 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "9692",
-      "name": "シーイーシー",
+      "code": "9632",
+      "name": "スバル興業",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -123,8 +123,17 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "9632",
-      "name": "スバル興業",
+      "code": "4238",
+      "name": "ミライアル",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
+    {
+      "code": "2217",
+      "name": "モロゾフ",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -150,6 +159,15 @@
       "status": "確認できる上方修正記事なし"
     },
     {
+      "code": "6040",
+      "name": "日本スキー場開発",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
+    {
       "code": "7777",
       "name": "スリー・ディー・マトリックス",
       "events": [],
@@ -161,24 +179,6 @@
     {
       "code": "7856",
       "name": "萩原工業",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
-      "code": "4238",
-      "name": "ミライアル",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
-      "code": "2217",
-      "name": "モロゾフ",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,

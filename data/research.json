@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:36:26+09:00",
+  "generated_at": "2026-12-03T21:54:47+09:00",
   "schema": 1,
   "screening": {
     "days_ahead": 14,
@@ -9,18 +9,136 @@
   },
   "records": [
     {
+      "code": "2910",
+      "name": "ロック・フィールド",
+      "earnings_date": "2026-12-04",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "market_cap_yen": 36779848119,
+      "price_date": "2026-12-03",
+      "close": 1407.0,
+      "turnover_oku": 0.66,
+      "avg_turnover_20_oku": 0.76,
+      "volume_ratio_5_20": 0.57,
+      "return_5d": -0.57,
+      "return_20d": 6.03,
+      "financials": {
+        "revenue_yen": 51299999744,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": {
+        "revenue_mean_yen": 12895000000,
+        "analyst_count": 1,
+        "period": "0q"
+      },
+      "prior_reactions": [
+        {
+          "event_date": "2026-09-03",
+          "after_1d_pct": 2.41,
+          "after_3d_pct": -0.85,
+          "after_5d_pct": -1.77,
+          "eps_estimate": 2.87,
+          "eps_actual": 3.8,
+          "eps_surprise_pct": 32.4,
+          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
+        },
+        {
+          "event_date": "2026-06-10",
+          "after_1d_pct": 0.8,
+          "after_3d_pct": 3.11,
+          "after_5d_pct": 1.04,
+          "eps_estimate": -8.34,
+          "eps_actual": -8.38,
+          "eps_surprise_pct": null,
+          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
+        },
+        {
+          "event_date": "2026-03-06",
+          "after_1d_pct": 1.5,
+          "after_3d_pct": -0.57,
+          "after_5d_pct": -2.99,
+          "eps_estimate": 13.4,
+          "eps_actual": 16.01,
+          "eps_surprise_pct": 19.48,
+          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
+        },
+        {
+          "event_date": "2025-12-05",
+          "after_1d_pct": -2.08,
+          "after_3d_pct": -4.09,
+          "after_5d_pct": -5.1,
+          "eps_estimate": 6.53,
+          "eps_actual": -3.43,
+          "eps_surprise_pct": -152.53,
+          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
+        }
+      ],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/2910.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/2910.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown"
+      ],
+      "news": [
+        {
+          "title": "来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視 - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yX3FqU0ljZnRUX3pjenNyNlhKd2Q1c2FRNHp0d2lic0Z1dGJyQ1JyTkRCUDdGa3NaRVNDMkVHdVpPTFBVUXU1M29zMzRWa1dyZmdWeUlVNXVUMHVPOElSLQ?oc=5",
+          "source": "株探",
+          "published_at": "2026-11-27T17:47+09:00"
+        },
+        {
+          "title": "11月30～12月4日に決算発表を予定している企業リスト - 四季報オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNFh5U1pfZFJmQnpOUXR4aElLbHQ0OGkyel94bUJGeGNJcndZNXhCU21UVTNmTUt4UkpDUkFLeWRuLXhkSWd3OUlNVjVNWGRiOERXeTBjWQ?oc=5",
+          "source": "四季報オンライン",
+          "published_at": "2026-11-29T18:00+09:00"
+        },
+        {
+          "title": "繊維関連企業オーミケンシ、加古川工場跡地売却 27年3月期連結決算に売却益12億4千万円計上へ - 神戸新聞",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93YXF3ejlNZDFmVzN2QWpwRnJhTi0zOVk4SndYSWVDcERjYkNYOGNwVlVuWnNMVjBzUllkTjJxOHBFOFRzaV8wRW54QTlYdElvMGp4d1dVLTF1VUZrS2Q1NGJNLVZuYXgxdDc5OWRB?oc=5",
+          "source": "神戸新聞",
+          "published_at": "2026-12-01T17:13+09:00"
+        },
+        {
+          "title": "但馬銀行、純利益16.4％減 融資先破綻で回収不能額が増加 26年9月中間連結決算|経済ニュース - 神戸新聞",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FWVViX05RNl9yLWo1V2s3blhHLVV0ZlBFdE1COERObjFYTzF5VFdnY1MxOGJ6VjFHdUp2UTRqZV94ZDZtUHd5MjRCaEh4WndzMmt4ZjgySGc5U2tVUXpTQ1ZidWdTeVlCcHctQldR?oc=5",
+          "source": "神戸新聞",
+          "published_at": "2026-11-20T17:00+09:00"
+        }
+      ],
+      "research_priority_score": 3,
+      "signals": [
+        {
+          "label": "20営業日で緩やかな上昇",
+          "points": 1
+        },
+        {
+          "label": "担当アナリスト数を確認できる市場予想あり",
+          "points": 1
+        },
+        {
+          "label": "過去決算のEPS予想超過が確認できる",
+          "points": 1
+        }
+      ],
+      "evidence_count": 4
+    },
+    {
       "code": "3491",
       "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "earnings_date": "2026-12-10",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 56693454165,
-      "price_date": "2026-12-02",
-      "close": 1381.0,
-      "turnover_oku": 2.96,
-      "avg_turnover_20_oku": 8.46,
-      "volume_ratio_5_20": 2.4,
-      "return_5d": 10.04,
-      "return_20d": -1.43,
+      "market_cap_yen": 59074497135,
+      "price_date": "2026-12-03",
+      "close": 1439.0,
+      "turnover_oku": 4.29,
+      "avg_turnover_20_oku": 8.09,
+      "volume_ratio_5_20": 2.25,
+      "return_5d": 7.63,
+      "return_20d": -0.62,
       "financials": {
         "revenue_yen": 291047997440,
         "period_type": "ttm",
@@ -75,14 +193,14 @@
       "name": "共和工業所",
       "earnings_date": "2026-12-07",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 11371420160,
-      "price_date": "2026-12-02",
-      "close": 8860.0,
-      "turnover_oku": 0.19,
+      "market_cap_yen": 11384254720,
+      "price_date": "2026-12-03",
+      "close": 8870.0,
+      "turnover_oku": 0.03,
       "avg_turnover_20_oku": 0.08,
-      "volume_ratio_5_20": 3.64,
-      "return_5d": 3.26,
-      "return_20d": 4.36,
+      "volume_ratio_5_20": 3.05,
+      "return_5d": 3.14,
+      "return_20d": 4.48,
       "financials": {
         "revenue_yen": 10960000000,
         "period_type": "ttm",
@@ -116,92 +234,18 @@
       "evidence_count": 1
     },
     {
-      "code": "2910",
-      "name": "ロック・フィールド",
-      "earnings_date": "2026-12-04",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 37041254289,
-      "price_date": "2026-12-02",
-      "close": 1417.0,
-      "turnover_oku": 0.51,
-      "avg_turnover_20_oku": 0.75,
-      "volume_ratio_5_20": 0.54,
-      "return_5d": 0.5,
-      "return_20d": 6.14,
-      "financials": {
-        "revenue_yen": 51299999744,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": {
-        "revenue_mean_yen": 12895000000,
-        "analyst_count": 1,
-        "period": "0q"
-      },
-      "prior_reactions": [],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/2910.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/2910.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown",
-        "Historical earnings dates or surrounding daily price data unavailable"
-      ],
-      "news": [
-        {
-          "title": "来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視 - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yX3FqU0ljZnRUX3pjenNyNlhKd2Q1c2FRNHp0d2lic0Z1dGJyQ1JyTkRCUDdGa3NaRVNDMkVHdVpPTFBVUXU1M29zMzRWa1dyZmdWeUlVNXVUMHVPOElSLQ?oc=5",
-          "source": "株探",
-          "published_at": "2026-11-27T17:47+09:00"
-        },
-        {
-          "title": "11月30～12月4日に決算発表を予定している企業リスト - 四季報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNFh5U1pfZFJmQnpOUXR4aElLbHQ0OGkyel94bUJGeGNJcndZNXhCU21UVTNmTUt4UkpDUkFLeWRuLXhkSWd3OUlNVjVNWGRiOERXeTBjWQ?oc=5",
-          "source": "四季報オンライン",
-          "published_at": "2026-11-29T18:00+09:00"
-        },
-        {
-          "title": "繊維関連企業オーミケンシ、加古川工場跡地売却 27年3月期連結決算に売却益12億4千万円計上へ - 神戸新聞",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93YXF3ejlNZDFmVzN2QWpwRnJhTi0zOVk4SndYSWVDcERjYkNYOGNwVlVuWnNMVjBzUllkTjJxOHBFOFRzaV8wRW54QTlYdElvMGp4d1dVLTF1VUZrS2Q1NGJNLVZuYXgxdDc5OWRB?oc=5",
-          "source": "神戸新聞",
-          "published_at": "2026-12-01T17:13+09:00"
-        },
-        {
-          "title": "但馬銀行、純利益16.4％減 融資先破綻で回収不能額が増加 26年9月中間連結決算|経済ニュース - 神戸新聞",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FWVViX05RNl9yLWo1V2s3blhHLVV0ZlBFdE1COERObjFYTzF5VFdnY1MxOGJ6VjFHdUp2UTRqZV94ZDZtUHd5MjRCaEh4WndzMmt4ZjgySGc5U2tVUXpTQ1ZidWdTeVlCcHctQldR?oc=5",
-          "source": "神戸新聞",
-          "published_at": "2026-11-20T17:00+09:00"
-        }
-      ],
-      "research_priority_score": 2,
-      "signals": [
-        {
-          "label": "20営業日で緩やかな上昇",
-          "points": 1
-        },
-        {
-          "label": "担当アナリスト数を確認できる市場予想あり",
-          "points": 1
-        }
-      ],
-      "evidence_count": 3
-    },
-    {
       "code": "2751",
       "name": "テンポスホールディングス",
       "earnings_date": "2026-12-09",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 44059985115,
-      "price_date": "2026-12-02",
-      "close": 3615.0,
-      "turnover_oku": 0.16,
-      "avg_turnover_20_oku": 0.25,
+      "market_cap_yen": 43938104105,
+      "price_date": "2026-12-03",
+      "close": 3605.0,
+      "turnover_oku": 0.12,
+      "avg_turnover_20_oku": 0.23,
       "volume_ratio_5_20": 0.38,
-      "return_5d": 0.28,
-      "return_20d": 1.4,
+      "return_5d": 0.0,
+      "return_20d": 2.41,
       "financials": {
         "revenue_yen": 55522000896,
         "period_type": "ttm",
@@ -246,18 +290,67 @@
       "evidence_count": 3
     },
     {
+      "code": "9692",
+      "name": "シーイーシー",
+      "earnings_date": "2026-12-10",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "market_cap_yen": 65412139312,
+      "price_date": "2026-12-03",
+      "close": 2158.0,
+      "turnover_oku": 1.61,
+      "avg_turnover_20_oku": 2.23,
+      "volume_ratio_5_20": 0.66,
+      "return_5d": 1.36,
+      "return_20d": 2.13,
+      "financials": {
+        "revenue_yen": 70118998016,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": {
+        "revenue_mean_yen": 16920000000,
+        "analyst_count": 1,
+        "period": "0q"
+      },
+      "prior_reactions": [],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/9692.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/9692.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown",
+        "Historical earnings dates or surrounding daily price data unavailable"
+      ],
+      "news": [],
+      "research_priority_score": 2,
+      "signals": [
+        {
+          "label": "20営業日で緩やかな上昇",
+          "points": 1
+        },
+        {
+          "label": "担当アナリスト数を確認できる市場予想あり",
+          "points": 1
+        }
+      ],
+      "evidence_count": 2
+    },
+    {
       "code": "6387",
       "name": "サムコ",
       "earnings_date": "2026-12-08",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 49479017280,
-      "price_date": "2026-12-02",
-      "close": 6160.0,
-      "turnover_oku": 6.34,
-      "avg_turnover_20_oku": 7.19,
-      "volume_ratio_5_20": 0.89,
-      "return_5d": 25.2,
-      "return_20d": -14.09,
+      "market_cap_yen": 53495171280,
+      "price_date": "2026-12-03",
+      "close": 6660.0,
+      "turnover_oku": 6.61,
+      "avg_turnover_20_oku": 7.16,
+      "volume_ratio_5_20": 0.93,
+      "return_5d": 28.08,
+      "return_20d": -3.2,
       "financials": {
         "revenue_yen": 10800000000,
         "period_type": "ttm",
@@ -302,14 +395,14 @@
       "name": "グリーンエナジー＆カンパニー",
       "earnings_date": "2026-12-08",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 14852881095,
-      "price_date": "2026-12-02",
-      "close": 1201.0,
-      "turnover_oku": 0.61,
+      "market_cap_yen": 15211526850,
+      "price_date": "2026-12-03",
+      "close": 1230.0,
+      "turnover_oku": 0.81,
       "avg_turnover_20_oku": 0.89,
-      "volume_ratio_5_20": 0.71,
-      "return_5d": 16.6,
-      "return_20d": -10.91,
+      "volume_ratio_5_20": 0.75,
+      "return_5d": 18.73,
+      "return_20d": -11.57,
       "financials": {
         "revenue_yen": 20322000896,
         "period_type": "ttm",
@@ -346,12 +439,6 @@
           "published_at": "2026-11-20T17:00+09:00"
         },
         {
-          "title": "経済成長と安全保障を両立、再評価の芽膨らむ「フードテック」関連株 ＜株探トップ特集＞ - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KNnRudXdyVldLRDlBLWRub19QeFVGNFRUZGtPN3d6UVdfUU5GTVEwN1U5TWkzVGZWa1dfWlNaWWtRaVpScUVORExZSnhlcFVCZ0NHbnR6bWdnQ2xuMFVaUg?oc=5",
-          "source": "株探",
-          "published_at": "2026-11-26T19:30+09:00"
-        },
-        {
           "title": "マーケットカレンダー - 日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZUFtc05WbW1RWHREZDl3cmYwT053cHBrY0FuTURqcjhOUkIxMUJFM2ljd0UyVDNFTXRZcXVDZDU4UDFyTHZyTko1NVg1Q3ZPLWFZLURBcy1WU09SaGQ1Rmd1N1c4dWE3Z2hPRk84NXo0NTVnUlNwOHhRSXo2Q0x5UEcwbGJXVUxpZ2kxRTNJTVEyQQ?oc=5",
           "source": "日本経済新聞",
@@ -378,14 +465,14 @@
       "name": "日本ハウスホールディングス",
       "earnings_date": "2026-12-04",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 12999411750,
-      "price_date": "2026-12-02",
-      "close": 325.0,
-      "turnover_oku": 0.15,
-      "avg_turnover_20_oku": 0.43,
-      "volume_ratio_5_20": 0.82,
-      "return_5d": -0.31,
-      "return_20d": 5.18,
+      "market_cap_yen": 12879417180,
+      "price_date": "2026-12-03",
+      "close": 322.0,
+      "turnover_oku": 0.64,
+      "avg_turnover_20_oku": 0.45,
+      "volume_ratio_5_20": 0.84,
+      "return_5d": -2.13,
+      "return_20d": 5.23,
       "financials": {
         "revenue_yen": 30168999936,
         "period_type": "ttm",
@@ -409,79 +496,7 @@
           "title": "マーケットカレンダー - 日本経済新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemVkQndNZ2xSMWVicUFfLWJ0a2tuX3VaWnJPRlpwMUtZSXMyUmp1R29mVWd6TW1kNmhGMGF4bVdLbUZvVmVYbFlua25pU2hvRHpmTkxTaUxtY1dOdW50UE5GVkwxMENkdnRSS3NDS1FOamp2ZDJGTmJYVkVQS0prd0JGanp0RzFjWko0bGJwT1hSZw?oc=5",
           "source": "日本経済新聞",
-          "published_at": "2026-12-02T19:13+09:00"
-        }
-      ],
-      "research_priority_score": 1,
-      "signals": [
-        {
-          "label": "20営業日で緩やかな上昇",
-          "points": 1
-        }
-      ],
-      "evidence_count": 2
-    },
-    {
-      "code": "6040",
-      "name": "日本スキー場開発",
-      "earnings_date": "2026-12-04",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 22800851865,
-      "price_date": "2026-12-02",
-      "close": 495.0,
-      "turnover_oku": 0.04,
-      "avg_turnover_20_oku": 0.15,
-      "volume_ratio_5_20": 0.59,
-      "return_5d": -0.8,
-      "return_20d": 2.48,
-      "financials": {
-        "revenue_yen": 11498000384,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": null,
-      "prior_reactions": [],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/6040.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/6040.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown",
-        "Historical earnings dates or surrounding daily price data unavailable"
-      ],
-      "news": [
-        {
-          "title": "日本スキー場開発（6040）の株主優待｜国内株式 - SBI証券",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbGhra3ZISEZGUkFyQ01sc05mMHhzVzBqamVmMnAxRW5GMEF4S0JLM3RRRzFfcWlIdE1NZ2V1SjJrLXpzZHVXcFh3bHpkbzBwZjR0T0xJMUkzdUpIQXp3c3diSnF4aG00d3huQm5HUG1HV3lWQ1hIa0VsR1Z0NWp5RVMzMlBOWjNUN1Q4VnFSRktjUzZScE5KUFNqdmMzYVhQMFlrcE9neGtFTVc2ajJvdmJJQV9CMC1hRHVVVldrRDZYazhuckxFMDVKN0pleGlDNHNFX0RONkVNMi1wWkJaaFBTZHcxSlczU21V?oc=5",
-          "source": "SBI証券",
-          "published_at": "2026-11-20T17:00+09:00"
-        },
-        {
-          "title": "3連休から始まる「冬の書き入れ時」…日本スキー場開発（6040）が\"インバウンド×雪\"で化ける可能性、半導体ショックと無縁の季節株を今見ておくべき理由｜日本個別株デューデリジェンスセンター - note",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMlYtQW5aWF9pZE92Ni1INTRmbWgySkV3d04zZXp1MlJhU1licUdBZjJweWNVRVBMYjJpbzZKVkFPbEFuU2t1Z2ctLTNTV3hqTk5NSlMxNXZsRG8?oc=5",
-          "source": "note",
-          "published_at": "2026-11-22T17:00+09:00"
-        },
-        {
-          "title": "11月30～12月4日に決算発表を予定している企業リスト - 四季報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNFh5U1pfZFJmQnpOUXR4aElLbHQ0OGkyel94bUJGeGNJcndZNXhCU21UVTNmTUt4UkpDUkFLeWRuLXhkSWd3OUlNVjVNWGRiOERXeTBjWQ?oc=5",
-          "source": "四季報オンライン",
-          "published_at": "2026-11-29T18:00+09:00"
-        },
-        {
-          "title": "The \"Winter Peak Season\" Starting from the Three-Day Weekend... Why Nippon Ski Resort Development (6040) Could Transform Through \"Inbound x Snow,\" and Why You Should Look at Seasonal Stocks Unaffected by the Semiconductor Shock Now｜日本個 - note",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WczFRMml5NEE0OC1OUThyQmlVY1ZHbWlvVGgtRHdFNUNfejczSnNRZzhXTnlqOTNwc1JfdXNPOUd3ZmRMcUpDVkwydmdGZ09ZbTgwbU5aTVY1aXgxVkNKSGduVQ?oc=5",
-          "source": "note",
-          "published_at": "2026-11-22T08:12+09:00"
-        },
-        {
-          "title": "(株)三井ハイテック【6966】：株つぶやき - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42YmZwcTB0ZExiNmx0ajBNZXJ2MHlaYWZoWGFMT2dCMmdickpmX0VqcUNhaV8tRnpsM01ESmdObDlBVGNGcEQ2bHFmbnh5cl9tTVZZWE5hV3g?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-30T10:44+09:00"
+          "published_at": "2026-12-03T18:04+09:00"
         }
       ],
       "research_priority_score": 1,
@@ -498,14 +513,14 @@
       "name": "アイル",
       "earnings_date": "2026-12-07",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 53949469132,
-      "price_date": "2026-12-02",
-      "close": 2158.0,
-      "turnover_oku": 1.18,
-      "avg_turnover_20_oku": 1.75,
-      "volume_ratio_5_20": 0.91,
-      "return_5d": -1.05,
-      "return_20d": -5.18,
+      "market_cap_yen": 54249466180,
+      "price_date": "2026-12-03",
+      "close": 2170.0,
+      "turnover_oku": 2.27,
+      "avg_turnover_20_oku": 1.81,
+      "volume_ratio_5_20": 1.06,
+      "return_5d": -2.16,
+      "return_20d": -3.9,
       "financials": {
         "revenue_yen": 20888999936,
         "period_type": "ttm",
@@ -543,14 +558,14 @@
       "name": "ビューティガレージ",
       "earnings_date": "2026-12-08",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 18203098259,
-      "price_date": "2026-12-02",
-      "close": 1451.0,
-      "turnover_oku": 0.3,
+      "market_cap_yen": 18190553050,
+      "price_date": "2026-12-03",
+      "close": 1450.0,
+      "turnover_oku": 0.2,
       "avg_turnover_20_oku": 0.35,
-      "volume_ratio_5_20": 0.62,
-      "return_5d": -1.43,
-      "return_20d": -7.23,
+      "volume_ratio_5_20": 0.7,
+      "return_5d": -2.03,
+      "return_20d": -6.33,
       "financials": {
         "revenue_yen": 39435001856,
         "period_type": "ttm",
@@ -588,14 +603,14 @@
       "name": "あさくま",
       "earnings_date": "2026-12-09",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 47600838410,
-      "price_date": "2026-12-02",
-      "close": 4535.0,
-      "turnover_oku": 0.92,
-      "avg_turnover_20_oku": 0.69,
-      "volume_ratio_5_20": 1.02,
-      "return_5d": 4.49,
-      "return_20d": 10.61,
+      "market_cap_yen": 47233467000,
+      "price_date": "2026-12-03",
+      "close": 4500.0,
+      "turnover_oku": 0.94,
+      "avg_turnover_20_oku": 0.73,
+      "volume_ratio_5_20": 1.03,
+      "return_5d": 8.17,
+      "return_20d": 7.91,
       "financials": {
         "revenue_yen": 7212332032,
         "period_type": "ttm",
@@ -642,14 +657,14 @@
       "name": "ｐｌｕｓｚｅｒｏ",
       "earnings_date": "2026-12-09",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 12369498768,
-      "price_date": "2026-12-02",
-      "close": 1584.0,
-      "turnover_oku": 0.17,
+      "market_cap_yen": 12861467469,
+      "price_date": "2026-12-03",
+      "close": 1647.0,
+      "turnover_oku": 0.37,
       "avg_turnover_20_oku": 0.35,
-      "volume_ratio_5_20": 0.73,
-      "return_5d": 5.67,
-      "return_20d": -9.38,
+      "volume_ratio_5_20": 0.72,
+      "return_5d": 4.04,
+      "return_20d": -6.1,
       "financials": {
         "revenue_yen": 1744000000,
         "period_type": "ttm",
@@ -683,63 +698,18 @@
       "evidence_count": 2
     },
     {
-      "code": "9692",
-      "name": "シーイーシー",
-      "earnings_date": "2026-12-10",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 64684664176,
-      "price_date": "2026-12-02",
-      "close": 2134.0,
-      "turnover_oku": 1.4,
-      "avg_turnover_20_oku": 2.36,
-      "volume_ratio_5_20": 0.63,
-      "return_5d": -0.97,
-      "return_20d": -1.02,
-      "financials": {
-        "revenue_yen": 70118998016,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": {
-        "revenue_mean_yen": 16920000000,
-        "analyst_count": 1,
-        "period": "0q"
-      },
-      "prior_reactions": [],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/9692.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/9692.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown",
-        "Historical earnings dates or surrounding daily price data unavailable"
-      ],
-      "news": [],
-      "research_priority_score": 1,
-      "signals": [
-        {
-          "label": "担当アナリスト数を確認できる市場予想あり",
-          "points": 1
-        }
-      ],
-      "evidence_count": 2
-    },
-    {
       "code": "9632",
       "name": "スバル興業",
       "earnings_date": "2026-12-10",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 73039141720,
-      "price_date": "2026-12-02",
-      "close": 5660.0,
-      "turnover_oku": 0.37,
-      "avg_turnover_20_oku": 1.24,
-      "volume_ratio_5_20": 0.77,
-      "return_5d": -0.18,
-      "return_20d": 3.85,
+      "market_cap_yen": 75361941280,
+      "price_date": "2026-12-03",
+      "close": 5840.0,
+      "turnover_oku": 2.21,
+      "avg_turnover_20_oku": 1.31,
+      "volume_ratio_5_20": 0.97,
+      "return_5d": 4.29,
+      "return_20d": 8.35,
       "financials": {
         "revenue_yen": 30122999808,
         "period_type": "ttm",
@@ -760,10 +730,10 @@
       ],
       "news": [
         {
-          "title": "スバル興業(株)【9632】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BbGQxT0ctclNERDB3QXBnTEJhQUVLQkVZaU41R2pCc2xUbGpnUXBBdjVrNENSTlphY2F0UWFiMV9ud3ROLTQzU0dCZ3J6S2dpYzhVMk94anpvVlNR?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-19T19:02+09:00"
+          "title": "7901 マツモト - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRXVuVGVNLVVjZmRLNFE4ZlJmXzZLbm1fMzNzM3BGUU5vcnN6RjM5My1wck1GM3VxRGhxU0ZZcGo0dGxfcElUcHVwOEIxUWxWY0E?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-02T15:30+09:00"
         }
       ],
       "research_priority_score": 1,
@@ -776,18 +746,100 @@
       "evidence_count": 2
     },
     {
+      "code": "4238",
+      "name": "ミライアル",
+      "earnings_date": "2026-12-08",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "market_cap_yen": 15258296526,
+      "price_date": "2026-12-03",
+      "close": 1738.0,
+      "turnover_oku": 0.73,
+      "avg_turnover_20_oku": 1.3,
+      "volume_ratio_5_20": 0.71,
+      "return_5d": 16.57,
+      "return_20d": 6.36,
+      "financials": {
+        "revenue_yen": 14215000064,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": null,
+      "prior_reactions": [],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/4238.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/4238.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown",
+        "Historical earnings dates or surrounding daily price data unavailable"
+      ],
+      "news": [],
+      "research_priority_score": 1,
+      "signals": [
+        {
+          "label": "20営業日で緩やかな上昇",
+          "points": 1
+        }
+      ],
+      "evidence_count": 1
+    },
+    {
+      "code": "2217",
+      "name": "モロゾフ",
+      "earnings_date": "2026-12-09",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "market_cap_yen": 27673241246,
+      "price_date": "2026-12-03",
+      "close": 1382.0,
+      "turnover_oku": 0.38,
+      "avg_turnover_20_oku": 0.42,
+      "volume_ratio_5_20": 0.97,
+      "return_5d": -1.29,
+      "return_20d": 0.51,
+      "financials": {
+        "revenue_yen": 36436000768,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": null,
+      "prior_reactions": [],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/2217.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/2217.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown",
+        "Historical earnings dates or surrounding daily price data unavailable"
+      ],
+      "news": [],
+      "research_priority_score": 1,
+      "signals": [
+        {
+          "label": "20営業日で緩やかな上昇",
+          "points": 1
+        }
+      ],
+      "evidence_count": 1
+    },
+    {
       "code": "4599",
       "name": "ステムリム",
       "earnings_date": "2026-12-09",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 8461945665,
-      "price_date": "2026-12-02",
-      "close": 135.0,
-      "turnover_oku": 0.72,
-      "avg_turnover_20_oku": 0.65,
-      "volume_ratio_5_20": 0.67,
-      "return_5d": 8.87,
-      "return_20d": 0.75,
+      "market_cap_yen": 8900713218,
+      "price_date": "2026-12-03",
+      "close": 142.0,
+      "turnover_oku": 1.04,
+      "avg_turnover_20_oku": 0.66,
+      "volume_ratio_5_20": 0.87,
+      "return_5d": 14.52,
+      "return_20d": 9.23,
       "financials": null,
       "analyst_consensus": null,
       "prior_reactions": [],
@@ -799,14 +851,7 @@
         "Financial results unavailable: company IR not verified",
         "Historical earnings dates or surrounding daily price data unavailable"
       ],
-      "news": [
-        {
-          "title": "(株)ステムリム【4599】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84T09TUnJFazl6T0F2Nm9HTGdOejlURWkwZU1keEhKTVV0MTduTlFfbWd5QXVsb3JMeHFMdTNsTGRkUkpEV1EyN3h1U21hdnlsRGI1OVdsTGVHYlZr?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-20T17:00+09:00"
-        }
-      ],
+      "news": [],
       "research_priority_score": 1,
       "signals": [
         {
@@ -814,21 +859,21 @@
           "points": 1
         }
       ],
-      "evidence_count": 1
+      "evidence_count": 0
     },
     {
       "code": "3662",
       "name": "エイチームホールディングス",
       "earnings_date": "2026-12-04",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 15861632076,
-      "price_date": "2026-12-02",
-      "close": 811.0,
-      "turnover_oku": 1.39,
-      "avg_turnover_20_oku": 1.13,
-      "volume_ratio_5_20": 1.15,
-      "return_5d": -3.57,
-      "return_20d": -10.68,
+      "market_cap_yen": 16037655120,
+      "price_date": "2026-12-03",
+      "close": 820.0,
+      "turnover_oku": 0.99,
+      "avg_turnover_20_oku": 1.16,
+      "volume_ratio_5_20": 1.25,
+      "return_5d": -2.03,
+      "return_20d": -9.89,
       "financials": {
         "revenue_yen": 22997000192,
         "period_type": "ttm",
@@ -866,18 +911,85 @@
       "evidence_count": 2
     },
     {
+      "code": "6040",
+      "name": "日本スキー場開発",
+      "earnings_date": "2026-12-04",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "market_cap_yen": 22616602557,
+      "price_date": "2026-12-03",
+      "close": 491.0,
+      "turnover_oku": 0.04,
+      "avg_turnover_20_oku": 0.14,
+      "volume_ratio_5_20": 0.49,
+      "return_5d": -1.21,
+      "return_20d": -0.81,
+      "financials": {
+        "revenue_yen": 11498000384,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": null,
+      "prior_reactions": [],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/6040.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/6040.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown",
+        "Historical earnings dates or surrounding daily price data unavailable"
+      ],
+      "news": [
+        {
+          "title": "日本スキー場開発（6040）の株主優待｜国内株式 - SBI証券",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbGhra3ZISEZGUkFyQ01sc05mMHhzVzBqamVmMnAxRW5GMEF4S0JLM3RRRzFfcWlIdE1NZ2V1SjJrLXpzZHVXcFh3bHpkbzBwZjR0T0xJMUkzdUpIQXp3c3diSnF4aG00d3huQm5HUG1HV3lWQ1hIa0VsR1Z0NWp5RVMzMlBOWjNUN1Q4VnFSRktjUzZScE5KUFNqdmMzYVhQMFlrcE9neGtFTVc2ajJvdmJJQV9CMC1hRHVVVldrRDZYazhuckxFMDVKN0pleGlDNHNFX0RONkVNMi1wWkJaaFBTZHcxSlczU21V?oc=5",
+          "source": "SBI証券",
+          "published_at": "2026-11-20T17:00+09:00"
+        },
+        {
+          "title": "3連休から始まる「冬の書き入れ時」…日本スキー場開発（6040）が\"インバウンド×雪\"で化ける可能性、半導体ショックと無縁の季節株を今見ておくべき理由｜日本個別株デューデリジェンスセンター - note",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMlYtQW5aWF9pZE92Ni1INTRmbWgySkV3d04zZXp1MlJhU1licUdBZjJweWNVRVBMYjJpbzZKVkFPbEFuU2t1Z2ctLTNTV3hqTk5NSlMxNXZsRG8?oc=5",
+          "source": "note",
+          "published_at": "2026-11-22T17:00+09:00"
+        },
+        {
+          "title": "11月30～12月4日に決算発表を予定している企業リスト - 四季報オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNFh5U1pfZFJmQnpOUXR4aElLbHQ0OGkyel94bUJGeGNJcndZNXhCU21UVTNmTUt4UkpDUkFLeWRuLXhkSWd3OUlNVjVNWGRiOERXeTBjWQ?oc=5",
+          "source": "四季報オンライン",
+          "published_at": "2026-11-29T18:00+09:00"
+        },
+        {
+          "title": "【決算速報】ダイサン、中間経常1百万。(アイフィス株予報) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGhZS0tuQW9nZDdMaUJjWGRpdDRxenp0em4xejRjVFBUZGREZC1SS1ZXUVVvVUY1UHdNcXVxckhzVGhJek1uUS1UUU1mUDNWWEpabXpYaTR1Z29pWGlPNWJiWXJLY2lmRkJ1cE9FRE05eHJENjNYYVJIc0VzR2J5OUZjTFJjSDA?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-03T15:30+09:00"
+        },
+        {
+          "title": "(株)三井ハイテック【6966】：株つぶやき - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42YmZwcTB0ZExiNmx0ajBNZXJ2MHlaYWZoWGFMT2dCMmdickpmX0VqcUNhaV8tRnpsM01ESmdObDlBVGNGcEQ2bHFmbnh5cl9tTVZZWE5hV3g?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-30T10:44+09:00"
+        }
+      ],
+      "research_priority_score": 0,
+      "signals": [],
+      "evidence_count": 2
+    },
+    {
       "code": "7777",
       "name": "スリー・ディー・マトリックス",
       "earnings_date": "2026-12-10",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 39930145320,
-      "price_date": "2026-12-02",
-      "close": 312.0,
-      "turnover_oku": 4.73,
-      "avg_turnover_20_oku": 6.62,
-      "volume_ratio_5_20": 0.7,
-      "return_5d": 7.96,
-      "return_20d": -9.3,
+      "market_cap_yen": 41593901375,
+      "price_date": "2026-12-03",
+      "close": 325.0,
+      "turnover_oku": 4.72,
+      "avg_turnover_20_oku": 6.38,
+      "volume_ratio_5_20": 0.69,
+      "return_5d": 11.68,
+      "return_20d": -3.27,
       "financials": {
         "revenue_yen": 11916999680,
         "period_type": "ttm",
@@ -919,14 +1031,14 @@
       "name": "萩原工業",
       "earnings_date": "2026-12-07",
       "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 26432135386,
-      "price_date": "2026-12-02",
-      "close": 1811.0,
-      "turnover_oku": 0.79,
-      "avg_turnover_20_oku": 1.22,
-      "volume_ratio_5_20": 0.38,
-      "return_5d": 2.32,
-      "return_20d": -4.08,
+      "market_cap_yen": 26373754082,
+      "price_date": "2026-12-03",
+      "close": 1807.0,
+      "turnover_oku": 0.94,
+      "avg_turnover_20_oku": 1.15,
+      "volume_ratio_5_20": 0.44,
+      "return_5d": 1.57,
+      "return_20d": -3.78,
       "financials": {
         "revenue_yen": 33003165696,
         "period_type": "ttm",
@@ -949,80 +1061,16 @@
       "research_priority_score": 0,
       "signals": [],
       "evidence_count": 1
-    },
-    {
-      "code": "4238",
-      "name": "ミライアル",
-      "earnings_date": "2026-12-08",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 14626192182,
-      "price_date": "2026-12-02",
-      "close": 1666.0,
-      "turnover_oku": 1.08,
-      "avg_turnover_20_oku": 1.36,
-      "volume_ratio_5_20": 0.73,
-      "return_5d": 16.67,
-      "return_20d": -1.83,
-      "financials": {
-        "revenue_yen": 14215000064,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": null,
-      "prior_reactions": [],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/4238.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/4238.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown",
-        "Historical earnings dates or surrounding daily price data unavailable"
-      ],
-      "news": [],
-      "research_priority_score": 0,
-      "signals": [],
-      "evidence_count": 1
-    },
-    {
-      "code": "2217",
-      "name": "モロゾフ",
-      "earnings_date": "2026-12-09",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
-      "market_cap_yen": 27412928557,
-      "price_date": "2026-12-02",
-      "close": 1369.0,
-      "turnover_oku": 0.43,
-      "avg_turnover_20_oku": 0.42,
-      "volume_ratio_5_20": 0.91,
-      "return_5d": -2.91,
-      "return_20d": -1.16,
-      "financials": {
-        "revenue_yen": 36436000768,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": null,
-      "prior_reactions": [],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/2217.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/2217.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown",
-        "Historical earnings dates or surrounding daily price data unavailable"
-      ],
-      "news": [],
-      "research_priority_score": 0,
-      "signals": [],
-      "evidence_count": 1
     }
   ],
   "count": 20,
-  "method": "調査優先度は公開価格・出来高・取得できた四半期業績等のみ。買い推奨や決算予測確率ではありません。"
+  "method": "調査優先度は公開価格・出来高・取得できた四半期業績等のみ。買い推奨や決算予測確率ではありません。",
+  "coverage": {
+    "screened": 20,
+    "financials_any": 19,
+    "quarterly_or_annual": 0,
+    "ttm_only": 19,
+    "earnings_reaction_history": 1,
+    "analyst_estimates": 9
+  }
 }

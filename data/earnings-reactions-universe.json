@@ -2,16 +2,48 @@
   "schema": 1,
   "description": "JPXの決算発表予定日の前後の株価変化。実際の決算発表日時や因果関係は未確認。今回の20銘柄自身の過去決算成績ではない。",
   "source": "JPX archived scheduled dates + repository daily stock closes",
-  "events_available": 3458,
-  "samples": 5,
+  "events_available": 3461,
+  "samples": 7,
   "missing_reason_counts": {
     "no_pre_event_close": 3446,
-    "fewer_than_five_post_sessions": 7
+    "fewer_than_five_post_sessions": 8
   },
   "records": [
     {
+      "code": "7590",
+      "name": "",
+      "scheduled_date": "2026-11-26",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-11-25",
+      "after_1d_date": "2026-11-27",
+      "after_3d_date": "2026-12-01",
+      "after_5d_date": "2026-12-03",
+      "after_1d_pct": 0.0,
+      "after_3d_pct": 1.03,
+      "after_5d_pct": 3.34,
+      "turnover_oku_before": 0.15,
+      "current_market_cap_oku": 67.77
+    },
+    {
+      "code": "2590",
+      "name": "",
+      "scheduled_date": "2026-11-26",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-11-25",
+      "after_1d_date": "2026-11-27",
+      "after_3d_date": "2026-12-01",
+      "after_5d_date": "2026-12-03",
+      "after_1d_pct": -5.63,
+      "after_3d_pct": -10.32,
+      "after_5d_pct": -12.62,
+      "turnover_oku_before": 2.48,
+      "current_market_cap_oku": 856.1
+    },
+    {
       "code": "2391",
-      "name": "プラネット",
+      "name": "",
       "scheduled_date": "2026-11-25",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -21,13 +53,13 @@
       "after_5d_date": "2026-12-02",
       "after_1d_pct": -0.86,
       "after_3d_pct": -1.72,
-      "after_5d_pct": -1.8,
+      "after_5d_pct": -1.63,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 74.96
+      "current_market_cap_oku": 74.89
     },
     {
       "code": "8986",
-      "name": "大和証券リビング投資法人",
+      "name": "",
       "scheduled_date": "2026-11-19",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx",
@@ -39,11 +71,11 @@
       "after_3d_pct": 1.25,
       "after_5d_pct": -0.75,
       "turnover_oku_before": 3.67,
-      "current_market_cap_oku": 1853.95
+      "current_market_cap_oku": 1868.27
     },
     {
       "code": "8766",
-      "name": "東京海上ホールディングス",
+      "name": "",
       "scheduled_date": "2026-11-19",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx",
@@ -55,11 +87,11 @@
       "after_3d_pct": 2.8,
       "after_5d_pct": 2.25,
       "turnover_oku_before": 301.77,
-      "current_market_cap_oku": 167552.78
+      "current_market_cap_oku": 169599.54
     },
     {
       "code": "8725",
-      "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+      "name": "",
       "scheduled_date": "2026-11-19",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx",
@@ -71,11 +103,11 @@
       "after_3d_pct": 5.85,
       "after_5d_pct": 4.4,
       "turnover_oku_before": 135.04,
-      "current_market_cap_oku": 77387.06
+      "current_market_cap_oku": 77159.7
     },
     {
       "code": "8630",
-      "name": "ＳＯＭＰＯホールディングス",
+      "name": "",
       "scheduled_date": "2026-11-19",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan09_1009.xlsx",
@@ -87,11 +119,8 @@
       "after_3d_pct": 2.62,
       "after_5d_pct": 2.2,
       "turnover_oku_before": 221.19,
-      "current_market_cap_oku": 63527.49
+      "current_market_cap_oku": 63712.34
     }
   ],
-  "generated_at": "2026-12-02T20:44:26+09:00",
-  "name_match_source": "data/earnings.json (JPX earnings calendar; match code/date, or uniquely named code)",
-  "name_missing_count": 0,
-  "name_matched_count": 5
+  "generated_at": "2026-12-04T00:48:29+09:00"
 }

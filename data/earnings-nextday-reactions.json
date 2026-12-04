@@ -7,14 +7,16 @@
     "minimum_turnover_oku": 0
   },
   "coverage": {
-    "events_recent_eligible": 4,
+    "events_recent_eligible": 8,
     "nextday_available": 1496,
     "ohlc_complete": 1494,
     "close_only": 2,
     "fetch": {
-      "yahoo_ok": 4
+      "yahoo_ok": 8
     },
-    "missing": {}
+    "missing": {
+      "missing_pre_or_post_close": 4
+    }
   },
   "records": [
     {
@@ -23,7 +25,7 @@
       "scheduled_date": "2026-11-30",
       "date_kind": "JPX決算発表予定日（発表時刻未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
-      "market_cap_oku": 880.34,
+      "market_cap_oku": 838.74,
       "baseline_date": "2026-11-27",
       "baseline_close": 2749.0,
       "next_session_date": "2026-12-01",
@@ -48,7 +50,7 @@
       "scheduled_date": "2026-11-30",
       "date_kind": "JPX決算発表予定日（発表時刻未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
-      "market_cap_oku": 169.18,
+      "market_cap_oku": 168.94,
       "baseline_date": "2026-11-27",
       "baseline_close": 2096.0,
       "next_session_date": "2026-12-01",
@@ -73,7 +75,7 @@
       "scheduled_date": "2026-11-30",
       "date_kind": "JPX決算発表予定日（発表時刻未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
-      "market_cap_oku": 114.39,
+      "market_cap_oku": 115.17,
       "baseline_date": "2026-11-27",
       "baseline_close": 638.0,
       "next_session_date": "2026-12-01",
@@ -98,7 +100,7 @@
       "scheduled_date": "2026-11-26",
       "date_kind": "JPX決算発表予定日（発表時刻未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
-      "market_cap_oku": 856.1,
+      "market_cap_oku": 854.83,
       "baseline_date": "2026-11-25",
       "baseline_close": 3090.0,
       "next_session_date": "2026-11-27",
@@ -37418,5 +37420,5 @@
       "ohlc_complete": true
     }
   ],
-  "generated_at": "2026-12-04T01:55:59+09:00"
+  "generated_at": "2026-12-05T07:12:47+09:00"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T16:07:56+09:00",
+  "generated_at": "2026-12-09T14:51:28+09:00",
   "season": {
     "start": "2026-10-01",
     "end": "2026-11-30",
@@ -10,8 +10,8 @@
     "scheduled_progress_fraction": 1.0
   },
   "coverage": {
-    "frozen_pre_event_snapshots": 141,
-    "matched_subsequent_returns": 118,
+    "frozen_pre_event_snapshots": 145,
+    "matched_subsequent_returns": 122,
     "complete_four_factor_scores_matched": 0,
     "unavailable_factors": [
       "四季報の事前予想改定",
@@ -25,45 +25,45 @@
     {
       "fraction": 0.2,
       "schedule_threshold_reached": true,
-      "observations_from_frozen_pre_earnings_snapshots": 118,
+      "observations_from_frozen_pre_earnings_snapshots": 122,
       "feedback_ready": true,
       "next_action": "検証済み標本30件以上で要因差を点検。重みを自動変更せず、別期間で再検証"
     },
     {
       "fraction": 0.6,
       "schedule_threshold_reached": true,
-      "observations_from_frozen_pre_earnings_snapshots": 118,
+      "observations_from_frozen_pre_earnings_snapshots": 122,
       "feedback_ready": true,
       "next_action": "検証済み標本30件以上で要因差を点検。重みを自動変更せず、別期間で再検証"
     }
   ],
   "observations_summary": {
-    "n": 118,
-    "up": 49,
-    "down": 67,
+    "n": 122,
+    "up": 50,
+    "down": 70,
     "unchanged": 2,
-    "up_rate": 0.4153,
-    "average_return_pct": -1.223
+    "up_rate": 0.4098,
+    "average_return_pct": -1.24
   },
   "factor_diagnostics": [
     {
       "factor": "volume_ratio_5_20",
       "split_at": 1.5,
       "higher": {
-        "n": 28,
-        "up": 12,
-        "down": 16,
+        "n": 29,
+        "up": 11,
+        "down": 18,
         "unchanged": 0,
-        "up_rate": 0.4286,
-        "average_return_pct": -1.45
+        "up_rate": 0.3793,
+        "average_return_pct": -1.989
       },
       "lower": {
-        "n": 90,
-        "up": 37,
-        "down": 51,
+        "n": 93,
+        "up": 39,
+        "down": 52,
         "unchanged": 2,
-        "up_rate": 0.4111,
-        "average_return_pct": -1.152
+        "up_rate": 0.4194,
+        "average_return_pct": -1.007
       },
       "enough_for_exploratory_comparison": true,
       "note": "観察値による比較。決算発表に起因する効果は識別していません。"
@@ -73,19 +73,19 @@
       "split_at": 0,
       "higher": {
         "n": 45,
-        "up": 13,
-        "down": 32,
+        "up": 12,
+        "down": 33,
         "unchanged": 0,
-        "up_rate": 0.2889,
-        "average_return_pct": -2.951
+        "up_rate": 0.2667,
+        "average_return_pct": -2.986
       },
       "lower": {
-        "n": 73,
-        "up": 36,
-        "down": 35,
+        "n": 77,
+        "up": 38,
+        "down": 37,
         "unchanged": 2,
-        "up_rate": 0.4932,
-        "average_return_pct": -0.157
+        "up_rate": 0.4935,
+        "average_return_pct": -0.22
       },
       "enough_for_exploratory_comparison": true,
       "note": "観察値による比較。決算発表に起因する効果は識別していません。"
@@ -3767,6 +3767,62 @@
       "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
     },
     {
+      "code": "2163",
+      "name": "アルトナー",
+      "earnings_date": "2026-12-10",
+      "captured_at": "2026-12-09T14:51:28+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.72,
+        "return_5d_pct": 2.48,
+        "analyst_count": null,
+        "revenue_consensus_yen": null,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
+    },
+    {
+      "code": "2198",
+      "name": "アイ・ケイ・ケイホールディングス",
+      "earnings_date": "2026-12-10",
+      "captured_at": "2026-12-09T14:51:28+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.63,
+        "return_5d_pct": 0.27,
+        "analyst_count": 1,
+        "revenue_consensus_yen": 6434000000,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
+    },
+    {
       "code": "2294",
       "name": "柿安本店",
       "earnings_date": "2026-12-10",
@@ -3907,6 +3963,34 @@
       "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
     },
     {
+      "code": "4441",
+      "name": "トビラシステムズ",
+      "earnings_date": "2026-12-10",
+      "captured_at": "2026-12-09T14:51:28+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 1.12,
+        "return_5d_pct": 3.67,
+        "analyst_count": null,
+        "revenue_consensus_yen": null,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
+    },
+    {
       "code": "6184",
       "name": "鎌倉新書",
       "earnings_date": "2026-12-10",
@@ -3973,6 +4057,34 @@
       "pre_event_factors": {
         "volume_ratio_5_20": 1.29,
         "return_5d_pct": -5.19,
+        "analyst_count": null,
+        "revenue_consensus_yen": null,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。"
+    },
+    {
+      "code": "8927",
+      "name": "明豊エンタープライズ",
+      "earnings_date": "2026-12-10",
+      "captured_at": "2026-12-09T14:51:28+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.49,
+        "return_5d_pct": -0.91,
         "analyst_count": null,
         "revenue_consensus_yen": null,
         "company_guidance_revision": null,
@@ -8217,7 +8329,7 @@
       "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
       "outcome": {
         "next_session_date": "2026-12-08",
-        "next_close_pct": 2.07,
+        "next_close_pct": 1.01,
         "return_is_causal": false,
         "date_kind": "JPX決算発表予定日（発表時刻未確認）",
         "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
@@ -8253,12 +8365,12 @@
       "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
       "outcome": {
         "next_session_date": "2026-12-08",
-        "next_close_pct": 0.68,
+        "next_close_pct": -0.9,
         "return_is_causal": false,
         "date_kind": "JPX決算発表予定日（発表時刻未確認）",
         "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
       },
-      "up": true
+      "up": false
     },
     {
       "code": "7856",
@@ -8289,12 +8401,156 @@
       "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
       "outcome": {
         "next_session_date": "2026-12-08",
-        "next_close_pct": -3.08,
+        "next_close_pct": -2.86,
         "return_is_causal": false,
         "date_kind": "JPX決算発表予定日（発表時刻未確認）",
         "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
       },
       "up": false
+    },
+    {
+      "code": "1436",
+      "name": "グリーンエナジー＆カンパニー",
+      "earnings_date": "2026-12-08",
+      "captured_at": "2026-11-24T14:21:19+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 2.15,
+        "return_5d_pct": -24.53,
+        "analyst_count": 1,
+        "revenue_consensus_yen": 5229000000,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
+      "outcome": {
+        "next_session_date": "2026-12-09",
+        "next_close_pct": -15.48,
+        "return_is_causal": false,
+        "date_kind": "JPX決算発表予定日（発表時刻未確認）",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+      },
+      "up": false
+    },
+    {
+      "code": "3180",
+      "name": "ビューティガレージ",
+      "earnings_date": "2026-12-08",
+      "captured_at": "2026-11-24T14:21:19+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.49,
+        "return_5d_pct": -6.66,
+        "analyst_count": 1,
+        "revenue_consensus_yen": 10310000000,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
+      "outcome": {
+        "next_session_date": "2026-12-09",
+        "next_close_pct": -6.41,
+        "return_is_causal": false,
+        "date_kind": "JPX決算発表予定日（発表時刻未確認）",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+      },
+      "up": false
+    },
+    {
+      "code": "4238",
+      "name": "ミライアル",
+      "earnings_date": "2026-12-08",
+      "captured_at": "2026-11-24T14:21:19+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.76,
+        "return_5d_pct": -10.76,
+        "analyst_count": null,
+        "revenue_consensus_yen": null,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
+      "outcome": {
+        "next_session_date": "2026-12-09",
+        "next_close_pct": 13.92,
+        "return_is_causal": false,
+        "date_kind": "JPX決算発表予定日（発表時刻未確認）",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+      },
+      "up": true
+    },
+    {
+      "code": "6387",
+      "name": "サムコ",
+      "earnings_date": "2026-12-08",
+      "captured_at": "2026-11-24T14:21:19+09:00",
+      "officially_rankable": false,
+      "strict_score": null,
+      "strict_components": null,
+      "pre_event_factors": {
+        "volume_ratio_5_20": 0.96,
+        "return_5d_pct": -23.95,
+        "analyst_count": 1,
+        "revenue_consensus_yen": 3400000000,
+        "company_guidance_revision": null,
+        "shikiho_forecast_revision": null,
+        "target_price_revision": null,
+        "rating_upgrade": null,
+        "new_news_impact": null
+      },
+      "missing_core_factors": [
+        "company_guidance_revision",
+        "shikiho_forecast_revision",
+        "target_price_revision",
+        "rating_upgrade",
+        "new_news_impact"
+      ],
+      "evidence_note": "四季報・会社予想・目標株価・格付け・ニュースの変更データは未取得。点数には換算しない。",
+      "outcome": {
+        "next_session_date": "2026-12-09",
+        "next_close_pct": 3.34,
+        "return_is_causal": false,
+        "date_kind": "JPX決算発表予定日（発表時刻未確認）",
+        "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
+      },
+      "up": true
     }
   ]
 }

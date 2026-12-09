@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T12:49:07+09:00",
-  "description": "4項目の調査順位。本人の過去決算反応は出典のある発表予定日・カレンダー日・記事掲載日付近の株価変化。実際の発表時刻・変動原因は未確認。未取得0点は悪材料ではない。",
+  "generated_at": "2026-12-09T13:04:11+09:00",
+  "description": "現在の20候補に基づく4項目順位。本人の過去決算反応は出典付き日付で計算、実際の発表時刻未確認。未取得は0点。",
   "weights": {
     "own_earnings_reaction": 3,
     "volume_supply_demand": 3,
@@ -15,6 +15,8 @@
     "peer_reactions": 20,
     "upgrades": 0
   },
+  "research_generated_at": "2026-12-09T09:55:10+09:00",
+  "own_history_source": "保存済み出典付きの本人決算日、JPX予定日付近の終値反応。発表時刻未確認。",
   "records": [
     {
       "code": "4441",
@@ -255,12 +257,6 @@
           "next_close_pct": -4.66
         },
         {
-          "code": "6574",
-          "name": "コンヴァノ",
-          "date": "2026-11-13",
-          "next_close_pct": 14.82
-        },
-        {
           "code": "9160",
           "name": "オンザページ",
           "date": "2026-11-13",
@@ -271,6 +267,12 @@
           "name": "Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ",
           "date": "2026-11-13",
           "next_close_pct": 1.58
+        },
+        {
+          "code": "6574",
+          "name": "コンヴァノ",
+          "date": "2026-11-13",
+          "next_close_pct": 14.82
         }
       ],
       "volume_ratio": 0.75,
@@ -494,14 +496,14 @@
       "industry": "Restaurants",
       "sector": "Consumer Cyclical",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 31,
+      "peer_reaction_count": 32,
       "peer_positive_count": 14,
       "peer_events": [
         {
           "code": "3329",
           "name": "東和フードサービス",
           "date": "2026-11-30",
-          "next_close_pct": 0.24
+          "next_close_pct": -0.29
         },
         {
           "code": "7522",
@@ -986,8 +988,8 @@
       "industry": "Personal Services",
       "sector": "Consumer Cyclical",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 11,
-      "peer_positive_count": 6,
+      "peer_reaction_count": 12,
+      "peer_positive_count": 7,
       "peer_events": [
         {
           "code": "6574",
@@ -1008,12 +1010,6 @@
           "next_close_pct": -4.66
         },
         {
-          "code": "6574",
-          "name": "コンヴァノ",
-          "date": "2026-11-13",
-          "next_close_pct": 14.82
-        },
-        {
           "code": "9160",
           "name": "オンザページ",
           "date": "2026-11-13",
@@ -1024,6 +1020,12 @@
           "name": "Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ",
           "date": "2026-11-13",
           "next_close_pct": 1.58
+        },
+        {
+          "code": "6574",
+          "name": "コンヴァノ",
+          "date": "2026-11-13",
+          "next_close_pct": 14.82
         }
       ],
       "volume_ratio": 0.63,
@@ -1346,7 +1348,7 @@
       "industry": "Internet Content & Information",
       "sector": "Communication Services",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 22,
+      "peer_reaction_count": 23,
       "peer_positive_count": 10,
       "peer_events": [
         {
@@ -1360,6 +1362,12 @@
           "name": "ポート",
           "date": "2026-11-16",
           "next_close_pct": -25.49
+        },
+        {
+          "code": "3662",
+          "name": "エイチームホールディングス",
+          "date": "2026-11-16",
+          "next_close_pct": -3.33
         },
         {
           "code": "9467",
@@ -1378,12 +1386,6 @@
           "name": "ジーニー",
           "date": "2026-11-13",
           "next_close_pct": -3.18
-        },
-        {
-          "code": "4436",
-          "name": "ミンカブ・ジ・インフォノイド",
-          "date": "2026-11-13",
-          "next_close_pct": 3.61
         }
       ],
       "volume_ratio": 0.63,
@@ -1722,12 +1724,6 @@
           "next_close_pct": 12.72
         },
         {
-          "code": "2334",
-          "name": "イオレ",
-          "date": "2026-11-13",
-          "next_close_pct": -5.13
-        },
-        {
           "code": "9790",
           "name": "福井コンピュータホールディングス",
           "date": "2026-11-13",
@@ -1738,6 +1734,12 @@
           "name": "マイクロアド",
           "date": "2026-11-13",
           "next_close_pct": 0.52
+        },
+        {
+          "code": "5027",
+          "name": "ＡｎｙＭｉｎｄ　Ｇｒｏｕｐ",
+          "date": "2026-11-13",
+          "next_close_pct": -11.46
         }
       ],
       "volume_ratio": 0.71,
@@ -1750,6 +1752,5 @@
         "upgrade_news_checked": true
       }
     }
-  ],
-  "own_history_source": "IR BANK上の決算短信掲載日（確認できた日付のみ）と保存済み履歴。実際の発表時刻は未確認。"
+  ]
 }

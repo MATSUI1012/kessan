@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:07:48+09:00",
+  "generated_at": "2026-12-10T14:11:57+09:00",
   "schema": 1,
   "screening": {
     "days_ahead": 14,
@@ -64,134 +64,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.004,
-      "quality_flags": [],
-      "quality_review_required": false
-    },
-    {
-      "code": "9603",
-      "name": "エイチ・アイ・エス",
-      "earnings_date": "2026-12-11",
-      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
-      "market_cap_yen": 73170221040,
-      "price_date": "2026-12-09",
-      "close": 1008.0,
-      "turnover_oku": 2.64,
-      "avg_turnover_20_oku": 3.28,
-      "volume_ratio_5_20": 0.86,
-      "return_5d": 1.41,
-      "return_20d": -7.35,
-      "financials": {
-        "revenue_yen": 386082013184,
-        "period_type": "ttm",
-        "latest_period": null,
-        "data_source": "Yahoo Finance TTM summary, not company IR",
-        "revenue_yoy_pct": null,
-        "operating_income_yoy_pct": null
-      },
-      "analyst_consensus": {
-        "eps_mean": 6.7363,
-        "analyst_count": 2,
-        "period": "0q",
-        "revenue_mean_yen": 112769909500
-      },
-      "prior_reactions": [
-        {
-          "event_date": "2026-09-11",
-          "after_1d_pct": -0.51,
-          "after_3d_pct": -3.49,
-          "after_5d_pct": -2.47,
-          "eps_estimate": -55.2,
-          "eps_actual": -106.9,
-          "eps_surprise_pct": null,
-          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
-        },
-        {
-          "event_date": "2026-06-12",
-          "after_1d_pct": -9.42,
-          "after_3d_pct": -6.85,
-          "after_5d_pct": -4.86,
-          "eps_estimate": 16.3,
-          "eps_actual": -5.72,
-          "eps_surprise_pct": -135.09,
-          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
-        },
-        {
-          "event_date": "2026-03-13",
-          "after_1d_pct": 0.55,
-          "after_3d_pct": 1.19,
-          "after_5d_pct": -6.23,
-          "eps_estimate": 48.9,
-          "eps_actual": 45.86,
-          "eps_surprise_pct": -6.22,
-          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
-        },
-        {
-          "event_date": "2025-12-12",
-          "after_1d_pct": 7.34,
-          "after_3d_pct": 4.34,
-          "after_5d_pct": 5.37,
-          "eps_estimate": 45.16,
-          "eps_actual": 39.3,
-          "eps_surprise_pct": -12.98,
-          "method": "前営業日終値→発表日後の各営業日終値（時刻未調整）"
-        }
-      ],
-      "sources": {
-        "fundamentals": "https://finance.yahoo.com/quote/9603.T/financials/",
-        "estimates": "https://finance.yahoo.com/quote/9603.T/analysis/"
-      },
-      "missing_data": [
-        "Only TTM revenue available; quarterly year-on-year change unknown"
-      ],
-      "news": [
-        {
-          "title": "(株)エイチ・アイ・エス【9603】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pWXVFWnZBdlVDQWp3dUwweGZyNVp0bHFwV1VhbW5ibkxWSjBMMURXUVJTb29paTFPNUxmRGNIcWtIZXdIaDB1OVpZRC1FMkE0djdua3B6NTA3R0NZaHpVb1VrZHl3U2tVbi0xa05rSElZRWk0NEE?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-26T19:02+09:00"
-        },
-        {
-          "title": "エイチ･アイ･エス（9603）【月次業績速報】2026年10月 旅行取扱高状況報告 - 四季報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFcXVjemU1RExDWnJmNVpnTzBfNlBIXzh5ZnZBVk8xQjlJTm83NURjNDVpOFpSelJRSGJXOEZtTkxDZmJtd2tyOWpvMm9wT29Jdm12YV9Paw?oc=5",
-          "source": "四季報オンライン",
-          "published_at": "2026-12-09T11:40+09:00"
-        },
-        {
-          "title": "公益財団法人日本相撲協会とオフィシャルパートナー契約を締結 - https://www.his.co.jp/",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9POFRIZGx2bkt4QjcxZndOTzNDa0hOdm1wcEFiUGJqQUFDQU5PTlJqWDJvaFk5S2tkdmFUanlwOFNUODBpUThuNjk1UUQtdw?oc=5",
-          "source": "https://www.his.co.jp/",
-          "published_at": "2026-11-30T17:00+09:00"
-        },
-        {
-          "title": "米国株23時間取引の開始やFOMC 今週の予定12月6日〜 - 日本経済新聞",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJMzk1bEFXYk9iZVRpdmwzNjBvOS1zdFlldDBMMDlQbFoxa2trMFJ2b2phb3NmUUlRN3RJNThyZ3d5YjhKNlpkTnF0bGRTM1JfdzhjdktlMmNINTcxTThNRHQ2S3ZqWHpoTEF5Vw?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-12-06T00:00+09:00"
-        },
-        {
-          "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LY2d2OWFmSGpJQXZ5UHZieVlQaXNsWk9QTXpNcWNZd3ZWWTZFTjNqaE1JMGJJR3FYeHJvRm41b0tYWm5yU1MyNmtld0JFeU1Ccm9aWFRRcFZOWjJrenM1cw?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-04T17:50+09:00"
-        }
-      ],
-      "research_priority_score": 2,
-      "signals": [
-        {
-          "label": "担当アナリスト数を確認できる市場予想あり",
-          "points": 1
-        },
-        {
-          "label": "過去決算日付近の株価反応データあり",
-          "points": 1
-        }
-      ],
-      "evidence_count": 4,
-      "daily_turnover_to_market_cap_ratio": 0.004,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "2198",
@@ -234,6 +107,12 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUXl1ekI2MDJEdGF1eFgtMUs4dGlENk1iMDRnY3JyZWQycDhmQmcwaENRV1RaeUNVa25COGhEdkxCNTUwc25IcjlPMG5wNVNPZ3FnYTVZRnY?oc=5",
           "source": "Yahoo!ファイナンス",
           "published_at": "2026-12-09T21:08+09:00"
+        },
+        {
+          "title": "【2198】アイ・ケイ・ケイホールディングス：ブライダル大手の新決算はなぜ注目されるのか！増収増益の背景と「次なる一手の成長戦略」を徹底解剖｜さささ - note",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaWEZIVHhDMGl0Y0d1MUpqUG5BaUFFQThwU3hveGxtLUVuckE2b2hOMjk0ZU5CblNOMmhsYXZQOTQzTl96eGVRNERlZmczcDM2alFGemp4bDh5UQ?oc=5",
+          "source": "note",
+          "published_at": "2026-11-27T17:00+09:00"
         }
       ],
       "research_priority_score": 2,
@@ -247,10 +126,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.001,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "9743",
@@ -324,10 +200,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.005,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "9692",
@@ -376,10 +249,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "3491",
@@ -437,10 +307,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.007,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "2929",
@@ -479,10 +346,28 @@
       ],
       "news": [
         {
-          "title": "(株)ファーマフーズ【2929】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NQW14UE4tX0ZYVTFOeDNjRUNIbGFybHpsN3VmUkhXckFiLV9QZEtMekhXb0p1Z0NBdzZsaGNPcnVMSnVxanJpSmdpT3ZoTkFxRV9xR0otUEc4eEZE?oc=5",
+          "title": "ファーマＦ - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1UHJsOUxCUnVtRmJ6Q2hldjlsMDRYREhQdldTVlpSRXJqUDVKSXhxU3pxeU1tMzlPMGdYd2wzcEZTODcybWFGVjY0NmZURVhfUDR1NUhFU0h2aXJscm5EY3J1VXhIbXRQOEE?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T13:30+09:00"
+        },
+        {
+          "title": "ファーマＦ、8-10月期(1Q)経常は赤字拡大で着地 - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90bWVOQTB2Y1ZrQk9xNHYtUklUQ2tXejZfOUpJSVUwMXBkckU1Yjl6LVloSFZPcHZyQk5iS1VPb01Na0RvSUExcC1xV2hkVlJKTVE?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-10T13:30+09:00"
+        },
+        {
+          "title": "【決算速報】ファーマフーズ、1Q経常-3,249百万。(アイフィス株予報) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMEFXNXc1V25sbEJjamVhc3RRWkluQnlUUUNZcmdoVE5nYlk5bTRiVXpyRHptSlR1T1JZSk9VZUlZSHJYVGdPaEZ0dnd4bmVlQVdULXFqNE9vanI1bHhhenFiOVphZHpUOTlMc3ZNdkVwZXFOaHlLM2Z5blRVZGZJcTM0N3Exbkk?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-03T19:02+09:00"
+          "published_at": "2026-12-10T13:30+09:00"
+        },
+        {
+          "title": "【決算速報】ファーマＦ、8-10月期(1Q)経常は赤字拡大で着地(株探ニュース) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlRqOE5fcl9WUlByRmNlakxGSDJyOG9NOU5MbWFJbzl1ams1SWFXQW5YTTEwdnFxWmZ1YTFQWmFKek5tT21RVmphQ3dPWDNMalFiWi1WMHBnOHYyTHU1RHFaOXRJNVMtQVBueFhfaEpDcUFjbEItSHhCbnU3QUJqeVg1QmRmSGs?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T13:30+09:00"
         },
         {
           "title": "12月7～12月11日に決算発表を予定している企業リスト - 四季報オンライン",
@@ -498,10 +383,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.007,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "6184",
@@ -558,16 +440,16 @@
           "published_at": "2026-12-09T15:41+09:00"
         },
         {
-          "title": "本日の決算発表予定 … 積水ハウス、タイミー、ＨｉＪｏＪｏなど 36社 (12月10日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zTk9EV0dLcXF3U3NVdy12cEFtQlBnSFhRQ00zandIcl9nbkpOQjE1aVhPN0FLekdhdXNZU3BxLWZaN2ZDWEtPSTdwQ2ZRZkVyXzlvdVN3TmJ5SGtVWGVxUg?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-10T06:00+09:00"
-        },
-        {
           "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株つぶやき - Yahoo!ファイナンス",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUXl1ekI2MDJEdGF1eFgtMUs4dGlENk1iMDRnY3JyZWQycDhmQmcwaENRV1RaeUNVa25COGhEdkxCNTUwc25IcjlPMG5wNVNPZ3FnYTVZRnY?oc=5",
           "source": "Yahoo!ファイナンス",
           "published_at": "2026-12-09T21:08+09:00"
+        },
+        {
+          "title": "本日の決算発表予定 … 積水ハウス、タイミー、ＨｉＪｏＪｏなど 36社 (12月10日) - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zTk9EV0dLcXF3U3NVdy12cEFtQlBnSFhRQ00zandIcl9nbkpOQjE1aVhPN0FLekdhdXNZU3BxLWZaN2ZDWEtPSTdwQ2ZRZkVyXzlvdVN3TmJ5SGtVWGVxUg?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-10T06:00+09:00"
         }
       ],
       "research_priority_score": 1,
@@ -577,10 +459,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "1433",
@@ -650,10 +529,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.006,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
     },
     {
       "code": "4026",
@@ -705,10 +581,84 @@
           "points": 1
         }
       ],
-      "evidence_count": 3,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 3
+    },
+    {
+      "code": "9603",
+      "name": "エイチ・アイ・エス",
+      "earnings_date": "2026-12-11",
+      "earnings_source": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1204.xlsx",
+      "market_cap_yen": 73170221040,
+      "price_date": "2026-12-09",
+      "close": 1008.0,
+      "turnover_oku": 2.64,
+      "avg_turnover_20_oku": 3.28,
+      "volume_ratio_5_20": 0.86,
+      "return_5d": 1.41,
+      "return_20d": -7.35,
+      "financials": {
+        "revenue_yen": 386082013184,
+        "period_type": "ttm",
+        "latest_period": null,
+        "data_source": "Yahoo Finance TTM summary, not company IR",
+        "revenue_yoy_pct": null,
+        "operating_income_yoy_pct": null
+      },
+      "analyst_consensus": {
+        "eps_mean": 6.7363,
+        "analyst_count": 2,
+        "period": "0q",
+        "revenue_mean_yen": 112769909500
+      },
+      "prior_reactions": [],
+      "sources": {
+        "fundamentals": "https://finance.yahoo.com/quote/9603.T/financials/",
+        "estimates": "https://finance.yahoo.com/quote/9603.T/analysis/"
+      },
+      "missing_data": [
+        "Only TTM revenue available; quarterly year-on-year change unknown",
+        "Historical earnings dates or surrounding daily price data unavailable"
+      ],
+      "news": [
+        {
+          "title": "(株)エイチ・アイ・エス【9603】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pWXVFWnZBdlVDQWp3dUwweGZyNVp0bHFwV1VhbW5ibkxWSjBMMURXUVJTb29paTFPNUxmRGNIcWtIZXdIaDB1OVpZRC1FMkE0djdua3B6NTA3R0NZaHpVb1VrZHl3U2tVbi0xa05rSElZRWk0NEE?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-26T19:02+09:00"
+        },
+        {
+          "title": "エイチ･アイ･エス（9603）【月次業績速報】2026年10月 旅行取扱高状況報告 - 四季報オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFcXVjemU1RExDWnJmNVpnTzBfNlBIXzh5ZnZBVk8xQjlJTm83NURjNDVpOFpSelJRSGJXOEZtTkxDZmJtd2tyOWpvMm9wT29Jdm12YV9Paw?oc=5",
+          "source": "四季報オンライン",
+          "published_at": "2026-12-09T11:40+09:00"
+        },
+        {
+          "title": "公益財団法人日本相撲協会とオフィシャルパートナー契約を締結 - https://www.his.co.jp/",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9POFRIZGx2bkt4QjcxZndOTzNDa0hOdm1wcEFiUGJqQUFDQU5PTlJqWDJvaFk5S2tkdmFUanlwOFNUODBpUThuNjk1UUQtdw?oc=5",
+          "source": "https://www.his.co.jp/",
+          "published_at": "2026-11-30T17:00+09:00"
+        },
+        {
+          "title": "米国株23時間取引の開始やFOMC 今週の予定12月6日〜 - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJMzk1bEFXYk9iZVRpdmwzNjBvOS1zdFlldDBMMDlQbFoxa2trMFJ2b2phb3NmUUlRN3RJNThyZ3d5YjhKNlpkTnF0bGRTM1JfdzhjdktlMmNINTcxTThNRHQ2S3ZqWHpoTEF5Vw?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-06T00:00+09:00"
+        },
+        {
+          "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LY2d2OWFmSGpJQXZ5UHZieVlQaXNsWk9QTXpNcWNZd3ZWWTZFTjNqaE1JMGJJR3FYeHJvRm41b0tYWm5yU1MyNmtld0JFeU1Ccm9aWFRRcFZOWjJrenM1cw?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-04T17:50+09:00"
+        }
+      ],
+      "research_priority_score": 1,
+      "signals": [
+        {
+          "label": "担当アナリスト数を確認できる市場予想あり",
+          "points": 1
+        }
+      ],
+      "evidence_count": 3
     },
     {
       "code": "4441",
@@ -743,34 +693,34 @@
       ],
       "news": [
         {
+          "title": "トビラシステムズ[4441]：2026年10月期通期決算説明資料の解説 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVFVRFY5dkY5RGp3M3VsNEZCTmtobEhDRjV6TUZuSmdzLW1HQ1U1eTBZdkp3d1pHdlkwUndSUlctd3B1WEJiOVlicHNIQlU0ajctV0tzVzVVVk5xOGZJazFUYk95amZwRjNnalllUTJKay1Hc0ZIZE10dXVkUVYtek9MalhHQ1VWMWZQdzVfc0taV1V2V1ZQWXVaV05YQ2wxUGVfeXk3VENqMUduR3dLd01jRGlIYnJLOTVkRnBlbFFwVWI5NFJydm1HT2Q?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T12:00+09:00"
+        },
+        {
           "title": "トビラシステムズ(株)【4441】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94YzhlV3hjQjVubHN6eGowREFiTUNKc04ydkhYQ2pZRldyeUZ3RDMxUnFzVnVyTDBOZnR3bkZPM1pkQnZ2S1VMbDRhVVh3WmRBTXlUcEZ5RWU3cFRS?oc=5",
           "source": "Yahoo!ファイナンス",
           "published_at": "2026-12-03T19:02+09:00"
         },
         {
-          "title": "プロディライト---トビラシステムズとの資本業務提携後初のサービス連携、迷惑電話対策機能を追加 - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DbGFkbnhKbjh1OHZCWGkzMkpIZFo5eVNnQjd1Sm1UakxWWUIzQXRMTkJ2UmZjYkFkR253S2dzLVU3d3hHNlR2M1FjQXhGV25JdlE?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-03T18:26+09:00"
+          "title": "トビラシステムズ[4441]：2026年10月期通期決算説明動画公開のお知らせ 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SVZZbHJJSUVtcHRJTHJhNXJpM2puUXBCT3dUVzRUbDdaaHVvdno2bkxOUmVONno5eVpPakFSV3RVSGVTZUpXcjh0ekdlQ3JxTDV2by1LNUZiek9tVWg3c0l4bkxSandWR0E?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T13:00+09:00"
         },
         {
-          "title": "12月7～12月11日に決算発表を予定している企業リスト - 四季報オンライン",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85UXdOT3ZfWGhtS2tBSld4cThDSWdLOEhhZ0o5TUgwS0ZPeHdCTjF0R3JZeVhLUDV1aTkzbkVCN3d5NUlMUHZ4WUxTT2RNX2Q2bEw5cmF1VQ?oc=5",
-          "source": "四季報オンライン",
-          "published_at": "2026-12-06T18:00+09:00"
+          "title": "【通期決算発表】 トビラシステムズ：迷惑情報フィルタ事業を展開。モバイル向け…(フィスコ) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbW4tT1lzVHctWG9IQWR5RllKcEIzRXpVUnZFaHlQampSb0o4aU5jcENBSTRIVHJiSV82ZTNESF9LWkZZZ2FDanE2TXJ2dVhjaU5kRkdUYjhXOHUxVGhrTFQ3V2ZLNVlUd1o0OUJjS0I2dGtER2VvVFAyaTBObE5oRjlHcnp2M1E?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T13:01+09:00"
         },
         {
-          "title": "プロディライトとトビラシステムズ、資本業務提携後初のサービス連携 - PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16VjRVaTd6MFpkYjFGQWFGS0NaeGZhZ2ROazEzWUVZMGtPaG9pWE42U3c4M3lxYU5KTDl2aUVuOXRITWxGZV9zNkpYdTRZXzhkOUMzSTlid2xPMFFoS2FKRkVtNFJKLXBtOWc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-12-03T15:30+09:00"
-        },
-        {
-          "title": "【明日の好悪材料】を開示情報でチェック！ (12月9日発表分) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nYTRjeWREMmppS3VGOS04QS1kZGVoZWd2cTVrWEt6TGMyT2NyTHB0Q24tRzdHRnFsWXlDbmhSR2x5NW1HNWY2dHRQTG9QVHFHNVFLR3BvWUc0RHJuZlVaOA?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-09T20:00+09:00"
+          "title": "【決算速報】トビラシステムズ、経常小幅増益。事前予想を上回る(アイフィス株予報) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjZWZWlGYVBQSm1KUDZ0LVc4WF9JemVZLXVTZjc2WWJfS21fUHZNWFF6aUdpTS13TXBfMW1xRXFhcjNJMjFpSUNBTnJvSl9BRWM1Y2I5bW12bUZqS25HYlp2b0U0T1hNZXQ1WFFUQzVlRVZlemxpMWpIUjhfMm0tdWg2VUMwb3M?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T12:00+09:00"
         }
       ],
       "research_priority_score": 1,
@@ -780,10 +730,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.001,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "2163",
@@ -818,34 +765,34 @@
       ],
       "news": [
         {
-          "title": "明日の決算発表予定 積水ハウス、タイミーなど36社 (12月9日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NlFSN2xJSkRSb2FoNURxTDdfdDNxSDczQzdndmlNYWJSaFNBY0RFRWZEY2tCbUkxSElEUVdUb0JoSGhiWlllUlZmYlpJRW5FQlhiZk8taHFzMDlZWEt3aw?oc=5",
+          "title": "アルトナー[2163]：2027年１月期 第３四半期決算短信〔日本基準〕（連結） 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcFFHMWZVdnE5SklhajJ3ZUI2OEx4ZVdCb0M1X1htYURNeWxCUjgwdmFOT05xTUFPQ3RXLVdia2xmUzA0dlVjOTRHb1pzRlNvYmVhWG1mNjg4Z0VVOVZtdm5tdEdyX0xoaHIwUGVjQUR2eVJDdWZRVmVJQm9rbVdEWFdpamIzWFVyTnFZOFlIN0VVZk1YTGxCeEVpWkpteGJNM0YtNG9Zc3JBMUFPcmU5YjdUTEVoQjJOVVV3ZVlLeVNDWWxIdXdlcDh5MU8?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T14:00+09:00"
+        },
+        {
+          "title": "【決算速報】アルトナー、2-10月期(3Q累計)経常が13％増益で着地・8-10月期も19％増益(株探ニュース) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdXhVbmROWmY4cm40YXZOajRHMVdXMkd2TFc5UmVXN2NwQUZPTU9yb1FmeVFrQWFCdzJUNjQ3ZF9tcDJWLVNoNGtzTzNpclNPTHJpbmhfdE5wWUFxcm9aUVBOMHVOQ0ZNaXd6NmFBTlVPMUNFR0NSUFVBZWZ1bG96S0xHTXk5VGc?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T14:00+09:00"
+        },
+        {
+          "title": "アルトナー、2-10月期(3Q累計)経常が13％増益で着地・8-10月期も19％増益 - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lRFpOdm8zb2NMdVdrTWlaRFVyUDdPV2VNX2xIdURYRG4wRG42ZjUxbVZ6YWgwRTJIOHhHNTRvNzViSERNbmRCV2hlMEJyN09RcGNkMUlCSWlLODBYNG1BeWNn?oc=5",
           "source": "株探",
+          "published_at": "2026-12-10T14:00+09:00"
+        },
+        {
+          "title": "決算速報＞アルトナー、２７年１月期第３四半期決算は純利益７．６％増(ウエルスアドバイザー) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1BXRGtETVdEZXZhTG1XNjFVemRMcGd4TGlZU0tEcEY3c2M3YlNUQjF2NW9sMFJicHFjZ0VRcEMyMFhVVDNWYnJVWW1sZWR2ekh1WmdLZFpLZ1hBZnRSWFhQZXRfUXJsQldzX3pXTTduQmpybEhib0x5cUZvTXBYd3NCb2o2V0k?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T14:00+09:00"
+        },
+        {
+          "title": "明日の決算発表予定 積水ハウス、タイミーなど36社 (12月9日)(株探ニュース) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelVNTG05aGVxa0NMMF9rUlBQWmxzRi10RTRiSVN3cF9OZnRFQXpjVzhIQjlmN2tYbktQbGQ4VzFBR2RQWGU2R0l5RzkxMHpVdTA2MThnN25kSXpLdXIzS2N0emEtZlVxbW4xSFVNWWpTOE01YzRhUEVwVFJBT2tKamVTUHE4UTA?oc=5",
+          "source": "Yahoo!ファイナンス",
           "published_at": "2026-12-09T15:41+09:00"
-        },
-        {
-          "title": "本日の決算発表予定 … 積水ハウス、タイミー、ＨｉＪｏＪｏなど 36社 (12月10日)(株探ニュース) - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdHJmeEh6RzJhZGJGdEhmaXExSVg4MkNUMjBpNHZGQm5wLVFJc1p2cUFmbUFDQlB0MzFYSmNNMVdzQklTQkxTNmdSLUxKUi16VGdMMUlrNzNST3p4cXNZZEVKY0xPamw1WGZGdUZRLWhyejN0NzdHbkFua095VzZTNWRhVFhLMU0?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-10T06:00+09:00"
-        },
-        {
-          "title": "★本日の【サプライズ決算】速報 (12月09日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FY0t6UkZzZFBIWldIZDRwb3RzM21jdVFKLXdUY2FhaklwTVVtT0ZROU5RaVFxQkF3eXg4VklGTE5zM3o0WGxfWGNJbFFLYjFrdHVIc25USXVhaFZyMVdVaw?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-09T17:05+09:00"
-        },
-        {
-          "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株つぶやき - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUXl1ekI2MDJEdGF1eFgtMUs4dGlENk1iMDRnY3JyZWQycDhmQmcwaENRV1RaeUNVa25COGhEdkxCNTUwc25IcjlPMG5wNVNPZ3FnYTVZRnY?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-09T21:08+09:00"
-        },
-        {
-          "title": "★本日の【イチオシ決算】 エニーカラー、Ｂ＆Ｐ、アシックス (12月9日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3NTJHSEkyX2cxZDVGdTM4c2NBVXdmeGZieXlRLTBxUG0zWXVrN2NsamRvSk4zR1FPZUtmelN0N2FQVzlZM0NCSDZob3FqLTZicXRROVBUdVoxV0xYZV9QWg?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-09T19:06+09:00"
         }
       ],
       "research_priority_score": 1,
@@ -855,10 +802,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "9636",
@@ -893,16 +837,16 @@
       ],
       "news": [
         {
-          "title": "★本日の【サプライズ決算】速報 (12月09日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FY0t6UkZzZFBIWldIZDRwb3RzM21jdVFKLXdUY2FhaklwTVVtT0ZROU5RaVFxQkF3eXg4VklGTE5zM3o0WGxfWGNJbFFLYjFrdHVIc25USXVhaFZyMVdVaw?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-09T17:05+09:00"
-        },
-        {
           "title": "明日の決算発表予定 積水ハウス、タイミーなど36社 (12月9日) - 株探",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NlFSN2xJSkRSb2FoNURxTDdfdDNxSDczQzdndmlNYWJSaFNBY0RFRWZEY2tCbUkxSElEUVdUb0JoSGhiWlllUlZmYlpJRW5FQlhiZk8taHFzMDlZWEt3aw?oc=5",
           "source": "株探",
           "published_at": "2026-12-09T15:41+09:00"
+        },
+        {
+          "title": "★本日の【サプライズ決算】速報 (12月09日) - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FY0t6UkZzZFBIWldIZDRwb3RzM21jdVFKLXdUY2FhaklwTVVtT0ZROU5RaVFxQkF3eXg4VklGTE5zM3o0WGxfWGNJbFFLYjFrdHVIc25USXVhaFZyMVdVaw?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-09T17:05+09:00"
         },
         {
           "title": "【決算カレンダー】ゲーム・エンタメ関連企業の26年8～10月決算発表は本日のエイチームHDからスタート 新作動向に関心集まるcolyとアピリッツ - gamebiz【ゲームビズ】",
@@ -930,10 +874,7 @@
           "points": 1
         }
       ],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.0,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "7777",
@@ -982,10 +923,7 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.011,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "2983",
@@ -1032,6 +970,12 @@
           "published_at": "2026-12-06T18:00+09:00"
         },
         {
+          "title": "東証グロース（大引け）＝値上がり優勢、Ｈｍｃｏｍｍ、データＨＲがS高 - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVWDVwTGI5ak5pU0NLd1QtZGxzYWFGRXFzLTNnZWVDX1lyQ2xjb1Vpa2hNaWN5R0N3S3dYNlZhaVdJajJkNzhJOWxxZ3hvNGxiYXVYUFRkam5qZ29JRWZ4cw?oc=5",
+          "source": "株探",
+          "published_at": "2026-12-01T15:33+09:00"
+        },
+        {
           "title": "東証グロース（前引け）＝値上がり優勢、Ｈｍｃｏｍｍ、データセクが一時S高 - 株探",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sS1U2UEpMWlBRdnNwUkFTWllHLTlDNzB3NWFGNzZjdl9DYkg1MHh6ZGxGZnhnaTJ0YV9nbEtONFNIUVUzSFNXOVBxdFdfcjRmRUJSTFltcWNoTWM3dUZ2bg?oc=5",
           "source": "株探",
@@ -1040,10 +984,7 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.006,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "8927",
@@ -1092,10 +1033,7 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.006,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "6535",
@@ -1130,36 +1068,39 @@
       ],
       "news": [
         {
-          "title": "本日の決算発表予定 … 積水ハウス、タイミー、ＨｉＪｏＪｏなど 36社 (12月10日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zTk9EV0dLcXF3U3NVdy12cEFtQlBnSFhRQ00zandIcl9nbkpOQjE1aVhPN0FLekdhdXNZU3BxLWZaN2ZDWEtPSTdwQ2ZRZkVyXzlvdVN3TmJ5SGtVWGVxUg?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-10T06:00+09:00"
+          "title": "アイモバイル[6535]：2027年７月期 第１四半期決算説明資料 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qR29NcVJyLXZrbENEc0Jqb1Nscm5mQUV4dlNLRWZlcEY3YWhFNGEtRHFCX1JwWVlWbm5LdERGR2RCNGRSZFlTOUxjcjlhXzc4Y29YRnVtaGswNTlQODFRQnFXdGZhMUstRUE?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T12:00+09:00"
         },
         {
-          "title": "★本日の【サプライズ決算】速報 (12月09日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FY0t6UkZzZFBIWldIZDRwb3RzM21jdVFKLXdUY2FhaklwTVVtT0ZROU5RaVFxQkF3eXg4VklGTE5zM3o0WGxfWGNJbFFLYjFrdHVIc25USXVhaFZyMVdVaw?oc=5",
+          "title": "アイモバイル、8-10月期(1Q)経常は54倍増益で着地 - 株探",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhS0xZVjZldWVRMWMxdzVRczBNQXdwU1VmUkxpVm1jU0V4cGNiVUVqd3l2aThZNUs3T25pb3NZYUo2Rzk0SFRaNl9YV19jUzkwS1E?oc=5",
           "source": "株探",
-          "published_at": "2026-12-09T17:05+09:00"
+          "published_at": "2026-12-10T12:00+09:00"
         },
         {
-          "title": "ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株つぶやき - Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUXl1ekI2MDJEdGF1eFgtMUs4dGlENk1iMDRnY3JyZWQycDhmQmcwaENRV1RaeUNVa25COGhEdkxCNTUwc25IcjlPMG5wNVNPZ3FnYTVZRnY?oc=5",
+          "title": "【決算速報】アイモバイル、8-10月期(1Q)経常は54倍増益で着地(株探ニュース) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakMwOUdnVzFaV1BpYUR6TWhRTktXZXhsbjNRWnFOUzA4NzRHb05VRnIxNEtkNmRrdVVwOVVHRWVWa0l5VWpYaFdDZDR1NW1kcFN1SDNXbUt4ZHcyUEdleGRtd0d4bXdfVUphd3pIY1ZjaFBSV3dzYmZHOTNuZUVqTEx4V1M3Nzg?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-09T21:08+09:00"
+          "published_at": "2026-12-10T12:01+09:00"
         },
         {
-          "title": "明日の決算発表予定 積水ハウス、タイミーなど36社 (12月9日) - 株探",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NlFSN2xJSkRSb2FoNURxTDdfdDNxSDczQzdndmlNYWJSaFNBY0RFRWZEY2tCbUkxSElEUVdUb0JoSGhiWlllUlZmYlpJRW5FQlhiZk8taHFzMDlZWEt3aw?oc=5",
-          "source": "株探",
-          "published_at": "2026-12-09T15:41+09:00"
+          "title": "決算速報＞アイモバイル、２７年７月期第１四半期決算は純利益１５．９億円(ウエルスアドバイザー) - Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3BaYjBaSmdQOGNENGZxLXFqVGQ5cHZnXzJoRmpjVWpQOERRSVMyYXhUU1FBcXJKdVg4YlROa2ZYUjVIamVaZ0hOTTBiX3pKVG9zcWRxY3UySktxb0c5anMwSjBrSXZkNkxXRExiSk5ERm5TaTZPZks1OVJvQ2lRV3VqcHFZekk?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-10T12:00+09:00"
+        },
+        {
+          "title": "アイモバイル - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLU8wTU40RThFREdtSUxLd3pvdFR6NWh2UkhXV001aEU5SVhLUi1HRFlnM21BMDBmLS1OSlAwREV4cFdsU3VjTnQzSTRNV2RVSnV0QjNkM1Fhak4zT0JXaTJqdHBVd1RFNlFfMzM4TUxsWlk2LS1WV2VycWVyeEg2ZnI2TndGXzE1RXF1aTIzejYza3p6MTJHVFpEb0ExcVkyX3o4NkpOYW93LUtHMDZUaDZkWkd4eUNJd01NTkMyc2pnLVBVVWZkSU5iSFk?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-10T12:00+09:00"
         }
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "2294",
@@ -1220,10 +1161,7 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.002,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "7682",
@@ -1266,10 +1204,7 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.001,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     },
     {
       "code": "4996",
@@ -1336,23 +1271,9 @@
       ],
       "research_priority_score": 0,
       "signals": [],
-      "evidence_count": 2,
-      "daily_turnover_to_market_cap_ratio": 0.005,
-      "quality_flags": [],
-      "quality_review_required": false
+      "evidence_count": 2
     }
   ],
   "count": 20,
-  "method": "Research PRIORITY only; no probability of an earnings beat. TTM revenue is not quarterly results. Prior reactions, if any, are based on historical JPX scheduled dates, not verified disclosure times.",
-  "coverage": {
-    "screened": 20,
-    "official_ir_verified": 0,
-    "quarterly_or_annual_yahoo": 0,
-    "ttm_reference_only": 20,
-    "market_analyst_estimates": 9,
-    "historical_scheduled_event_reactions": 1,
-    "news_links": 19
-  },
-  "quality_review_count": 0,
-  "quality_rule": "Heuristic only. Large turnover/volume/returns are not proof of bad data, good earnings or stock-split."
+  "method": "調査優先度は公開価格・出来高・取得できた四半期業績等のみ。買い推奨や決算予測確率ではありません。"
 }

@@ -1,194 +1,111 @@
 {
-  "schema": 4,
-  "updated_at": "2026-12-09T12:49:07+09:00",
+  "schema": 1,
+  "updated_at": "2026-12-10T14:57:16+09:00",
+  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
   "coverage": {
     "candidates": 20,
-    "with_history": 20,
-    "events": 93,
-    "new_events": 0
+    "with_history": 16,
+    "events": 56
   },
-  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
     {
-      "code": "2751",
-      "name": "テンポスホールディングス",
+      "code": "9632",
+      "name": "スバル興業",
       "events": [
         {
-          "event_date": "2026-09-09",
+          "event_date": "2026-09-08",
           "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260908533128",
-          "headline": "2027年4月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-09-08",
-          "baseline_close": 3775.0,
-          "next_session_date": "2026-09-10",
-          "next_close_pct": -3.05,
-          "after_3d_pct": -5.3,
-          "after_5d_pct": -5.17,
+          "source_url": "https://irbank.net/9632/140120260908532897",
+          "headline": "2027年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-09-07",
+          "baseline_close": 3610.0,
+          "next_session_date": "2026-09-09",
+          "next_close_pct": -2.91,
+          "after_3d_pct": -2.77,
+          "after_5d_pct": -2.49,
           "price_source": "Yahoo Finance 日足"
         },
         {
           "event_date": "2026-06-10",
           "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260610567076",
-          "headline": "2026年4月期決算短信〔日本基準〕(連結)",
+          "source_url": "https://irbank.net/9632/140120260608565578",
+          "headline": "2027年1月期第1四半期決算短信〔日本基準〕(連結)",
           "baseline_date": "2026-06-09",
-          "baseline_close": 3580.0,
+          "baseline_close": 3725.0,
           "next_session_date": "2026-06-11",
-          "next_close_pct": 1.96,
-          "after_3d_pct": 4.05,
-          "after_5d_pct": 3.77,
+          "next_close_pct": -2.95,
+          "after_3d_pct": -2.55,
+          "after_5d_pct": -5.37,
           "price_source": "Yahoo Finance 日足"
         },
         {
-          "event_date": "2026-03-11",
+          "event_date": "2026-03-16",
           "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260311579423",
-          "headline": "2026年4月期第3四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-03-10",
-          "baseline_close": 4030.0,
-          "next_session_date": "2026-03-12",
-          "next_close_pct": 0.25,
-          "after_3d_pct": -1.61,
-          "after_5d_pct": -0.62,
+          "source_url": "https://irbank.net/9632/140120260316582150",
+          "headline": "2026年1月期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-03-13",
+          "baseline_close": 3550.0,
+          "next_session_date": "2026-03-17",
+          "next_close_pct": 0.14,
+          "after_3d_pct": 3.8,
+          "after_5d_pct": 2.68,
           "price_source": "Yahoo Finance 日足"
         },
         {
-          "event_date": "2025-12-10",
+          "event_date": "2025-12-09",
           "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120251208515868",
-          "headline": "2026年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-12-09",
-          "baseline_close": 3500.0,
-          "next_session_date": "2025-12-11",
-          "next_close_pct": -0.57,
-          "after_3d_pct": -0.14,
-          "after_5d_pct": 0.14,
+          "source_url": "https://irbank.net/9632/140120251209516504",
+          "headline": "2026年1月期第3四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-12-08",
+          "baseline_close": 3200.0,
+          "next_session_date": "2025-12-10",
+          "next_close_pct": -2.5,
+          "after_3d_pct": -5.0,
+          "after_5d_pct": -2.34,
           "price_source": "Yahoo Finance 日足"
         },
         {
-          "event_date": "2025-09-10",
+          "event_date": "2025-09-08",
           "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120250909555248",
-          "headline": "2026年4月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-09-09",
-          "baseline_close": 3490.0,
-          "next_session_date": "2025-09-11",
-          "next_close_pct": -1.0,
-          "after_3d_pct": -0.86,
-          "after_5d_pct": -0.72,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-06-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120250610586575",
-          "headline": "2025年4月期決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-06-10",
-          "baseline_close": 3415.0,
-          "next_session_date": "2025-06-12",
-          "next_close_pct": -0.29,
-          "after_3d_pct": -1.76,
-          "after_5d_pct": -1.76,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-03-12",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120250311591658",
-          "headline": "2025年4月期第3四半期決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-03-11",
-          "baseline_close": 3600.0,
-          "next_session_date": "2025-03-13",
-          "next_close_pct": -1.81,
-          "after_3d_pct": 1.25,
-          "after_5d_pct": 1.11,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2024-12-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120241211536703",
-          "headline": "2025年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2024-12-10",
-          "baseline_close": 3500.0,
-          "next_session_date": "2024-12-12",
-          "next_close_pct": -2.71,
-          "after_3d_pct": -2.14,
-          "after_5d_pct": -2.0,
+          "source_url": "https://irbank.net/9632/140120250908554509",
+          "headline": "2026年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-09-05",
+          "baseline_close": 3640.0,
+          "next_session_date": "2025-09-09",
+          "next_close_pct": -3.16,
+          "after_3d_pct": -6.04,
+          "after_5d_pct": -6.73,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2751/ir: HTTP 403",
-        "https://irbank.net/2751: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "4026",
-      "name": "神島化学工業",
+      "code": "2198",
+      "name": "アイ・ケイ・ケイホールディングス",
       "events": [
         {
           "event_date": "2026-09-10",
           "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4026/140120130905020126",
-          "headline": "平成26年4月期第1四半期決算短信〔日本基準〕(非連結)（15:00）",
+          "source_url": "https://irbank.net/2198/140120131126064514",
+          "headline": "平成25年10月期決算短信〔日本基準〕(連結)（12:00）",
           "discovered_via": "IR BANK 銘柄別開示一覧",
           "baseline_date": "2026-09-09",
-          "baseline_close": 1655.0,
+          "baseline_close": 772.0,
           "next_session_date": "2026-09-11",
-          "next_close_pct": -5.74,
-          "after_3d_pct": -7.01,
-          "after_5d_pct": -5.86,
+          "next_close_pct": 0.0,
+          "after_3d_pct": 0.91,
+          "after_5d_pct": 0.91,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/4026/ir: HTTP 403",
-        "https://irbank.net/4026: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "6184",
-      "name": "鎌倉新書",
-      "events": [
-        {
-          "event_date": "2026-11-04",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/6184/140120151210465875",
-          "headline": "平成28年1月期第3四半期決算短信〔日本基準〕(非連結)（15:30）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-02",
-          "baseline_close": 579.0,
-          "next_session_date": "2026-11-05",
-          "next_close_pct": 2.76,
-          "after_3d_pct": -0.52,
-          "after_5d_pct": 2.42,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-11",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaF9NTW5qZ2IxSEtnSVI0dV9JZlpEbTZ0RndJeGdjMXptSUNQZUE2aVMxTWdJZzFzWnZ4NXZuRTU5SzVycmR5NnZBTWc3ajl6Vmx6S1NubzRJbkNQYnFQYXgtUzVDTHVrRUE?oc=5",
-          "headline": "鎌倉新書[6184]：2027年１月期 第１四半期決算短信〔日本基準〕(連結) 2026年6月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-06-10",
-          "baseline_close": 457.0,
-          "next_session_date": "2026-06-12",
-          "next_close_pct": 4.38,
-          "after_3d_pct": 5.69,
-          "after_5d_pct": 8.75,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/6184/ir: HTTP 403",
-        "https://irbank.net/6184: HTTP 403"
-      ],
-      "new_events": 0
+      "code": "9743",
+      "name": "丹青社",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "9692",
@@ -274,477 +191,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9692/ir: HTTP 403",
-        "https://irbank.net/9692: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "1433",
-      "name": "ベステラ",
-      "events": [
-        {
-          "event_date": "2026-11-20",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/1433/140120150904491288",
-          "headline": "平成28年1月期第2四半期決算短信〔日本基準〕(非連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-19",
-          "baseline_close": 1126.0,
-          "next_session_date": "2026-11-24",
-          "next_close_pct": -2.75,
-          "after_3d_pct": -2.58,
-          "after_5d_pct": -0.71,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/1433/ir: HTTP 403",
-        "https://irbank.net/1433: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2198",
-      "name": "アイ・ケイ・ケイホールディングス",
-      "events": [
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2198/140120131126064514",
-          "headline": "平成25年10月期決算短信〔日本基準〕(連結)（12:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 772.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": 0.0,
-          "after_3d_pct": 0.91,
-          "after_5d_pct": 0.91,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2198/ir: HTTP 403",
-        "https://irbank.net/2198: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "5132",
-      "name": "ｐｌｕｓｚｅｒｏ",
-      "events": [
-        {
-          "event_date": "2026-09-09",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuUmktOVpxQmppek9pZ0tBS0FJT2RSWi1KZGtyMUduSFY0SWtwMFlHNXp3aXlxQTFra1pwQWVlUkgzZ2VfR2l5S19PWjFNQklhbVNvb3Z6ZmpiNzF6alZ0M3JuUTIyYzBDRkE?oc=5",
-          "headline": "ｐｌｕｓｚｅｒｏ[5132]：2026年10月期第３四半期決算短信〔日本基準〕(非連結) 2026年9月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-08",
-          "baseline_close": 2121.0,
-          "next_session_date": "2026-09-10",
-          "next_close_pct": -13.44,
-          "after_3d_pct": -8.77,
-          "after_5d_pct": -7.54,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120260610567316",
-          "headline": "2026年10月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2026-06-09",
-          "baseline_close": 1437.0,
-          "next_session_date": "2026-06-11",
-          "next_close_pct": 8.42,
-          "after_3d_pct": 26.03,
-          "after_5d_pct": 33.4,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120260311579719",
-          "headline": "2026年10月期第1四半期決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2026-03-10",
-          "baseline_close": 2247.0,
-          "next_session_date": "2026-03-12",
-          "next_close_pct": -5.83,
-          "after_3d_pct": -5.21,
-          "after_5d_pct": 6.14,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120251210517269",
-          "headline": "2025年10月期決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2025-12-09",
-          "baseline_close": 3535.0,
-          "next_session_date": "2025-12-11",
-          "next_close_pct": -19.09,
-          "after_3d_pct": -17.17,
-          "after_5d_pct": -21.9,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120250910555681",
-          "headline": "2025年10月期第3四半期決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2025-09-09",
-          "baseline_close": 3970.0,
-          "next_session_date": "2025-09-11",
-          "next_close_pct": -2.02,
-          "after_3d_pct": -0.88,
-          "after_5d_pct": -6.17,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-06-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120250611586964",
-          "headline": "2025年10月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-06-10",
-          "baseline_close": 3440.0,
-          "next_session_date": "2025-06-12",
-          "next_close_pct": 8.87,
-          "after_3d_pct": 7.27,
-          "after_5d_pct": 7.85,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-03-12",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120250312592375",
-          "headline": "2025年10月期第1四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-03-11",
-          "baseline_close": 2397.0,
-          "next_session_date": "2025-03-13",
-          "next_close_pct": 0.54,
-          "after_3d_pct": -1.13,
-          "after_5d_pct": 1.17,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2024-12-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120241211536813",
-          "headline": "2024年10月期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2024-12-10",
-          "baseline_close": 2232.0,
-          "next_session_date": "2024-12-12",
-          "next_close_pct": 16.76,
-          "after_3d_pct": 18.19,
-          "after_5d_pct": 24.28,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/5132/ir: HTTP 403",
-        "https://irbank.net/5132: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "7678",
-      "name": "あさくま",
-      "events": [
-        {
-          "event_date": "2026-09-09",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260908533265",
-          "headline": "2027年1月期第2四半期(中間期)決算短信[日本基準](非連結)",
-          "baseline_date": "2026-09-08",
-          "baseline_close": 3295.0,
-          "next_session_date": "2026-09-10",
-          "next_close_pct": -0.76,
-          "after_3d_pct": 4.4,
-          "after_5d_pct": 10.47,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260609566839",
-          "headline": "2027年1月期第1四半期決算短信[日本基準](非連結)",
-          "baseline_date": "2026-06-09",
-          "baseline_close": 3235.0,
-          "next_session_date": "2026-06-11",
-          "next_close_pct": -3.71,
-          "after_3d_pct": -8.66,
-          "after_5d_pct": -10.36,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260309578531",
-          "headline": "2026年1月期決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2026-03-10",
-          "baseline_close": 2375.0,
-          "next_session_date": "2026-03-12",
-          "next_close_pct": -0.21,
-          "after_3d_pct": -0.53,
-          "after_5d_pct": 1.89,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120251204515012",
-          "headline": "2026年1月期第3四半期決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2025-12-09",
-          "baseline_close": 2267.5,
-          "next_session_date": "2025-12-11",
-          "next_close_pct": 1.1,
-          "after_3d_pct": 4.74,
-          "after_5d_pct": 4.19,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120250905554015",
-          "headline": "2026年1月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
-          "baseline_date": "2025-09-09",
-          "baseline_close": 2157.5,
-          "next_session_date": "2025-09-11",
-          "next_close_pct": -2.9,
-          "after_3d_pct": -2.09,
-          "after_5d_pct": -2.78,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-06-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120250610585942",
-          "headline": "2026年1月期第1四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-06-10",
-          "baseline_close": 2160.0,
-          "next_session_date": "2025-06-12",
-          "next_close_pct": 1.39,
-          "after_3d_pct": 0.93,
-          "after_5d_pct": 0.81,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-03-13",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120250311591898",
-          "headline": "2025年1月期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-03-12",
-          "baseline_close": 1932.5,
-          "next_session_date": "2025-03-14",
-          "next_close_pct": 3.23,
-          "after_3d_pct": 5.69,
-          "after_5d_pct": 3.49,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2024-12-12",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120241211537064",
-          "headline": "2025年1月期第3四半期決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2024-12-11",
-          "baseline_close": 2010.0,
-          "next_session_date": "2024-12-13",
-          "next_close_pct": 1.12,
-          "after_3d_pct": 1.62,
-          "after_5d_pct": 1.49,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/7678/ir: HTTP 403",
-        "https://irbank.net/7678: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2217",
-      "name": "モロゾフ",
-      "events": [
-        {
-          "event_date": "2026-09-15",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120131122063531",
-          "headline": "平成26年1月期第3四半期決算短信〔日本基準〕(非連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-09-14",
-          "baseline_close": 1483.0,
-          "next_session_date": "2026-09-16",
-          "next_close_pct": 0.0,
-          "after_3d_pct": 0.54,
-          "after_5d_pct": 1.01,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-09-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260910533928",
-          "headline": "2027年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-09-10",
-          "baseline_close": 1483.0,
-          "next_session_date": "2026-09-14",
-          "next_close_pct": 0.0,
-          "after_3d_pct": 0.0,
-          "after_5d_pct": 0.54,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-09",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260608565390",
-          "headline": "2027年1月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-06-08",
-          "baseline_close": 1474.0,
-          "next_session_date": "2026-06-10",
-          "next_close_pct": 0.81,
-          "after_3d_pct": 2.04,
-          "after_5d_pct": 2.58,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-13",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260312580243",
-          "headline": "2026年1月期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-03-12",
-          "baseline_close": 1516.0,
-          "next_session_date": "2026-03-16",
-          "next_close_pct": -2.9,
-          "after_3d_pct": -1.52,
-          "after_5d_pct": -3.17,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120251210517240",
-          "headline": "2026年1月期第3四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-12-10",
-          "baseline_close": 1543.0,
-          "next_session_date": "2025-12-12",
-          "next_close_pct": -3.56,
-          "after_3d_pct": -2.27,
-          "after_5d_pct": -1.81,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120250910555454",
-          "headline": "2026年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-09-10",
-          "baseline_close": 1557.0,
-          "next_session_date": "2025-09-12",
-          "next_close_pct": 1.8,
-          "after_3d_pct": 0.32,
-          "after_5d_pct": 1.35,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2217/ir: HTTP 403",
-        "https://irbank.net/2217: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "7777",
-      "name": "スリー・ディー・マトリックス",
-      "events": [
-        {
-          "event_date": "2026-11-24",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120131206069385",
-          "headline": "平成26年4月期第2四半期決算短信〔日本基準〕(連結)（15:30）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-20",
-          "baseline_close": 279.0,
-          "next_session_date": "2026-11-25",
-          "next_close_pct": 3.58,
-          "after_3d_pct": 7.53,
-          "after_5d_pct": 12.19,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260910534044",
-          "headline": "2027年4月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 350.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": 8.29,
-          "after_3d_pct": 16.29,
-          "after_5d_pct": 23.71,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260611567948",
-          "headline": "2026年4月期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-06-10",
-          "baseline_close": 458.0,
-          "next_session_date": "2026-06-12",
-          "next_close_pct": -21.62,
-          "after_3d_pct": -25.55,
-          "after_5d_pct": -24.89,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-12",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260312580529",
-          "headline": "2026年4月期第3四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-03-11",
-          "baseline_close": 768.0,
-          "next_session_date": "2026-03-13",
-          "next_close_pct": -26.17,
-          "after_3d_pct": -38.02,
-          "after_5d_pct": -38.67,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120251210517679",
-          "headline": "2026年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-12-10",
-          "baseline_close": 335.0,
-          "next_session_date": "2025-12-12",
-          "next_close_pct": 10.75,
-          "after_3d_pct": 2.69,
-          "after_5d_pct": -4.48,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120250911556243",
-          "headline": "2026年4月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-09-10",
-          "baseline_close": 216.0,
-          "next_session_date": "2025-09-12",
-          "next_close_pct": 34.26,
-          "after_3d_pct": 32.41,
-          "after_5d_pct": 41.2,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/7777/ir: HTTP 403",
-        "https://irbank.net/7777: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3491",
@@ -761,7 +208,7 @@
           "next_session_date": "2026-12-03",
           "next_close_pct": 6.67,
           "after_3d_pct": 0.3,
-          "after_5d_pct": 1.56,
+          "after_5d_pct": 2.97,
           "price_source": "Yahoo Finance 日足"
         },
         {
@@ -830,439 +277,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3491/ir: HTTP 403",
-        "https://irbank.net/3491: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "9632",
-      "name": "スバル興業",
-      "events": [
-        {
-          "event_date": "2026-09-08",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260908532897",
-          "headline": "2027年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-09-07",
-          "baseline_close": 3610.0,
-          "next_session_date": "2026-09-09",
-          "next_close_pct": -2.91,
-          "after_3d_pct": -2.77,
-          "after_5d_pct": -2.49,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260608565578",
-          "headline": "2027年1月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-06-09",
-          "baseline_close": 3725.0,
-          "next_session_date": "2026-06-11",
-          "next_close_pct": -2.95,
-          "after_3d_pct": -2.55,
-          "after_5d_pct": -5.37,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-16",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260316582150",
-          "headline": "2026年1月期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-03-13",
-          "baseline_close": 3550.0,
-          "next_session_date": "2026-03-17",
-          "next_close_pct": 0.14,
-          "after_3d_pct": 3.8,
-          "after_5d_pct": 2.68,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-09",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120251209516504",
-          "headline": "2026年1月期第3四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-12-08",
-          "baseline_close": 3200.0,
-          "next_session_date": "2025-12-10",
-          "next_close_pct": -2.5,
-          "after_3d_pct": -5.0,
-          "after_5d_pct": -2.34,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-08",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120250908554509",
-          "headline": "2026年1月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-09-05",
-          "baseline_close": 3640.0,
-          "next_session_date": "2025-09-09",
-          "next_close_pct": -3.16,
-          "after_3d_pct": -6.04,
-          "after_5d_pct": -6.73,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/9632/ir: HTTP 403",
-        "https://irbank.net/9632: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2294",
-      "name": "柿安本店",
-      "events": [
-        {
-          "event_date": "2026-11-19",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2294/140120131009034811",
-          "headline": "平成26年2月期第2四半期決算短信〔日本基準〕(連結)（15:30）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-18",
-          "baseline_close": 2535.0,
-          "next_session_date": "2026-11-20",
-          "next_close_pct": -1.1,
-          "after_3d_pct": 0.36,
-          "after_5d_pct": -0.59,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-10",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tVko4OU1aZ2htZkxSZzhCd2pfYklSaXNFQ2E1cldfWFllSkhVWkRNNW9wRkR6VU4tS29pcUhlbzV5QUpYYUZrMmkySjNHRjM3T3B4X05oQzBtd1ZnRTR2WjFxN25Ha0ktdHc?oc=5",
-          "headline": "柿安本店[2294]：2026年4月期決算短信〔日本基準〕（連結） 2026年6月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-06-09",
-          "baseline_close": 2512.0,
-          "next_session_date": "2026-06-11",
-          "next_close_pct": 0.64,
-          "after_3d_pct": 0.56,
-          "after_5d_pct": -0.88,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2294/ir: HTTP 403",
-        "https://irbank.net/2294: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "4441",
-      "name": "トビラシステムズ",
-      "events": [
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260909533319",
-          "headline": "2026年10月期第3四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 1421.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": 6.19,
-          "after_3d_pct": 6.54,
-          "after_5d_pct": 6.19,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260609566078",
-          "headline": "2026年10月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-06-09",
-          "baseline_close": 1153.0,
-          "next_session_date": "2026-06-11",
-          "next_close_pct": 9.71,
-          "after_3d_pct": 16.83,
-          "after_5d_pct": 20.21,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260309578071",
-          "headline": "2026年10月期第1四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-03-09",
-          "baseline_close": 1397.0,
-          "next_session_date": "2026-03-11",
-          "next_close_pct": -6.94,
-          "after_3d_pct": -0.14,
-          "after_5d_pct": -2.65,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120251209516993",
-          "headline": "2025年10月期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-12-09",
-          "baseline_close": 1058.0,
-          "next_session_date": "2025-12-11",
-          "next_close_pct": 2.84,
-          "after_3d_pct": 13.8,
-          "after_5d_pct": 16.64,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120250908554752",
-          "headline": "2025年10月期第3四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-09-09",
-          "baseline_close": 1322.0,
-          "next_session_date": "2025-09-11",
-          "next_close_pct": -10.21,
-          "after_3d_pct": -15.05,
-          "after_5d_pct": -14.15,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-06-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120250609584689",
-          "headline": "2025年10月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-06-09",
-          "baseline_close": 968.0,
-          "next_session_date": "2025-06-11",
-          "next_close_pct": 5.68,
-          "after_3d_pct": 2.79,
-          "after_5d_pct": 1.86,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-03-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120250306589447",
-          "headline": "2025年10月期第1四半期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-03-07",
-          "baseline_close": 793.0,
-          "next_session_date": "2025-03-11",
-          "next_close_pct": 2.65,
-          "after_3d_pct": 5.42,
-          "after_5d_pct": 6.43,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2024-12-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120241206535306",
-          "headline": "2024年10月期決算短信〔日本基準〕(非連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2024-12-09",
-          "baseline_close": 815.0,
-          "next_session_date": "2024-12-11",
-          "next_close_pct": -4.42,
-          "after_3d_pct": -3.68,
-          "after_5d_pct": -1.72,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/4441/ir: HTTP 403",
-        "https://irbank.net/4441: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "6535",
-      "name": "アイモバイル",
-      "events": [
-        {
-          "event_date": "2026-11-20",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120161208454356",
-          "headline": "平成29年7月期第1四半期決算短信〔日本基準〕(連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-19",
-          "baseline_close": 459.0,
-          "next_session_date": "2026-11-24",
-          "next_close_pct": -1.96,
-          "after_3d_pct": 2.4,
-          "after_5d_pct": 0.87,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260909533811",
-          "headline": "2026年7月期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 513.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": -3.31,
-          "after_3d_pct": -1.95,
-          "after_5d_pct": -1.75,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-06-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260609566526",
-          "headline": "2026年7月期第3四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-06-10",
-          "baseline_close": 465.0,
-          "next_session_date": "2026-06-12",
-          "next_close_pct": 5.16,
-          "after_3d_pct": 7.31,
-          "after_5d_pct": 7.1,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-03-12",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260310579106",
-          "headline": "2026年7月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
-          "baseline_date": "2026-03-11",
-          "baseline_close": 526.0,
-          "next_session_date": "2026-03-13",
-          "next_close_pct": -1.71,
-          "after_3d_pct": -5.13,
-          "after_5d_pct": -7.6,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-12-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120251205515541",
-          "headline": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-12-10",
-          "baseline_close": 535.0,
-          "next_session_date": "2025-12-12",
-          "next_close_pct": -8.22,
-          "after_3d_pct": -11.4,
-          "after_5d_pct": -8.97,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2025-09-11",
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120250910555604",
-          "headline": "2025年7月期決算短信〔日本基準〕(連結)",
-          "baseline_date": "2025-09-10",
-          "baseline_close": 667.0,
-          "next_session_date": "2025-09-12",
-          "next_close_pct": -2.7,
-          "after_3d_pct": 0.15,
-          "after_5d_pct": -0.75,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/6535/ir: HTTP 403",
-        "https://irbank.net/6535: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2163",
-      "name": "アルトナー",
-      "events": [
-        {
-          "event_date": "2026-09-10",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2163/140120131129066158",
-          "headline": "平成26年1月期第3四半期決算短信〔日本基準〕(非連結)（16:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-09-09",
-          "baseline_close": 959.0,
-          "next_session_date": "2026-09-11",
-          "next_close_pct": -2.5,
-          "after_3d_pct": -0.63,
-          "after_5d_pct": -0.83,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2163/ir: HTTP 403",
-        "https://irbank.net/2163: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "8927",
-      "name": "明豊エンタープライズ",
-      "events": [
-        {
-          "event_date": "2026-12-01",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/8927/140120130910022004",
-          "headline": "平成25年7月期決算短信〔日本基準〕(連結)（15:00）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-30",
-          "baseline_close": 440.0,
-          "next_session_date": "2026-12-02",
-          "next_close_pct": -0.68,
-          "after_3d_pct": 0.91,
-          "after_5d_pct": -1.59,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UX2N3TEpxZ3B6Ujc5STJ5dXN1ek8wMWRQa3dsSl96OGNuaU5ZVlV0b0huV0dMOEZSQ3VJM0xoTzBFaThtY21iSDRQR0M5ZnJTV1B2TzQyemhwdGd1UG5FMU1pdTdLb1ZHUHc?oc=5",
-          "headline": "明豊エンタープライズ[8927]：2026年７月期 決算短信〔日本基準〕（連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-11",
-          "baseline_close": 477.0,
-          "next_session_date": "2026-09-15",
-          "next_close_pct": 2.31,
-          "after_3d_pct": 3.14,
-          "after_5d_pct": 5.45,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/8927/ir: HTTP 403",
-        "https://irbank.net/8927: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "4599",
-      "name": "ステムリム",
-      "events": [
-        {
-          "event_date": "2026-11-11",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4599/140120190911497103",
-          "headline": "2019年7月期決算短信〔日本基準〕(非連結)（15:30）",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2026-11-10",
-          "baseline_close": 119.0,
-          "next_session_date": "2026-11-12",
-          "next_close_pct": 0.0,
-          "after_3d_pct": 2.52,
-          "after_5d_pct": 5.88,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2026-09-09",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tazRwcEhmU1JsNGx3TVFacW51TjBmVzMxb0QyWFBVdV9fM0dSSDZ3bURrM1IzQVVhTDlzamdNaG02ZlJCTDBmdjJ5Z29DbVRaaDlzWjRoWHJyYi11QzVMYkhwVWphVm5nVHc?oc=5",
-          "headline": "ステムリム[4599]：2026年７月期 決算短信〔日本基準〕（非連結） 2026年9月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-08",
-          "baseline_close": 330.0,
-          "next_session_date": "2026-09-10",
-          "next_close_pct": -27.58,
-          "after_3d_pct": -44.85,
-          "after_5d_pct": -46.36,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/4599/ir: HTTP 403",
-        "https://irbank.net/4599: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2929",
@@ -1348,11 +363,293 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2929/ir: HTTP 403",
-        "https://irbank.net/2929: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "6184",
+      "name": "鎌倉新書",
+      "events": [
+        {
+          "event_date": "2026-11-04",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/6184/140120151210465875",
+          "headline": "平成28年1月期第3四半期決算短信〔日本基準〕(非連結)（15:30）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-11-02",
+          "baseline_close": 579.0,
+          "next_session_date": "2026-11-05",
+          "next_close_pct": 2.76,
+          "after_3d_pct": -0.52,
+          "after_5d_pct": 2.42,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-06-11",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaF9NTW5qZ2IxSEtnSVI0dV9JZlpEbTZ0RndJeGdjMXptSUNQZUE2aVMxTWdJZzFzWnZ4NXZuRTU5SzVycmR5NnZBTWc3ajl6Vmx6S1NubzRJbkNQYnFQYXgtUzVDTHVrRUE?oc=5",
+          "headline": "鎌倉新書[6184]：2027年１月期 第１四半期決算短信〔日本基準〕(連結) 2026年6月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-06-10",
+          "baseline_close": 457.0,
+          "next_session_date": "2026-06-12",
+          "next_close_pct": 4.38,
+          "after_3d_pct": 5.69,
+          "after_5d_pct": 8.75,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "1433",
+      "name": "ベステラ",
+      "events": [
+        {
+          "event_date": "2026-11-20",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/1433/140120150904491288",
+          "headline": "平成28年1月期第2四半期決算短信〔日本基準〕(非連結)（15:00）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-11-19",
+          "baseline_close": 1126.0,
+          "next_session_date": "2026-11-24",
+          "next_close_pct": -2.75,
+          "after_3d_pct": -2.58,
+          "after_5d_pct": -0.71,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "4026",
+      "name": "神島化学工業",
+      "events": [
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4026/140120130905020126",
+          "headline": "平成26年4月期第1四半期決算短信〔日本基準〕(非連結)（15:00）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 1655.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": -5.74,
+          "after_3d_pct": -7.01,
+          "after_5d_pct": -5.86,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "9603",
+      "name": "エイチ・アイ・エス",
+      "events": [
+        {
+          "event_date": "2026-09-11",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wOUtmUU1aa0puMEVsdkcxc2hWUTJuZjhWcUZTZmtGTUdjSDRyRWl2V09qMFhPaTY1MXNPRU1sdkJjdS1GY3A4dEM5T0JjdmpDdjJXZjFyMlViRVRiaGdRSlNvWFVZTE9uT0E?oc=5",
+          "headline": "エイチ・アイ・エス[9603]：2026年10月期 第３四半期決算短信〔日本基準〕（連結） 2026年9月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-10",
+          "baseline_close": 1176.0,
+          "next_session_date": "2026-09-14",
+          "next_close_pct": -0.51,
+          "after_3d_pct": -3.49,
+          "after_5d_pct": -2.47,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "4441",
+      "name": "トビラシステムズ",
+      "events": [
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4441/140120260909533319",
+          "headline": "2026年10月期第3四半期決算短信〔日本基準〕(非連結)",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 1421.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": 6.19,
+          "after_3d_pct": 6.54,
+          "after_5d_pct": 6.19,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-06-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4441/140120260609566078",
+          "headline": "2026年10月期第2四半期(中間期)決算短信〔日本基準〕(非連結)",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-06-09",
+          "baseline_close": 1153.0,
+          "next_session_date": "2026-06-11",
+          "next_close_pct": 9.71,
+          "after_3d_pct": 16.83,
+          "after_5d_pct": 20.21,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-03-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4441/140120260309578071",
+          "headline": "2026年10月期第1四半期決算短信〔日本基準〕(非連結)",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-03-09",
+          "baseline_close": 1397.0,
+          "next_session_date": "2026-03-11",
+          "next_close_pct": -6.94,
+          "after_3d_pct": -0.14,
+          "after_5d_pct": -2.65,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-12-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4441/140120251209516993",
+          "headline": "2025年10月期決算短信〔日本基準〕(非連結)",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2025-12-09",
+          "baseline_close": 1058.0,
+          "next_session_date": "2025-12-11",
+          "next_close_pct": 2.84,
+          "after_3d_pct": 13.8,
+          "after_5d_pct": 16.64,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-09-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/4441/140120250908554752",
+          "headline": "2025年10月期第3四半期決算短信〔日本基準〕(非連結)",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2025-09-09",
+          "baseline_close": 1322.0,
+          "next_session_date": "2025-09-11",
+          "next_close_pct": -10.21,
+          "after_3d_pct": -15.05,
+          "after_5d_pct": -14.15,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "2163",
+      "name": "アルトナー",
+      "events": [
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/2163/140120131129066158",
+          "headline": "平成26年1月期第3四半期決算短信〔日本基準〕(非連結)（16:00）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 959.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": -2.5,
+          "after_3d_pct": -0.63,
+          "after_5d_pct": -0.83,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "9636",
+      "name": "きんえい",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "7777",
+      "name": "スリー・ディー・マトリックス",
+      "events": [
+        {
+          "event_date": "2026-11-24",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120131206069385",
+          "headline": "平成26年4月期第2四半期決算短信〔日本基準〕(連結)（15:30）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-11-20",
+          "baseline_close": 279.0,
+          "next_session_date": "2026-11-25",
+          "next_close_pct": 3.58,
+          "after_3d_pct": 7.53,
+          "after_5d_pct": 12.19,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120260910534044",
+          "headline": "2027年4月期第1四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 350.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": 8.29,
+          "after_3d_pct": 16.29,
+          "after_5d_pct": 23.71,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-06-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120260611567948",
+          "headline": "2026年4月期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-06-10",
+          "baseline_close": 458.0,
+          "next_session_date": "2026-06-12",
+          "next_close_pct": -21.62,
+          "after_3d_pct": -25.55,
+          "after_5d_pct": -24.89,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-03-12",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120260312580529",
+          "headline": "2026年4月期第3四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-03-11",
+          "baseline_close": 768.0,
+          "next_session_date": "2026-03-13",
+          "next_close_pct": -26.17,
+          "after_3d_pct": -38.02,
+          "after_5d_pct": -38.67,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-12-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120251210517679",
+          "headline": "2026年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-12-10",
+          "baseline_close": 335.0,
+          "next_session_date": "2025-12-12",
+          "next_close_pct": 10.75,
+          "after_3d_pct": 2.69,
+          "after_5d_pct": -4.48,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-09-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/7777/140120250911556243",
+          "headline": "2026年4月期第1四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-09-10",
+          "baseline_close": 216.0,
+          "next_session_date": "2025-09-12",
+          "next_close_pct": 34.26,
+          "after_3d_pct": 32.41,
+          "after_5d_pct": 41.2,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2983",
@@ -1422,55 +719,175 @@
           "after_3d_pct": 19.47,
           "after_5d_pct": 19.1,
           "price_source": "Yahoo Finance 日足"
-        },
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "8927",
+      "name": "明豊エンタープライズ",
+      "events": [
         {
-          "event_date": "2025-06-12",
+          "event_date": "2026-12-01",
           "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120250611587388",
-          "headline": "2026年1月期第1四半期決算短信〔日本基準〕(連結)",
+          "source_url": "https://irbank.net/8927/140120130910022004",
+          "headline": "平成25年7月期決算短信〔日本基準〕(連結)（15:00）",
           "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-06-11",
-          "baseline_close": 725.0,
-          "next_session_date": "2025-06-13",
-          "next_close_pct": 17.45,
-          "after_3d_pct": 25.59,
-          "after_5d_pct": 25.31,
+          "baseline_date": "2026-11-30",
+          "baseline_close": 440.0,
+          "next_session_date": "2026-12-02",
+          "next_close_pct": -0.68,
+          "after_3d_pct": 0.91,
+          "after_5d_pct": -1.59,
           "price_source": "Yahoo Finance 日足"
         },
         {
-          "event_date": "2025-03-14",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120250314593958",
-          "headline": "2025年1月期決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2025-03-13",
-          "baseline_close": 766.5,
-          "next_session_date": "2025-03-17",
-          "next_close_pct": -2.15,
-          "after_3d_pct": -4.96,
-          "after_5d_pct": -3.0,
-          "price_source": "Yahoo Finance 日足"
-        },
-        {
-          "event_date": "2024-12-09",
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120241207534959",
-          "headline": "2025年1月期第3四半期決算短信〔日本基準〕(連結)",
-          "discovered_via": "IR BANK 銘柄別開示一覧",
-          "baseline_date": "2024-12-06",
-          "baseline_close": 625.0,
-          "next_session_date": "2024-12-10",
-          "next_close_pct": 13.92,
-          "after_3d_pct": 9.6,
-          "after_5d_pct": 8.88,
+          "event_date": "2026-09-14",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UX2N3TEpxZ3B6Ujc5STJ5dXN1ek8wMWRQa3dsSl96OGNuaU5ZVlV0b0huV0dMOEZSQ3VJM0xoTzBFaThtY21iSDRQR0M5ZnJTV1B2TzQyemhwdGd1UG5FMU1pdTdLb1ZHUHc?oc=5",
+          "headline": "明豊エンタープライズ[8927]：2026年７月期 決算短信〔日本基準〕（連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 477.0,
+          "next_session_date": "2026-09-15",
+          "next_close_pct": 2.31,
+          "after_3d_pct": 3.14,
+          "after_5d_pct": 5.45,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2983/ir: HTTP 403",
-        "https://irbank.net/2983: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "6535",
+      "name": "アイモバイル",
+      "events": [
+        {
+          "event_date": "2026-11-20",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120161208454356",
+          "headline": "平成29年7月期第1四半期決算短信〔日本基準〕(連結)（15:00）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-11-19",
+          "baseline_close": 459.0,
+          "next_session_date": "2026-11-24",
+          "next_close_pct": -1.96,
+          "after_3d_pct": 2.4,
+          "after_5d_pct": 0.87,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-09-10",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120260909533811",
+          "headline": "2026年7月期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-09-09",
+          "baseline_close": 513.0,
+          "next_session_date": "2026-09-11",
+          "next_close_pct": -3.31,
+          "after_3d_pct": -1.95,
+          "after_5d_pct": -1.75,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-06-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120260609566526",
+          "headline": "2026年7月期第3四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-06-10",
+          "baseline_close": 465.0,
+          "next_session_date": "2026-06-12",
+          "next_close_pct": 5.16,
+          "after_3d_pct": 7.31,
+          "after_5d_pct": 7.1,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-03-12",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120260310579106",
+          "headline": "2026年7月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "baseline_date": "2026-03-11",
+          "baseline_close": 526.0,
+          "next_session_date": "2026-03-13",
+          "next_close_pct": -1.71,
+          "after_3d_pct": -5.13,
+          "after_5d_pct": -7.6,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-12-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120251205515541",
+          "headline": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-12-10",
+          "baseline_close": 535.0,
+          "next_session_date": "2025-12-12",
+          "next_close_pct": -8.22,
+          "after_3d_pct": -11.4,
+          "after_5d_pct": -8.97,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2025-09-11",
+          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
+          "source_url": "https://irbank.net/6535/140120250910555604",
+          "headline": "2025年7月期決算短信〔日本基準〕(連結)",
+          "baseline_date": "2025-09-10",
+          "baseline_close": 667.0,
+          "next_session_date": "2025-09-12",
+          "next_close_pct": -2.7,
+          "after_3d_pct": 0.15,
+          "after_5d_pct": -0.75,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "2294",
+      "name": "柿安本店",
+      "events": [
+        {
+          "event_date": "2026-11-19",
+          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
+          "source_url": "https://irbank.net/2294/140120131009034811",
+          "headline": "平成26年2月期第2四半期決算短信〔日本基準〕(連結)（15:30）",
+          "discovered_via": "IR BANK 銘柄別開示一覧",
+          "baseline_date": "2026-11-18",
+          "baseline_close": 2535.0,
+          "next_session_date": "2026-11-20",
+          "next_close_pct": -1.1,
+          "after_3d_pct": 0.36,
+          "after_5d_pct": -0.59,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
+          "event_date": "2026-06-10",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tVko4OU1aZ2htZkxSZzhCd2pfYklSaXNFQ2E1cldfWFllSkhVWkRNNW9wRkR6VU4tS29pcUhlbzV5QUpYYUZrMmkySjNHRjM3T3B4X05oQzBtd1ZnRTR2WjFxN25Ha0ktdHc?oc=5",
+          "headline": "柿安本店[2294]：2026年4月期決算短信〔日本基準〕（連結） 2026年6月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-06-09",
+          "baseline_close": 2512.0,
+          "next_session_date": "2026-06-11",
+          "next_close_pct": 0.64,
+          "after_3d_pct": 0.56,
+          "after_5d_pct": -0.88,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "7682",
+      "name": "浜木綿",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "4996",
+      "name": "クミアイ化学工業",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
     }
   ]
 }

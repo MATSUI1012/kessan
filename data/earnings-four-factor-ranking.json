@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T13:04:11+09:00",
-  "description": "現在の20候補に基づく4項目順位。本人の過去決算反応は出典付き日付で計算、実際の発表時刻未確認。未取得は0点。",
+  "generated_at": "2026-12-10T14:40:52+09:00",
+  "description": "4項目の調査優先順位。未確認は0点であり悪材料を意味しない。JPX予定日ベースの株価反応は実際の決算発表時刻未確認。業種はYahoo掲載分類。確率・買い推奨ではない。",
   "weights": {
     "own_earnings_reaction": 3,
     "volume_supply_demand": 3,
@@ -10,286 +10,17 @@
   },
   "coverage": {
     "total": 20,
-    "own_history": 20,
+    "own_history": 0,
     "industry_identified": 20,
     "peer_reactions": 20,
     "upgrades": 0
   },
-  "research_generated_at": "2026-12-09T09:55:10+09:00",
-  "own_history_source": "保存済み出典付きの本人決算日、JPX予定日付近の終値反応。発表時刻未確認。",
   "records": [
-    {
-      "code": "4441",
-      "name": "トビラシステムズ",
-      "earnings_date": "2026-12-10",
-      "market_cap_oku": 156.55,
-      "score_total": 3,
-      "score_components": {
-        "own_earnings_reaction": 3,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 4,
-      "self_history_positive": 3,
-      "self_history_events": [
-        {
-          "date": "2026-09-10",
-          "next_close_pct": 6.19,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260909533319"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": 9.71,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260609566078"
-        },
-        {
-          "date": "2026-03-10",
-          "next_close_pct": -6.94,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120260309578071"
-        },
-        {
-          "date": "2025-12-10",
-          "next_close_pct": 2.84,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4441/140120251209516993"
-        }
-      ],
-      "industry": "Communication Equipment",
-      "sector": "Technology",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 8,
-      "peer_positive_count": 4,
-      "peer_events": [
-        {
-          "code": "6835",
-          "name": "アライドテレシスホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -15.57
-        },
-        {
-          "code": "4392",
-          "name": "ＦＩＧ",
-          "date": "2026-11-13",
-          "next_close_pct": -13.24
-        },
-        {
-          "code": "6904",
-          "name": "原田工業",
-          "date": "2026-11-12",
-          "next_close_pct": -8.42
-        },
-        {
-          "code": "6706",
-          "name": "電気興業",
-          "date": "2026-11-12",
-          "next_close_pct": -3.8
-        },
-        {
-          "code": "6675",
-          "name": "サクサ",
-          "date": "2026-11-12",
-          "next_close_pct": 1.38
-        },
-        {
-          "code": "3773",
-          "name": "アドバンスト・メディア",
-          "date": "2026-11-11",
-          "next_close_pct": 11.36
-        }
-      ],
-      "volume_ratio": 1.12,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "2751",
-      "name": "テンポスホールディングス",
-      "earnings_date": "2026-12-09",
-      "market_cap_oku": 438.77,
-      "score_total": 2,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 2,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 4,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-09-09",
-          "next_close_pct": -3.05,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260908533128"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": 1.96,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260610567076"
-        },
-        {
-          "date": "2026-03-11",
-          "next_close_pct": 0.25,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120260311579423"
-        },
-        {
-          "date": "2025-12-10",
-          "next_close_pct": -0.57,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2751/140120251208515868"
-        }
-      ],
-      "industry": "Specialty Retail",
-      "sector": "Consumer Cyclical",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 11,
-      "peer_positive_count": 8,
-      "peer_events": [
-        {
-          "code": "8281",
-          "name": "ゼビオホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": 2.44
-        },
-        {
-          "code": "8202",
-          "name": "ラオックスホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -0.7
-        },
-        {
-          "code": "4931",
-          "name": "新日本製薬",
-          "date": "2026-11-11",
-          "next_close_pct": 1.89
-        },
-        {
-          "code": "2674",
-          "name": "ハードオフコーポレーション",
-          "date": "2026-11-10",
-          "next_close_pct": -0.71
-        },
-        {
-          "code": "7636",
-          "name": "ハンズマン",
-          "date": "2026-11-09",
-          "next_close_pct": 1.95
-        },
-        {
-          "code": "3660",
-          "name": "アイスタイル",
-          "date": "2026-11-09",
-          "next_close_pct": -12.0
-        }
-      ],
-      "volume_ratio": 0.68,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "6184",
-      "name": "鎌倉新書",
-      "earnings_date": "2026-12-10",
-      "market_cap_oku": 237.69,
-      "score_total": 2,
-      "score_components": {
-        "own_earnings_reaction": 2,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 2,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-11-04",
-          "next_close_pct": 2.76,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/6184/140120151210465875"
-        },
-        {
-          "date": "2026-06-11",
-          "next_close_pct": 4.38,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaF9NTW5qZ2IxSEtnSVI0dV9JZlpEbTZ0RndJeGdjMXptSUNQZUE2aVMxTWdJZzFzWnZ4NXZuRTU5SzVycmR5NnZBTWc3ajl6Vmx6S1NubzRJbkNQYnFQYXgtUzVDTHVrRUE?oc=5"
-        }
-      ],
-      "industry": "Personal Services",
-      "sector": "Consumer Cyclical",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 11,
-      "peer_positive_count": 6,
-      "peer_events": [
-        {
-          "code": "6574",
-          "name": "コンヴァノ",
-          "date": "2026-11-16",
-          "next_close_pct": -0.61
-        },
-        {
-          "code": "6571",
-          "name": "キュービーネットホールディングス",
-          "date": "2026-11-16",
-          "next_close_pct": 0.32
-        },
-        {
-          "code": "6039",
-          "name": "日本動物高度医療センター",
-          "date": "2026-11-16",
-          "next_close_pct": -4.66
-        },
-        {
-          "code": "9160",
-          "name": "オンザページ",
-          "date": "2026-11-13",
-          "next_close_pct": -3.64
-        },
-        {
-          "code": "7084",
-          "name": "Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ",
-          "date": "2026-11-13",
-          "next_close_pct": 1.58
-        },
-        {
-          "code": "6574",
-          "name": "コンヴァノ",
-          "date": "2026-11-13",
-          "next_close_pct": 14.82
-        }
-      ],
-      "volume_ratio": 0.75,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
     {
       "code": "8927",
       "name": "明豊エンタープライズ",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 133.25,
+      "market_cap_oku": 131.4,
       "score_total": 2,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -297,22 +28,9 @@
         "recent_industry_peers": 2,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 2,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-12-01",
-          "next_close_pct": -0.68,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/8927/140120130910022004"
-        },
-        {
-          "date": "2026-09-14",
-          "next_close_pct": 2.31,
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UX2N3TEpxZ3B6Ujc5STJ5dXN1ek8wMWRQa3dsSl96OGNuaU5ZVlV0b0huV0dMOEZSQ3VJM0xoTzBFaThtY21iSDRQR0M5ZnJTV1B2TzQyemhwdGd1UG5FMU1pdTdLb1ZHUHc?oc=5"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Real Estate - Diversified",
       "sector": "Real Estate",
       "industry_source": "Yahoo Finance company profile",
@@ -350,196 +68,10 @@
           "next_close_pct": 0.22
         }
       ],
-      "volume_ratio": 0.49,
+      "volume_ratio": 0.81,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "2217",
-      "name": "モロゾフ",
-      "earnings_date": "2026-12-09",
-      "market_cap_oku": 278.13,
-      "score_total": 1,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 1,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-09-15",
-          "next_close_pct": 0.0,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120131122063531"
-        },
-        {
-          "date": "2026-09-11",
-          "next_close_pct": 0.0,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260910533928"
-        },
-        {
-          "date": "2026-06-09",
-          "next_close_pct": 0.81,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260608565390"
-        },
-        {
-          "date": "2026-03-13",
-          "next_close_pct": -2.9,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2217/140120260312580243"
-        }
-      ],
-      "industry": "Confectioners",
-      "sector": "Consumer Defensive",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 12,
-      "peer_positive_count": 7,
-      "peer_events": [
-        {
-          "code": "2916",
-          "name": "仙波糖化工業",
-          "date": "2026-11-13",
-          "next_close_pct": -1.76
-        },
-        {
-          "code": "2750",
-          "name": "石光商事",
-          "date": "2026-11-13",
-          "next_close_pct": 3.59
-        },
-        {
-          "code": "2114",
-          "name": "フジ日本",
-          "date": "2026-11-12",
-          "next_close_pct": 0.65
-        },
-        {
-          "code": "2207",
-          "name": "ｍｅｉｔｏ",
-          "date": "2026-11-11",
-          "next_close_pct": 7.78
-        },
-        {
-          "code": "2108",
-          "name": "ニッテン",
-          "date": "2026-11-11",
-          "next_close_pct": 0.51
-        },
-        {
-          "code": "2221",
-          "name": "岩塚製菓",
-          "date": "2026-11-10",
-          "next_close_pct": 0.2
-        }
-      ],
-      "volume_ratio": 1.42,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "7678",
-      "name": "あさくま",
-      "earnings_date": "2026-12-09",
-      "market_cap_oku": 457.11,
-      "score_total": 1,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 1,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-09-09",
-          "next_close_pct": -0.76,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260908533265"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": -3.71,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260609566839"
-        },
-        {
-          "date": "2026-03-11",
-          "next_close_pct": -0.21,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120260309578531"
-        },
-        {
-          "date": "2025-12-10",
-          "next_close_pct": 1.1,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7678/140120251204515012"
-        }
-      ],
-      "industry": "Restaurants",
-      "sector": "Consumer Cyclical",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 32,
-      "peer_positive_count": 14,
-      "peer_events": [
-        {
-          "code": "3329",
-          "name": "東和フードサービス",
-          "date": "2026-11-30",
-          "next_close_pct": -0.29
-        },
-        {
-          "code": "7522",
-          "name": "ワタミ",
-          "date": "2026-11-13",
-          "next_close_pct": 49.53
-        },
-        {
-          "code": "3196",
-          "name": "ホットランドホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -3.52
-        },
-        {
-          "code": "3175",
-          "name": "エー・ピーホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": 0.43
-        },
-        {
-          "code": "3053",
-          "name": "ペッパーフードサービス",
-          "date": "2026-11-13",
-          "next_close_pct": 0.47
-        },
-        {
-          "code": "2752",
-          "name": "フジオフードグループ本社",
-          "date": "2026-11-13",
-          "next_close_pct": 2.08
-        }
-      ],
-      "volume_ratio": 1.32,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -550,42 +82,17 @@
       "code": "9632",
       "name": "スバル興業",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 783.3,
-      "score_total": 1,
+      "market_cap_oku": 760.07,
+      "score_total": 2,
       "score_components": {
         "own_earnings_reaction": 0,
-        "volume_supply_demand": 1,
+        "volume_supply_demand": 2,
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-09-08",
-          "next_close_pct": -2.91,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260908532897"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": -2.95,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260608565578"
-        },
-        {
-          "date": "2026-03-16",
-          "next_close_pct": 0.14,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120260316582150"
-        },
-        {
-          "date": "2025-12-09",
-          "next_close_pct": -2.5,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9632/140120251209516504"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Specialty Business Services",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
@@ -629,184 +136,10 @@
           "next_close_pct": -5.62
         }
       ],
-      "volume_ratio": 1.29,
+      "volume_ratio": 1.83,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "4599",
-      "name": "ステムリム",
-      "earnings_date": "2026-12-09",
-      "market_cap_oku": 82.74,
-      "score_total": 0,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 2,
-      "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-11-11",
-          "next_close_pct": 0.0,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4599/140120190911497103"
-        },
-        {
-          "date": "2026-09-09",
-          "next_close_pct": -27.58,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tazRwcEhmU1JsNGx3TVFacW51TjBmVzMxb0QyWFBVdV9fM0dSSDZ3bURrM1IzQVVhTDlzamdNaG02ZlJCTDBmdjJ5Z29DbVRaaDlzWjRoWHJyYi11QzVMYkhwVWphVm5nVHc?oc=5"
-        }
-      ],
-      "industry": "Biotechnology",
-      "sector": "Healthcare",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 11,
-      "peer_positive_count": 4,
-      "peer_events": [
-        {
-          "code": "4896",
-          "name": "ケイファーマ",
-          "date": "2026-11-13",
-          "next_close_pct": 3.18
-        },
-        {
-          "code": "4894",
-          "name": "クオリプス",
-          "date": "2026-11-13",
-          "next_close_pct": -8.46
-        },
-        {
-          "code": "4888",
-          "name": "ステラファーマ",
-          "date": "2026-11-13",
-          "next_close_pct": -1.68
-        },
-        {
-          "code": "4596",
-          "name": "窪田製薬ホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -7.41
-        },
-        {
-          "code": "4579",
-          "name": "ラクオリア創薬",
-          "date": "2026-11-13",
-          "next_close_pct": 10.64
-        },
-        {
-          "code": "4575",
-          "name": "キャンバス",
-          "date": "2026-11-13",
-          "next_close_pct": 1.27
-        }
-      ],
-      "volume_ratio": 1.01,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "5132",
-      "name": "ｐｌｕｓｚｅｒｏ",
-      "earnings_date": "2026-12-09",
-      "market_cap_oku": 118.78,
-      "score_total": 0,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-09-09",
-          "next_close_pct": -13.44,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuUmktOVpxQmppek9pZ0tBS0FJT2RSWi1KZGtyMUduSFY0SWtwMFlHNXp3aXlxQTFra1pwQWVlUkgzZ2VfR2l5S19PWjFNQklhbVNvb3Z6ZmpiNzF6alZ0M3JuUTIyYzBDRkE?oc=5"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": 8.42,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120260610567316"
-        },
-        {
-          "date": "2026-03-11",
-          "next_close_pct": -5.83,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120260311579719"
-        },
-        {
-          "date": "2025-12-10",
-          "next_close_pct": -19.09,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/5132/140120251210517269"
-        }
-      ],
-      "industry": "Software - Infrastructure",
-      "sector": "Technology",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 27,
-      "peer_positive_count": 9,
-      "peer_events": [
-        {
-          "code": "5621",
-          "name": "ヒューマンテクノロジーズ",
-          "date": "2026-11-13",
-          "next_close_pct": 0.12
-        },
-        {
-          "code": "5258",
-          "name": "トランザクション・メディア・ネットワークス",
-          "date": "2026-11-13",
-          "next_close_pct": -8.08
-        },
-        {
-          "code": "5137",
-          "name": "スマートドライブ",
-          "date": "2026-11-13",
-          "next_close_pct": 3.03
-        },
-        {
-          "code": "4811",
-          "name": "ドリーム・アーツ",
-          "date": "2026-11-13",
-          "next_close_pct": 2.34
-        },
-        {
-          "code": "4493",
-          "name": "サイバーセキュリティクラウド",
-          "date": "2026-11-13",
-          "next_close_pct": -9.7
-        },
-        {
-          "code": "3694",
-          "name": "オプティム",
-          "date": "2026-11-13",
-          "next_close_pct": -5.87
-        }
-      ],
-      "volume_ratio": 1.0,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -817,7 +150,7 @@
       "code": "1433",
       "name": "ベステラ",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 99.36,
+      "market_cap_oku": 98.12,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -825,16 +158,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 1,
+      "self_history_count": 0,
       "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-11-20",
-          "next_close_pct": -2.75,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/1433/140120150904491288"
-        }
-      ],
+      "self_history_events": [],
       "industry": "Engineering & Construction",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
@@ -845,7 +171,7 @@
           "code": "1436",
           "name": "グリーンエナジー＆カンパニー",
           "date": "2026-12-08",
-          "next_close_pct": -15.48
+          "next_close_pct": -17.41
         },
         {
           "code": "9612",
@@ -878,10 +204,10 @@
           "next_close_pct": -3.41
         }
       ],
-      "volume_ratio": 0.82,
+      "volume_ratio": 1.0,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -892,7 +218,7 @@
       "code": "2163",
       "name": "アルトナー",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 100.27,
+      "market_cap_oku": 100.59,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -900,16 +226,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 1,
+      "self_history_count": 0,
       "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-10",
-          "next_close_pct": -2.5,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2163/140120131129066158"
-        }
-      ],
+      "self_history_events": [],
       "industry": "Staffing & Employment Services",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
@@ -953,10 +272,10 @@
           "next_close_pct": 2.31
         }
       ],
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.67,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -967,7 +286,7 @@
       "code": "2198",
       "name": "アイ・ケイ・ケイホールディングス",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 215.04,
+      "market_cap_oku": 216.5,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -975,21 +294,14 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 1,
+      "self_history_count": 0,
       "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-10",
-          "next_close_pct": 0.0,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2198/140120131126064514"
-        }
-      ],
+      "self_history_events": [],
       "industry": "Personal Services",
       "sector": "Consumer Cyclical",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 12,
-      "peer_positive_count": 7,
+      "peer_reaction_count": 11,
+      "peer_positive_count": 6,
       "peer_events": [
         {
           "code": "6574",
@@ -1010,6 +322,12 @@
           "next_close_pct": -4.66
         },
         {
+          "code": "6574",
+          "name": "コンヴァノ",
+          "date": "2026-11-13",
+          "next_close_pct": 14.82
+        },
+        {
           "code": "9160",
           "name": "オンザページ",
           "date": "2026-11-13",
@@ -1020,18 +338,12 @@
           "name": "Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ",
           "date": "2026-11-13",
           "next_close_pct": 1.58
-        },
-        {
-          "code": "6574",
-          "name": "コンヴァノ",
-          "date": "2026-11-13",
-          "next_close_pct": 14.82
         }
       ],
-      "volume_ratio": 0.63,
+      "volume_ratio": 0.67,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1042,7 +354,7 @@
       "code": "2294",
       "name": "柿安本店",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 239.67,
+      "market_cap_oku": 240.34,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1050,22 +362,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 2,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-11-19",
-          "next_close_pct": -1.1,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2294/140120131009034811"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": 0.64,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tVko4OU1aZ2htZkxSZzhCd2pfYklSaXNFQ2E1cldfWFllSkhVWkRNNW9wRkR6VU4tS29pcUhlbzV5QUpYYUZrMmkySjNHRjM3T3B4X05oQzBtd1ZnRTR2WjFxN25Ha0ktdHc?oc=5"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Food Distribution",
       "sector": "Consumer Defensive",
       "industry_source": "Yahoo Finance company profile",
@@ -1109,10 +408,10 @@
           "next_close_pct": 0.7
         }
       ],
-      "volume_ratio": 1.0,
+      "volume_ratio": 0.9,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1131,34 +430,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-10-30",
-          "next_close_pct": -2.83,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/2929/140120130830018947"
-        },
-        {
-          "date": "2026-09-11",
-          "next_close_pct": 11.09,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BV1NpMEJ3cWxrZElUR0ctQXl0TmtWUTVPam5xM0VFSGt2M0YxSDV6T094ekptb1NzbHpiZmdfMVU4T3hWd1NwY09wLUlLTUpUbmpVRWVpUW5aLWlZeHFwZlpWV2trMlJNWnc?oc=5"
-        },
-        {
-          "date": "2026-06-10",
-          "next_close_pct": -13.69,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2929/140120260610566974"
-        },
-        {
-          "date": "2026-03-13",
-          "next_close_pct": 16.26,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2929/140120260311579628"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Drug Manufacturers - Specialty & Generic",
       "sector": "Healthcare",
       "industry_source": "Yahoo Finance company profile",
@@ -1202,10 +476,10 @@
           "next_close_pct": 0.87
         }
       ],
-      "volume_ratio": 1.19,
+      "volume_ratio": 1.14,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1216,7 +490,7 @@
       "code": "2983",
       "name": "アールプランナー",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 149.51,
+      "market_cap_oku": 144.28,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1224,34 +498,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-09-10",
-          "next_close_pct": -3.53,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120260909533539"
-        },
-        {
-          "date": "2026-06-09",
-          "next_close_pct": 2.5,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120260608565842"
-        },
-        {
-          "date": "2026-03-16",
-          "next_close_pct": -14.36,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120260316582546"
-        },
-        {
-          "date": "2025-12-09",
-          "next_close_pct": 7.17,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/2983/140120251208515976"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Real Estate - Development",
       "sector": "Real Estate",
       "industry_source": "Yahoo Finance company profile",
@@ -1295,10 +544,10 @@
           "next_close_pct": 2.67
         }
       ],
-      "volume_ratio": 0.46,
+      "volume_ratio": 0.51,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1309,7 +558,7 @@
       "code": "3491",
       "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 557.08,
+      "market_cap_oku": 570.22,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1317,38 +566,13 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-12-02",
-          "next_close_pct": 6.67,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/3491/140120180913406721"
-        },
-        {
-          "date": "2026-09-14",
-          "next_close_pct": -10.23,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/3491/140120260914535676"
-        },
-        {
-          "date": "2026-06-11",
-          "next_close_pct": -12.83,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/3491/140120260610567788"
-        },
-        {
-          "date": "2026-03-17",
-          "next_close_pct": -12.82,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/3491/140120260316583064"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Internet Content & Information",
       "sector": "Communication Services",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 23,
+      "peer_reaction_count": 22,
       "peer_positive_count": 10,
       "peer_events": [
         {
@@ -1362,12 +586,6 @@
           "name": "ポート",
           "date": "2026-11-16",
           "next_close_pct": -25.49
-        },
-        {
-          "code": "3662",
-          "name": "エイチームホールディングス",
-          "date": "2026-11-16",
-          "next_close_pct": -3.33
         },
         {
           "code": "9467",
@@ -1386,12 +604,18 @@
           "name": "ジーニー",
           "date": "2026-11-13",
           "next_close_pct": -3.18
+        },
+        {
+          "code": "4436",
+          "name": "ミンカブ・ジ・インフォノイド",
+          "date": "2026-11-13",
+          "next_close_pct": 3.61
         }
       ],
-      "volume_ratio": 0.63,
+      "volume_ratio": 0.59,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1402,7 +626,7 @@
       "code": "4026",
       "name": "神島化学工業",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 128.13,
+      "market_cap_oku": 127.4,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1410,16 +634,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 1,
+      "self_history_count": 0,
       "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-10",
-          "next_close_pct": -5.74,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/4026/140120130905020126"
-        }
-      ],
+      "self_history_events": [],
       "industry": "Building Products & Equipment",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
@@ -1463,10 +680,146 @@
           "next_close_pct": 2.07
         }
       ],
-      "volume_ratio": 0.94,
+      "volume_ratio": 0.92,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "4441",
+      "name": "トビラシステムズ",
+      "earnings_date": "2026-12-10",
+      "market_cap_oku": 158.3,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Communication Equipment",
+      "sector": "Technology",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 8,
+      "peer_positive_count": 4,
+      "peer_events": [
+        {
+          "code": "6835",
+          "name": "アライドテレシスホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": -15.57
+        },
+        {
+          "code": "4392",
+          "name": "ＦＩＧ",
+          "date": "2026-11-13",
+          "next_close_pct": -13.24
+        },
+        {
+          "code": "6904",
+          "name": "原田工業",
+          "date": "2026-11-12",
+          "next_close_pct": -8.42
+        },
+        {
+          "code": "6706",
+          "name": "電気興業",
+          "date": "2026-11-12",
+          "next_close_pct": -3.8
+        },
+        {
+          "code": "6675",
+          "name": "サクサ",
+          "date": "2026-11-12",
+          "next_close_pct": 1.38
+        },
+        {
+          "code": "3773",
+          "name": "アドバンスト・メディア",
+          "date": "2026-11-11",
+          "next_close_pct": 11.36
+        }
+      ],
+      "volume_ratio": 0.85,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "6184",
+      "name": "鎌倉新書",
+      "earnings_date": "2026-12-10",
+      "market_cap_oku": 241.4,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Personal Services",
+      "sector": "Consumer Cyclical",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 11,
+      "peer_positive_count": 6,
+      "peer_events": [
+        {
+          "code": "6574",
+          "name": "コンヴァノ",
+          "date": "2026-11-16",
+          "next_close_pct": -0.61
+        },
+        {
+          "code": "6571",
+          "name": "キュービーネットホールディングス",
+          "date": "2026-11-16",
+          "next_close_pct": 0.32
+        },
+        {
+          "code": "6039",
+          "name": "日本動物高度医療センター",
+          "date": "2026-11-16",
+          "next_close_pct": -4.66
+        },
+        {
+          "code": "6574",
+          "name": "コンヴァノ",
+          "date": "2026-11-13",
+          "next_close_pct": 14.82
+        },
+        {
+          "code": "9160",
+          "name": "オンザページ",
+          "date": "2026-11-13",
+          "next_close_pct": -3.64
+        },
+        {
+          "code": "7084",
+          "name": "Ｓｍｉｌｅ　Ｈｏｌｄｉｎｇｓ",
+          "date": "2026-11-13",
+          "next_close_pct": 1.58
+        }
+      ],
+      "volume_ratio": 0.76,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1477,7 +830,7 @@
       "code": "6535",
       "name": "アイモバイル",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 252.29,
+      "market_cap_oku": 253.94,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1485,34 +838,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-11-20",
-          "next_close_pct": -1.96,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120161208454356"
-        },
-        {
-          "date": "2026-09-10",
-          "next_close_pct": -3.31,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260909533811"
-        },
-        {
-          "date": "2026-06-11",
-          "next_close_pct": 5.16,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260609566526"
-        },
-        {
-          "date": "2026-03-12",
-          "next_close_pct": -1.71,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/6535/140120260310579106"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Advertising Agencies",
       "sector": "Communication Services",
       "industry_source": "Yahoo Finance company profile",
@@ -1556,10 +884,78 @@
           "next_close_pct": -21.73
         }
       ],
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.79,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "7682",
+      "name": "浜木綿",
+      "earnings_date": "2026-12-10",
+      "market_cap_oku": 80.8,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Restaurants",
+      "sector": "Consumer Cyclical",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 32,
+      "peer_positive_count": 14,
+      "peer_events": [
+        {
+          "code": "7678",
+          "name": "あさくま",
+          "date": "2026-12-09",
+          "next_close_pct": -0.46
+        },
+        {
+          "code": "3329",
+          "name": "東和フードサービス",
+          "date": "2026-11-30",
+          "next_close_pct": 0.24
+        },
+        {
+          "code": "7522",
+          "name": "ワタミ",
+          "date": "2026-11-13",
+          "next_close_pct": 49.53
+        },
+        {
+          "code": "3196",
+          "name": "ホットランドホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": -3.52
+        },
+        {
+          "code": "3175",
+          "name": "エー・ピーホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": 0.43
+        },
+        {
+          "code": "3053",
+          "name": "ペッパーフードサービス",
+          "date": "2026-11-13",
+          "next_close_pct": 0.47
+        }
+      ],
+      "volume_ratio": 0.78,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1570,7 +966,7 @@
       "code": "7777",
       "name": "スリー・ディー・マトリックス",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 398.02,
+      "market_cap_oku": 387.78,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1578,34 +974,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-11-24",
-          "next_close_pct": 3.58,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120131206069385"
-        },
-        {
-          "date": "2026-09-10",
-          "next_close_pct": 8.29,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260910534044"
-        },
-        {
-          "date": "2026-06-11",
-          "next_close_pct": -21.62,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260611567948"
-        },
-        {
-          "date": "2026-03-12",
-          "next_close_pct": -26.17,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/7777/140120260312580529"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Medical Devices",
       "sector": "Healthcare",
       "industry_source": "Yahoo Finance company profile",
@@ -1649,10 +1020,78 @@
           "next_close_pct": -0.28
         }
       ],
-      "volume_ratio": 0.82,
+      "volume_ratio": 0.74,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "9636",
+      "name": "きんえい",
+      "earnings_date": "2026-12-10",
+      "market_cap_oku": 120.58,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Entertainment",
+      "sector": "Communication Services",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 7,
+      "peer_positive_count": 4,
+      "peer_events": [
+        {
+          "code": "9249",
+          "name": "日本エコシステム",
+          "date": "2026-11-13",
+          "next_close_pct": 1.06
+        },
+        {
+          "code": "4712",
+          "name": "ＫｅｙＨｏｌｄｅｒ",
+          "date": "2026-11-13",
+          "next_close_pct": -1.58
+        },
+        {
+          "code": "4301",
+          "name": "アミューズ",
+          "date": "2026-11-13",
+          "next_close_pct": 2.35
+        },
+        {
+          "code": "2329",
+          "name": "東北新社",
+          "date": "2026-11-13",
+          "next_close_pct": -4.26
+        },
+        {
+          "code": "7860",
+          "name": "エイベックス",
+          "date": "2026-11-12",
+          "next_close_pct": 8.81
+        },
+        {
+          "code": "2378",
+          "name": "ルネサンス",
+          "date": "2026-11-10",
+          "next_close_pct": 4.12
+        }
+      ],
+      "volume_ratio": 0.74,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1663,7 +1102,7 @@
       "code": "9692",
       "name": "シーイーシー",
       "earnings_date": "2026-12-10",
-      "market_cap_oku": 654.42,
+      "market_cap_oku": 658.36,
       "score_total": 0,
       "score_components": {
         "own_earnings_reaction": 0,
@@ -1671,34 +1110,9 @@
         "recent_industry_peers": 0,
         "analyst_upgrades_61d": 0
       },
-      "self_history_count": 4,
-      "self_history_positive": 2,
-      "self_history_events": [
-        {
-          "date": "2026-09-30",
-          "next_close_pct": 2.24,
-          "date_kind": "IR BANK決算短信掲載一覧の日付（発表時刻未確認）",
-          "source_url": "https://irbank.net/9692/140120131122063563"
-        },
-        {
-          "date": "2026-09-10",
-          "next_close_pct": -7.47,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uQm1OMC1RMEVBOS02Umt4VHoyOWdPTldHNDlYbzRTeWd0OUNPcUFMOVk3ckFOdHR2WFhLOXY1NmpMVkNJWXdCeTAtb25NQ25tME1XOTQ1RHFGemdvaG9XNkY5TmtQQjFlNlE?oc=5"
-        },
-        {
-          "date": "2026-06-11",
-          "next_close_pct": 4.35,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9692/140120260610567751"
-        },
-        {
-          "date": "2026-03-12",
-          "next_close_pct": -4.85,
-          "date_kind": "IR BANK決算短信一覧記載日（開示時刻未確認）",
-          "source_url": "https://irbank.net/9692/140120260311580120"
-        }
-      ],
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
       "industry": "Software - Application",
       "sector": "Technology",
       "industry_source": "Yahoo Finance company profile",
@@ -1724,6 +1138,12 @@
           "next_close_pct": 12.72
         },
         {
+          "code": "2334",
+          "name": "イオレ",
+          "date": "2026-11-13",
+          "next_close_pct": -5.13
+        },
+        {
           "code": "9790",
           "name": "福井コンピュータホールディングス",
           "date": "2026-11-13",
@@ -1734,18 +1154,186 @@
           "name": "マイクロアド",
           "date": "2026-11-13",
           "next_close_pct": 0.52
-        },
-        {
-          "code": "5027",
-          "name": "ＡｎｙＭｉｎｄ　Ｇｒｏｕｐ",
-          "date": "2026-11-13",
-          "next_close_pct": -11.46
         }
       ],
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.6,
       "upgrade_events": [],
       "data_coverage": {
-        "self_history": true,
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "4996",
+      "name": "クミアイ化学工業",
+      "earnings_date": "2026-12-11",
+      "market_cap_oku": 708.37,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Agricultural Inputs",
+      "sector": "Basic Materials",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 4,
+      "peer_positive_count": 1,
+      "peer_events": [
+        {
+          "code": "4031",
+          "name": "片倉コープアグリ",
+          "date": "2026-11-16",
+          "next_close_pct": -7.09
+        },
+        {
+          "code": "4979",
+          "name": "ＯＡＴアグリオ",
+          "date": "2026-11-11",
+          "next_close_pct": -15.73
+        },
+        {
+          "code": "4998",
+          "name": "フマキラー",
+          "date": "2026-11-10",
+          "next_close_pct": 0.51
+        },
+        {
+          "code": "4997",
+          "name": "日本農薬",
+          "date": "2026-11-10",
+          "next_close_pct": -1.58
+        }
+      ],
+      "volume_ratio": 1.19,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "9603",
+      "name": "エイチ・アイ・エス",
+      "earnings_date": "2026-12-11",
+      "market_cap_oku": 731.7,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Travel Services",
+      "sector": "Consumer Cyclical",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 3,
+      "peer_positive_count": 0,
+      "peer_events": [
+        {
+          "code": "6561",
+          "name": "ＨＡＮＡＴＯＵＲ　ＪＡＰＡＮ",
+          "date": "2026-11-16",
+          "next_close_pct": -2.66
+        },
+        {
+          "code": "6030",
+          "name": "アドベンチャー",
+          "date": "2026-11-13",
+          "next_close_pct": -7.59
+        },
+        {
+          "code": "9726",
+          "name": "ＫＮＴ－ＣＴホールディングス",
+          "date": "2026-11-11",
+          "next_close_pct": -1.61
+        }
+      ],
+      "volume_ratio": 0.86,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "9743",
+      "name": "丹青社",
+      "earnings_date": "2026-12-11",
+      "market_cap_oku": 684.22,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 0,
+      "self_history_positive": 0,
+      "self_history_events": [],
+      "industry": "Specialty Business Services",
+      "sector": "Industrials",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 31,
+      "peer_positive_count": 15,
+      "peer_events": [
+        {
+          "code": "4376",
+          "name": "くふうカンパニーホールディングス",
+          "date": "2026-11-16",
+          "next_close_pct": -4.95
+        },
+        {
+          "code": "4346",
+          "name": "ＮＥＸＹＺ．Ｇｒｏｕｐ",
+          "date": "2026-11-16",
+          "next_close_pct": 2.02
+        },
+        {
+          "code": "7814",
+          "name": "日本創発グループ",
+          "date": "2026-11-13",
+          "next_close_pct": -1.58
+        },
+        {
+          "code": "7377",
+          "name": "ＤＮホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": 1.36
+        },
+        {
+          "code": "7371",
+          "name": "Ｚｅｎｋｅｎ",
+          "date": "2026-11-13",
+          "next_close_pct": -3.29
+        },
+        {
+          "code": "7318",
+          "name": "セレンディップ・ホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": -5.62
+        }
+      ],
+      "volume_ratio": 0.72,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": false,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,

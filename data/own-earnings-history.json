@@ -1,13 +1,13 @@
 {
-  "schema": 3,
-  "updated_at": "2026-12-10T16:08:06+09:00",
-  "method": "IR BANKの銘柄別開示一覧で決算短信の行に記載された日付とYahoo日足を照合。日付や終値が未確認なら過去履歴を保持しつつ加点しない。",
+  "schema": 4,
+  "updated_at": "2026-12-10T16:41:52+09:00",
   "coverage": {
     "candidates": 20,
     "with_history": 16,
     "events": 56,
     "new_events": 0
   },
+  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
     {
       "code": "9632",
@@ -79,10 +79,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/9632/ir: HTTP 403",
+        "https://irbank.net/9632: HTTP 403"
       ],
       "new_events": 0
     },
@@ -105,10 +104,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/2198/ir: HTTP 403",
+        "https://irbank.net/2198: HTTP 403"
       ],
       "new_events": 0
     },
@@ -116,10 +114,9 @@
       "code": "9743",
       "name": "丹青社",
       "events": [],
-      "status": "過去の決算日時・株価を確認できず",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/9743/ir: HTTP 403",
+        "https://irbank.net/9743: HTTP 403"
       ],
       "new_events": 0
     },
@@ -207,10 +204,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/9692/ir: HTTP 403",
+        "https://irbank.net/9692: HTTP 403"
       ],
       "new_events": 0
     },
@@ -298,10 +294,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/3491/ir: HTTP 403",
+        "https://irbank.net/3491: HTTP 403"
       ],
       "new_events": 0
     },
@@ -389,10 +384,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/2929/ir: HTTP 403",
+        "https://irbank.net/2929: HTTP 403"
       ],
       "new_events": 0
     },
@@ -428,10 +422,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/6184/ir: HTTP 403",
+        "https://irbank.net/6184: HTTP 403"
       ],
       "new_events": 0
     },
@@ -454,10 +447,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/1433/ir: HTTP 403",
+        "https://irbank.net/1433: HTTP 403"
       ],
       "new_events": 0
     },
@@ -480,10 +472,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/4026/ir: HTTP 403",
+        "https://irbank.net/4026: HTTP 403"
       ],
       "new_events": 0
     },
@@ -505,10 +496,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/9603/ir: HTTP 403",
+        "https://irbank.net/9603: HTTP 403"
       ],
       "new_events": 0
     },
@@ -587,10 +577,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/4441/ir: HTTP 403",
+        "https://irbank.net/4441: HTTP 403"
       ],
       "new_events": 0
     },
@@ -613,10 +602,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/2163/ir: HTTP 403",
+        "https://irbank.net/2163: HTTP 403"
       ],
       "new_events": 0
     },
@@ -624,10 +612,9 @@
       "code": "9636",
       "name": "きんえい",
       "events": [],
-      "status": "過去の決算日時・株価を確認できず",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/9636/ir: HTTP 403",
+        "https://irbank.net/9636: HTTP 403"
       ],
       "new_events": 0
     },
@@ -715,10 +702,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/7777/ir: HTTP 403",
+        "https://irbank.net/7777: HTTP 403"
       ],
       "new_events": 0
     },
@@ -792,10 +778,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/2983/ir: HTTP 403",
+        "https://irbank.net/2983: HTTP 403"
       ],
       "new_events": 0
     },
@@ -831,10 +816,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/8927/ir: HTTP 403",
+        "https://irbank.net/8927: HTTP 403"
       ],
       "new_events": 0
     },
@@ -922,10 +906,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/6535/ir: HTTP 403",
+        "https://irbank.net/6535: HTTP 403"
       ],
       "new_events": 0
     },
@@ -961,10 +944,9 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "決算短信の日付と終値照合済",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/2294/ir: HTTP 403",
+        "https://irbank.net/2294: HTTP 403"
       ],
       "new_events": 0
     },
@@ -972,10 +954,9 @@
       "code": "7682",
       "name": "浜木綿",
       "events": [],
-      "status": "過去の決算日時・株価を確認できず",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/7682/ir: HTTP 403",
+        "https://irbank.net/7682: HTTP 403"
       ],
       "new_events": 0
     },
@@ -983,10 +964,9 @@
       "code": "4996",
       "name": "クミアイ化学工業",
       "events": [],
-      "status": "過去の決算日時・株価を確認できず",
-      "irbank_diagnostics": [
-        "HTTP 403",
-        "HTTP 403"
+      "archive_diagnostics": [
+        "https://irbank.net/4996/ir: HTTP 403",
+        "https://irbank.net/4996: HTTP 403"
       ],
       "new_events": 0
     }

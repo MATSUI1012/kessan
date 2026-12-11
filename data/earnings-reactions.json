@@ -1,18 +1,13 @@
 {
-  "schema": 2,
-  "description": "TDnet決算短信の掲載日付近の終値反応。開示時刻未確認、決算による因果効果や上昇確率は示さない。",
+  "schema": 1,
+  "description": "決算カレンダー日付付近の終値反応。実際の発表時刻未検証であり、決算による因果効果・上昇確率ではありません。",
   "sources": [
-    "TDnet決算短信開示一覧（掲載日）",
-    "既存の出典付き履歴"
+    "JPX保存済み発表予定日",
+    "Yahoo Finance決算カレンダー日付（取得可能な銘柄のみ）"
   ],
-  "event_date_count": 21,
+  "event_date_count": 24,
   "with_reactions": 1,
   "records": [
-    {
-      "code": "9632",
-      "name": "スバル興業",
-      "reactions": []
-    },
     {
       "code": "9603",
       "name": "エイチ・アイ・エス",
@@ -68,8 +63,38 @@
       ]
     },
     {
-      "code": "2198",
-      "name": "アイ・ケイ・ケイホールディングス",
+      "code": "6309",
+      "name": "巴工業",
+      "reactions": []
+    },
+    {
+      "code": "3843",
+      "name": "フリービット",
+      "reactions": []
+    },
+    {
+      "code": "3193",
+      "name": "エターナルホスピタリティグループ",
+      "reactions": []
+    },
+    {
+      "code": "9556",
+      "name": "ＩＮＴＬＯＯＰ",
+      "reactions": []
+    },
+    {
+      "code": "3657",
+      "name": "ポールトゥウィンホールディングス",
+      "reactions": []
+    },
+    {
+      "code": "4382",
+      "name": "ＨＥＲＯＺ",
+      "reactions": []
+    },
+    {
+      "code": "5889",
+      "name": "Ｊａｐａｎ　Ｅｙｅｗｅａｒ　Ｈｏｌｄｉｎｇｓ",
       "reactions": []
     },
     {
@@ -78,92 +103,60 @@
       "reactions": []
     },
     {
-      "code": "9692",
-      "name": "シーイーシー",
+      "code": "5572",
+      "name": "Ｒｉｄｇｅ－ｉ",
       "reactions": []
     },
     {
-      "code": "3491",
-      "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "code": "3733",
+      "name": "ソフトウェア・サービス",
       "reactions": []
     },
     {
-      "code": "2929",
-      "name": "ファーマフーズ",
-      "reactions": []
-    },
-    {
-      "code": "6184",
-      "name": "鎌倉新書",
-      "reactions": []
-    },
-    {
-      "code": "1433",
-      "name": "ベステラ",
-      "reactions": []
-    },
-    {
-      "code": "4026",
-      "name": "神島化学工業",
-      "reactions": []
-    },
-    {
-      "code": "4441",
-      "name": "トビラシステムズ",
-      "reactions": []
-    },
-    {
-      "code": "2163",
-      "name": "アルトナー",
-      "reactions": []
-    },
-    {
-      "code": "9636",
-      "name": "きんえい",
-      "reactions": []
-    },
-    {
-      "code": "7777",
-      "name": "スリー・ディー・マトリックス",
-      "reactions": []
-    },
-    {
-      "code": "2983",
-      "name": "アールプランナー",
-      "reactions": []
-    },
-    {
-      "code": "8927",
-      "name": "明豊エンタープライズ",
-      "reactions": []
-    },
-    {
-      "code": "6535",
-      "name": "アイモバイル",
-      "reactions": []
-    },
-    {
-      "code": "2294",
-      "name": "柿安本店",
-      "reactions": []
-    },
-    {
-      "code": "7682",
-      "name": "浜木綿",
+      "code": "7279",
+      "name": "ハイレックスコーポレーション",
       "reactions": []
     },
     {
       "code": "4996",
       "name": "クミアイ化学工業",
       "reactions": []
+    },
+    {
+      "code": "8142",
+      "name": "トーホー",
+      "reactions": []
+    },
+    {
+      "code": "4813",
+      "name": "ＡＣＣＥＳＳ",
+      "reactions": []
+    },
+    {
+      "code": "3159",
+      "name": "丸善ＣＨＩホールディングス",
+      "reactions": []
+    },
+    {
+      "code": "4175",
+      "name": "ｃｏｌｙ",
+      "reactions": []
+    },
+    {
+      "code": "3421",
+      "name": "稲葉製作所",
+      "reactions": []
+    },
+    {
+      "code": "3444",
+      "name": "菊池製作所",
+      "reactions": []
+    },
+    {
+      "code": "6336",
+      "name": "石井表記",
+      "reactions": []
     }
   ],
-  "generated_at": "2026-12-10T12:40:55+09:00",
-  "tdnet_days_requested": 136,
-  "tdnet_days_parsed": 0,
-  "tdnet_events_found": 0,
-  "tdnet_scan_diagnostics": {
-    "missing": 136,
-    "parsed": 0
-  }
+  "generated_at": "2026-12-11T14:50:29+09:00"
 }

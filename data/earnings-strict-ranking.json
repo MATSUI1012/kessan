@@ -1,7 +1,7 @@
 {
-  "schema": 1,
-  "generated_at": "2026-12-11T19:31:54+09:00",
-  "description": "4項目すべての根拠が確認できた銘柄だけ正式に採点。未取得を0点扱いしない。ニュース見出しのみではレーティング変更なしと認定しない。",
+  "schema": 2,
+  "generated_at": "2026-12-11T19:38:04+09:00",
+  "description": "本人過去決算反応、出来高、同業反応、Yahoo EPS60日前比較および証券会社格付け履歴が揃った銘柄だけ表示。取れない項目を0点にしない。Yahooは二次データで証券会社原本未照合。",
   "research_generated_at": "2026-12-11T16:15:05+09:00",
   "coverage": {
     "screened": 20,
@@ -10,14 +10,14 @@
     "volume_available": 20,
     "peers_available": 20,
     "analyst_revision_verified": 0,
-    "new_own_events": 1
+    "eps_trend_60d_available": 1,
+    "broker_history_available": 0
   },
   "records": [],
   "audits": [
     {
       "code": "6309",
       "name": "巴工業",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -26,16 +26,15 @@
       },
       "own_events": 0,
       "peer_events": 70,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3843",
       "name": "フリービット",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -44,16 +43,15 @@
       },
       "own_events": 1,
       "peer_events": 25,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3193",
       "name": "エターナルホスピタリティグループ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -62,14 +60,15 @@
       },
       "own_events": 0,
       "peer_events": 34,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "9556",
       "name": "ＩＮＴＬＯＯＰ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -78,33 +77,32 @@
       },
       "own_events": 0,
       "peer_events": 9,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError",
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "9603",
       "name": "エイチ・アイ・エス",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
         "recent_industry_peers": true,
         "analyst_upgrades_61d": false
       },
-      "own_events": 7,
+      "own_events": 4,
       "peer_events": 3,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": true,
+      "broker_history_available": false,
+      "eps_up": false,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3657",
       "name": "ポールトゥウィンホールディングス",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -113,16 +111,15 @@
       },
       "own_events": 0,
       "peer_events": 58,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "4382",
       "name": "ＨＥＲＯＺ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -131,14 +128,15 @@
       },
       "own_events": 0,
       "peer_events": 60,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "5889",
       "name": "Ｊａｐａｎ　Ｅｙｅｗｅａｒ　Ｈｏｌｄｉｎｇｓ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -147,17 +145,15 @@
       },
       "own_events": 0,
       "peer_events": 7,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError",
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "9743",
       "name": "丹青社",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -166,14 +162,15 @@
       },
       "own_events": 1,
       "peer_events": 32,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 1,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "5572",
       "name": "Ｒｉｄｇｅ－ｉ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -182,14 +179,15 @@
       },
       "own_events": 0,
       "peer_events": 28,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3733",
       "name": "ソフトウェア・サービス",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -198,17 +196,15 @@
       },
       "own_events": 0,
       "peer_events": 10,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError",
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "7279",
       "name": "ハイレックスコーポレーション",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -217,14 +213,15 @@
       },
       "own_events": 0,
       "peer_events": 27,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "4996",
       "name": "クミアイ化学工業",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -233,16 +230,15 @@
       },
       "own_events": 0,
       "peer_events": 4,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "8142",
       "name": "トーホー",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -251,14 +247,15 @@
       },
       "own_events": 0,
       "peer_events": 11,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3444",
       "name": "菊池製作所",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -267,16 +264,15 @@
       },
       "own_events": 1,
       "peer_events": 70,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "4813",
       "name": "ＡＣＣＥＳＳ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -285,16 +281,15 @@
       },
       "own_events": 0,
       "peer_events": 58,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "6336",
       "name": "石井表記",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -303,14 +298,15 @@
       },
       "own_events": 0,
       "peer_events": 70,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3159",
       "name": "丸善ＣＨＩホールディングス",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -319,14 +315,15 @@
       },
       "own_events": 0,
       "peer_events": 12,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "4175",
       "name": "ｃｏｌｙ",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -335,14 +332,15 @@
       },
       "own_events": 0,
       "peer_events": 11,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": []
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     },
     {
       "code": "3421",
       "name": "稲葉製作所",
-      "earnings_date": "2026-12-11",
       "covered": {
         "own_earnings_reaction": false,
         "volume_supply_demand": true,
@@ -351,12 +349,11 @@
       },
       "own_events": 0,
       "peer_events": 14,
-      "analyst_headline_indications": [],
-      "newly_collected_own_events": 0,
-      "fetch_diagnostics": [
-        "news_HTTPError",
-        "analyst_news_HTTPError"
-      ]
+      "eps_60d_available": false,
+      "broker_history_available": false,
+      "eps_up": null,
+      "broker_upgrades": 0,
+      "diagnostics": {}
     }
   ]
 }

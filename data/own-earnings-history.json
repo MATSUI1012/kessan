@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T16:49:02+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-11T17:04:39+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
-    "with_history": 2,
-    "events": 2
+    "with_history": 3,
+    "events": 3
   },
   "records": [
     {
@@ -17,8 +17,22 @@
     {
       "code": "3843",
       "name": "フリービット",
-      "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "events": [
+        {
+          "event_date": "2026-10-28",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNTZQUGw5MG5lWmJYdDRlS2FvS1VoMnAxWTFiVDdGNUkyWGJxX2V4TUtYS0VvT3Noa1RyYm9aWTdBeDhIUVZtSnZINzJRV015dGU5Y3kzYXd4cERJMkZ6YXhHOGVOMDZVdkE?oc=5",
+          "headline": "フリービット[3843]：2026年４月期 決算短信〔日本基準〕（連結） 2026年10月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-10-27",
+          "baseline_close": 1750.0,
+          "next_session_date": "2026-10-29",
+          "next_close_pct": 11.43,
+          "after_3d_pct": 16.29,
+          "after_5d_pct": 19.37,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3193",
@@ -112,7 +126,7 @@
       "events": [
         {
           "event_date": "2026-09-11",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySlNQLTUwM0xIbXBaXzU4V0xJVEJqZTZRUU1kamg1SXlqWk53Z19VQmp4U09YUkV6c1BCY0lUWl9lTTU4VE5iU3RaVjQ3MW5OdzhXbkk0Qkg2TmhIMTF5ck9USFBDNU1kYVE?oc=5",
           "headline": "菊池製作所[3444]：2027年４月期 第１四半期決算短信〔日本基準〕(連結) 2026年9月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-10",

@@ -1,169 +1,150 @@
 {
-  "schema": 2,
-  "description": "TDnet決算短信の掲載日付近の終値反応。開示時刻未確認、決算による因果効果や上昇確率は示さない。",
+  "schema": 1,
+  "description": "決算カレンダー日付付近の終値反応。実際の発表時刻未検証であり、決算による因果効果・上昇確率ではありません。",
   "sources": [
-    "TDnet決算短信開示一覧（掲載日）",
-    "既存の出典付き履歴"
+    "JPX保存済み発表予定日",
+    "Yahoo Finance決算カレンダー日付（取得可能な銘柄のみ）"
   ],
-  "event_date_count": 24,
+  "event_date_count": 3,
   "with_reactions": 1,
   "records": [
     {
-      "code": "9603",
-      "name": "エイチ・アイ・エス",
+      "code": "4592",
+      "name": "サンバイオ",
       "reactions": [
         {
-          "event_date": "2026-09-11",
+          "event_date": "2026-09-13",
           "date_kind": "Yahoo決算カレンダー日付（発表時刻未確認）",
-          "source_url": "https://finance.yahoo.com/quote/9603.T/analysis/",
-          "baseline_date": "2026-09-10",
-          "baseline_close": 1176.0,
+          "source_url": "https://finance.yahoo.com/quote/4592.T/analysis/",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 922.0,
           "after_1d_date": "2026-09-14",
-          "after_1d_pct": -0.51,
-          "after_3d_pct": -3.49,
-          "after_5d_pct": -2.47,
+          "after_1d_pct": 2.82,
+          "after_3d_pct": -4.88,
+          "after_5d_pct": 2.82,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         },
         {
-          "event_date": "2026-06-12",
+          "event_date": "2026-03-17",
           "date_kind": "Yahoo決算カレンダー日付（発表時刻未確認）",
-          "source_url": "https://finance.yahoo.com/quote/9603.T/analysis/",
-          "baseline_date": "2026-06-11",
-          "baseline_close": 1008.0,
-          "after_1d_date": "2026-06-15",
-          "after_1d_pct": -9.42,
-          "after_3d_pct": -6.85,
-          "after_5d_pct": -4.86,
+          "source_url": "https://finance.yahoo.com/quote/4592.T/analysis/",
+          "baseline_date": "2026-03-16",
+          "baseline_close": 2020.0,
+          "after_1d_date": "2026-03-18",
+          "after_1d_pct": 1.39,
+          "after_3d_pct": -12.28,
+          "after_5d_pct": -4.6,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         },
         {
-          "event_date": "2026-03-13",
+          "event_date": "2025-12-15",
           "date_kind": "Yahoo決算カレンダー日付（発表時刻未確認）",
-          "source_url": "https://finance.yahoo.com/quote/9603.T/analysis/",
-          "baseline_date": "2026-03-12",
-          "baseline_close": 1091.0,
-          "after_1d_date": "2026-03-16",
-          "after_1d_pct": 0.55,
-          "after_3d_pct": 1.19,
-          "after_5d_pct": -6.23,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        },
-        {
-          "event_date": "2025-12-12",
-          "date_kind": "Yahoo決算カレンダー日付（発表時刻未確認）",
-          "source_url": "https://finance.yahoo.com/quote/9603.T/analysis/",
-          "baseline_date": "2025-12-11",
-          "baseline_close": 1267.0,
-          "after_1d_date": "2025-12-15",
-          "after_1d_pct": 7.34,
-          "after_3d_pct": 4.34,
-          "after_5d_pct": 5.37,
+          "source_url": "https://finance.yahoo.com/quote/4592.T/analysis/",
+          "baseline_date": "2025-12-12",
+          "baseline_close": 1647.0,
+          "after_1d_date": "2025-12-16",
+          "after_1d_pct": -0.49,
+          "after_3d_pct": -7.41,
+          "after_5d_pct": -6.56,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
     },
     {
-      "code": "6309",
-      "name": "巴工業",
+      "code": "8079",
+      "name": "正栄食品工業",
       "reactions": []
     },
     {
-      "code": "3843",
-      "name": "フリービット",
+      "code": "6838",
+      "name": "多摩川ホールディングス",
       "reactions": []
     },
     {
-      "code": "3193",
-      "name": "エターナルホスピタリティグループ",
+      "code": "3804",
+      "name": "システム　ディ",
       "reactions": []
     },
     {
-      "code": "9556",
-      "name": "ＩＮＴＬＯＯＰ",
+      "code": "9166",
+      "name": "ＧＥＮＤＡ",
       "reactions": []
     },
     {
-      "code": "3657",
-      "name": "ポールトゥウィンホールディングス",
+      "code": "2301",
+      "name": "学情",
       "reactions": []
     },
     {
-      "code": "4382",
-      "name": "ＨＥＲＯＺ",
+      "code": "7095",
+      "name": "Ｍａｃｂｅｅ　Ｐｌａｎｅｔ",
       "reactions": []
     },
     {
-      "code": "5889",
-      "name": "Ｊａｐａｎ　Ｅｙｅｗｅａｒ　Ｈｏｌｄｉｎｇｓ",
+      "code": "3418",
+      "name": "バルニバービ",
       "reactions": []
     },
     {
-      "code": "9743",
-      "name": "丹青社",
+      "code": "9279",
+      "name": "ギフトホールディングス",
       "reactions": []
     },
     {
-      "code": "5572",
-      "name": "Ｒｉｄｇｅ－ｉ",
+      "code": "3415",
+      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
       "reactions": []
     },
     {
-      "code": "3733",
-      "name": "ソフトウェア・サービス",
+      "code": "3475",
+      "name": "グッドコムアセット",
       "reactions": []
     },
     {
-      "code": "7279",
-      "name": "ハイレックスコーポレーション",
+      "code": "7614",
+      "name": "オーエムツーネットワーク",
       "reactions": []
     },
     {
-      "code": "4996",
-      "name": "クミアイ化学工業",
+      "code": "4431",
+      "name": "スマレジ",
       "reactions": []
     },
     {
-      "code": "8142",
-      "name": "トーホー",
+      "code": "4446",
+      "name": "Ｌｉｎｋ－Ｕグループ",
       "reactions": []
     },
     {
-      "code": "4813",
-      "name": "ＡＣＣＥＳＳ",
+      "code": "6037",
+      "name": "楽待",
       "reactions": []
     },
     {
-      "code": "3159",
-      "name": "丸善ＣＨＩホールディングス",
+      "code": "8917",
+      "name": "ファースト住建",
       "reactions": []
     },
     {
-      "code": "4175",
-      "name": "ｃｏｌｙ",
+      "code": "3921",
+      "name": "ネオジャパン",
       "reactions": []
     },
     {
-      "code": "3421",
-      "name": "稲葉製作所",
+      "code": "7435",
+      "name": "ナ・デックス",
       "reactions": []
     },
     {
-      "code": "3444",
-      "name": "菊池製作所",
+      "code": "8979",
+      "name": "スターツプロシード投資法人",
       "reactions": []
     },
     {
-      "code": "6336",
-      "name": "石井表記",
+      "code": "3539",
+      "name": "ＪＭホールディングス",
       "reactions": []
     }
   ],
-  "generated_at": "2026-12-11T15:10:42+09:00",
-  "tdnet_days_requested": 132,
-  "tdnet_days_parsed": 0,
-  "tdnet_events_found": 0,
-  "tdnet_scan_diagnostics": {
-    "missing": 132,
-    "parsed": 0
-  }
+  "generated_at": "2026-12-12T14:52:08+09:00"
 }

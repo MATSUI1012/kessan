@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T17:57:24+09:00",
+  "generated_at": "2026-12-12T18:44:46+09:00",
   "description": "4項目の調査順位。本人の過去決算反応は出典のある発表予定日・カレンダー日・記事掲載日付近の株価変化。実際の発表時刻・変動原因は未確認。未取得0点は悪材料ではない。",
   "weights": {
     "own_earnings_reaction": 3,
@@ -414,231 +414,6 @@
       }
     },
     {
-      "code": "6037",
-      "name": "楽待",
-      "earnings_date": "2026-12-14",
-      "market_cap_oku": 177.75,
-      "score_total": 0,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 1,
-      "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-14",
-          "next_close_pct": -0.19,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMzhsbzZaOHF0dFVmbks0RlR5Y0dMdWx6LUhLcjBpcEJsN0xaV01saG8zTjNzRlNrd0lGSUNzQy1HTTdRMU84dk5ObklGa2U0T001SjdQZElvR2tyZG4wb1dncHVFVFM3SkE?oc=5"
-        }
-      ],
-      "industry": "Internet Content & Information",
-      "sector": "Communication Services",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 21,
-      "peer_positive_count": 9,
-      "peer_events": [
-        {
-          "code": "3491",
-          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
-          "date": "2026-12-10",
-          "next_close_pct": -0.29
-        },
-        {
-          "code": "3662",
-          "name": "エイチームホールディングス",
-          "date": "2026-12-04",
-          "next_close_pct": -2.68
-        },
-        {
-          "code": "7047",
-          "name": "ポート",
-          "date": "2026-11-16",
-          "next_close_pct": -25.49
-        },
-        {
-          "code": "9467",
-          "name": "アルファポリス",
-          "date": "2026-11-13",
-          "next_close_pct": -1.55
-        },
-        {
-          "code": "9245",
-          "name": "リベロ",
-          "date": "2026-11-13",
-          "next_close_pct": -2.45
-        },
-        {
-          "code": "6562",
-          "name": "ジーニー",
-          "date": "2026-11-13",
-          "next_close_pct": -3.18
-        }
-      ],
-      "volume_ratio": 0.71,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "4592",
-      "name": "サンバイオ",
-      "earnings_date": "2026-12-15",
-      "market_cap_oku": 586.22,
-      "score_total": 0,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 1,
-      "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-14",
-          "next_close_pct": -1.74,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUR0l0d1liSXpWaS1RSTFaUWt1ZllUQ3p6ZjlxU1N2NnFUbnluLVdINm5LWGU1TE5tVnFWNEVEZEl4Sjh4QXFHQ0tQNXV3YXphOThwdGxnV3BhQm9jbXNiVE4yVkRxTE03RFE?oc=5"
-        }
-      ],
-      "industry": "Biotechnology",
-      "sector": "Healthcare",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 10,
-      "peer_positive_count": 4,
-      "peer_events": [
-        {
-          "code": "4896",
-          "name": "ケイファーマ",
-          "date": "2026-11-13",
-          "next_close_pct": 3.18
-        },
-        {
-          "code": "4894",
-          "name": "クオリプス",
-          "date": "2026-11-13",
-          "next_close_pct": -8.46
-        },
-        {
-          "code": "4888",
-          "name": "ステラファーマ",
-          "date": "2026-11-13",
-          "next_close_pct": -1.68
-        },
-        {
-          "code": "4596",
-          "name": "窪田製薬ホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -7.41
-        },
-        {
-          "code": "4579",
-          "name": "ラクオリア創薬",
-          "date": "2026-11-13",
-          "next_close_pct": 10.64
-        },
-        {
-          "code": "4575",
-          "name": "キャンバス",
-          "date": "2026-11-13",
-          "next_close_pct": 1.27
-        }
-      ],
-      "volume_ratio": 0.8,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "9279",
-      "name": "ギフトホールディングス",
-      "earnings_date": "2026-12-15",
-      "market_cap_oku": 933.12,
-      "score_total": 0,
-      "score_components": {
-        "own_earnings_reaction": 0,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 1,
-      "self_history_positive": 0,
-      "self_history_events": [
-        {
-          "date": "2026-09-14",
-          "next_close_pct": -1.44,
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNUVNQ2hOdWFVZUZZczQ3OGFrY18taW92TU0yZTdNOENuLXU4S3IyTk1mOXFyQlFBNHpDaFdLTVJES21pY0w3eVlOdkNWYnFGOUs0QkJubkxxQlBtenpXaVJFV1pRaE5pOWc?oc=5"
-        }
-      ],
-      "industry": "Restaurants",
-      "sector": "Consumer Cyclical",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 30,
-      "peer_positive_count": 15,
-      "peer_events": [
-        {
-          "code": "7682",
-          "name": "浜木綿",
-          "date": "2026-12-10",
-          "next_close_pct": 0.27
-        },
-        {
-          "code": "7678",
-          "name": "あさくま",
-          "date": "2026-12-09",
-          "next_close_pct": 2.18
-        },
-        {
-          "code": "3329",
-          "name": "東和フードサービス",
-          "date": "2026-11-30",
-          "next_close_pct": 0.24
-        },
-        {
-          "code": "7522",
-          "name": "ワタミ",
-          "date": "2026-11-13",
-          "next_close_pct": 49.53
-        },
-        {
-          "code": "3196",
-          "name": "ホットランドホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": -3.52
-        },
-        {
-          "code": "3175",
-          "name": "エー・ピーホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": 0.43
-        }
-      ],
-      "volume_ratio": 0.93,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
       "code": "3418",
       "name": "バルニバービ",
       "earnings_date": "2026-12-14",
@@ -904,6 +679,81 @@
       "upgrade_events": [],
       "data_coverage": {
         "self_history": false,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "6037",
+      "name": "楽待",
+      "earnings_date": "2026-12-14",
+      "market_cap_oku": 177.75,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 1,
+      "self_history_positive": 0,
+      "self_history_events": [
+        {
+          "date": "2026-09-14",
+          "next_close_pct": -0.19,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMzhsbzZaOHF0dFVmbks0RlR5Y0dMdWx6LUhLcjBpcEJsN0xaV01saG8zTjNzRlNrd0lGSUNzQy1HTTdRMU84dk5ObklGa2U0T001SjdQZElvR2tyZG4wb1dncHVFVFM3SkE?oc=5"
+        }
+      ],
+      "industry": "Internet Content & Information",
+      "sector": "Communication Services",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 21,
+      "peer_positive_count": 9,
+      "peer_events": [
+        {
+          "code": "3491",
+          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+          "date": "2026-12-10",
+          "next_close_pct": -0.29
+        },
+        {
+          "code": "3662",
+          "name": "エイチームホールディングス",
+          "date": "2026-12-04",
+          "next_close_pct": -2.68
+        },
+        {
+          "code": "7047",
+          "name": "ポート",
+          "date": "2026-11-16",
+          "next_close_pct": -25.49
+        },
+        {
+          "code": "9467",
+          "name": "アルファポリス",
+          "date": "2026-11-13",
+          "next_close_pct": -1.55
+        },
+        {
+          "code": "9245",
+          "name": "リベロ",
+          "date": "2026-11-13",
+          "next_close_pct": -2.45
+        },
+        {
+          "code": "6562",
+          "name": "ジーニー",
+          "date": "2026-11-13",
+          "next_close_pct": -3.18
+        }
+      ],
+      "volume_ratio": 0.71,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": true,
         "industry_peer_reactions": true,
         "industry_identified": true,
         "volume_ratio": true,
@@ -1307,6 +1157,81 @@
       }
     },
     {
+      "code": "4592",
+      "name": "サンバイオ",
+      "earnings_date": "2026-12-15",
+      "market_cap_oku": 586.22,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 1,
+      "self_history_positive": 0,
+      "self_history_events": [
+        {
+          "date": "2026-09-14",
+          "next_close_pct": -1.74,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUR0l0d1liSXpWaS1RSTFaUWt1ZllUQ3p6ZjlxU1N2NnFUbnluLVdINm5LWGU1TE5tVnFWNEVEZEl4Sjh4QXFHQ0tQNXV3YXphOThwdGxnV3BhQm9jbXNiVE4yVkRxTE03RFE?oc=5"
+        }
+      ],
+      "industry": "Biotechnology",
+      "sector": "Healthcare",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 10,
+      "peer_positive_count": 4,
+      "peer_events": [
+        {
+          "code": "4896",
+          "name": "ケイファーマ",
+          "date": "2026-11-13",
+          "next_close_pct": 3.18
+        },
+        {
+          "code": "4894",
+          "name": "クオリプス",
+          "date": "2026-11-13",
+          "next_close_pct": -8.46
+        },
+        {
+          "code": "4888",
+          "name": "ステラファーマ",
+          "date": "2026-11-13",
+          "next_close_pct": -1.68
+        },
+        {
+          "code": "4596",
+          "name": "窪田製薬ホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": -7.41
+        },
+        {
+          "code": "4579",
+          "name": "ラクオリア創薬",
+          "date": "2026-11-13",
+          "next_close_pct": 10.64
+        },
+        {
+          "code": "4575",
+          "name": "キャンバス",
+          "date": "2026-11-13",
+          "next_close_pct": 1.27
+        }
+      ],
+      "volume_ratio": 0.8,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": true,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
       "code": "8979",
       "name": "スターツプロシード投資法人",
       "earnings_date": "2026-12-15",
@@ -1336,7 +1261,82 @@
         "volume_ratio": true,
         "upgrade_news_checked": true
       }
+    },
+    {
+      "code": "9279",
+      "name": "ギフトホールディングス",
+      "earnings_date": "2026-12-15",
+      "market_cap_oku": 933.12,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 1,
+      "self_history_positive": 0,
+      "self_history_events": [
+        {
+          "date": "2026-09-14",
+          "next_close_pct": -1.44,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNUVNQ2hOdWFVZUZZczQ3OGFrY18taW92TU0yZTdNOENuLXU4S3IyTk1mOXFyQlFBNHpDaFdLTVJES21pY0w3eVlOdkNWYnFGOUs0QkJubkxxQlBtenpXaVJFV1pRaE5pOWc?oc=5"
+        }
+      ],
+      "industry": "Restaurants",
+      "sector": "Consumer Cyclical",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 30,
+      "peer_positive_count": 15,
+      "peer_events": [
+        {
+          "code": "7682",
+          "name": "浜木綿",
+          "date": "2026-12-10",
+          "next_close_pct": 0.27
+        },
+        {
+          "code": "7678",
+          "name": "あさくま",
+          "date": "2026-12-09",
+          "next_close_pct": 2.18
+        },
+        {
+          "code": "3329",
+          "name": "東和フードサービス",
+          "date": "2026-11-30",
+          "next_close_pct": 0.24
+        },
+        {
+          "code": "7522",
+          "name": "ワタミ",
+          "date": "2026-11-13",
+          "next_close_pct": 49.53
+        },
+        {
+          "code": "3196",
+          "name": "ホットランドホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": -3.52
+        },
+        {
+          "code": "3175",
+          "name": "エー・ピーホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": 0.43
+        }
+      ],
+      "volume_ratio": 0.93,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": true,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
     }
   ],
-  "own_history_source": "IR BANK決算短信一覧、以前から保存されている根拠付き決算日。発表時刻は未確認。"
+  "own_history_source": "IR BANK上の決算短信掲載日（確認できた日付のみ）と保存済み履歴。実際の発表時刻は未確認。"
 }

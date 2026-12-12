@@ -1,255 +1,174 @@
 {
-  "schema": 4,
-  "updated_at": "2026-12-11T18:17:08+09:00",
+  "schema": 1,
+  "updated_at": "2026-12-12T16:52:09+09:00",
+  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
   "coverage": {
     "candidates": 20,
     "with_history": 3,
-    "events": 3,
-    "new_events": 0
+    "events": 3
   },
-  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
     {
-      "code": "6309",
-      "name": "巴工業",
+      "code": "8079",
+      "name": "正栄食品工業",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/6309/ir: HTTP 403",
-        "https://irbank.net/6309: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "3843",
-      "name": "フリービット",
+      "code": "3804",
+      "name": "システム　ディ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "6838",
+      "name": "多摩川ホールディングス",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "9166",
+      "name": "ＧＥＮＤＡ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "2301",
+      "name": "学情",
       "events": [
         {
-          "event_date": "2026-10-28",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNTZQUGw5MG5lWmJYdDRlS2FvS1VoMnAxWTFiVDdGNUkyWGJxX2V4TUtYS0VvT3Noa1RyYm9aWTdBeDhIUVZtSnZINzJRV015dGU5Y3kzYXd4cERJMkZ6YXhHOGVOMDZVdkE?oc=5",
-          "headline": "フリービット[3843]：2026年４月期 決算短信〔日本基準〕（連結） 2026年10月28日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-10-27",
-          "baseline_close": 1750.0,
-          "next_session_date": "2026-10-29",
-          "next_close_pct": 11.43,
-          "after_3d_pct": 16.29,
-          "after_5d_pct": 19.37,
+          "event_date": "2026-09-14",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzRXhSdUt5RlZnbkJjUkFjRk5rWW8zZGVma0FQaUROazhuZXVENWM2OGZpV1Z0LU1oOVJsRjVmTVo2SUFJdFJMRG1vcG9IZXFoai1LU2l5bFRlbFg2YkFPY1pVVjVZRkMxZWc?oc=5",
+          "headline": "学情[2301]：2026年10月期 第3四半期決算短信（日本基準）（非連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 1632.0,
+          "next_session_date": "2026-09-15",
+          "next_close_pct": 7.72,
+          "after_3d_pct": 9.19,
+          "after_5d_pct": 6.68,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3843/ir: HTTP 403",
-        "https://irbank.net/3843: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "3193",
-      "name": "エターナルホスピタリティグループ",
+      "code": "7095",
+      "name": "Ｍａｃｂｅｅ　Ｐｌａｎｅｔ",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3193/ir: HTTP 403",
-        "https://irbank.net/3193: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "9556",
-      "name": "ＩＮＴＬＯＯＰ",
+      "code": "3418",
+      "name": "バルニバービ",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/9556/ir: HTTP 403",
-        "https://irbank.net/9556: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "9603",
-      "name": "エイチ・アイ・エス",
+      "code": "9279",
+      "name": "ギフトホールディングス",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "3415",
+      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "3475",
+      "name": "グッドコムアセット",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "7614",
+      "name": "オーエムツーネットワーク",
+      "events": [],
+      "status": "過去発表日または対応する株価が未取得"
+    },
+    {
+      "code": "4592",
+      "name": "サンバイオ",
       "events": [
         {
-          "event_date": "2026-09-11",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wOUtmUU1aa0puMEVsdkcxc2hWUTJuZjhWcUZTZmtGTUdjSDRyRWl2V09qMFhPaTY1MXNPRU1sdkJjdS1GY3A4dEM5T0JjdmpDdjJXZjFyMlViRVRiaGdRSlNvWFVZTE9uT0E?oc=5",
-          "headline": "エイチ・アイ・エス[9603]：2026年10月期 第３四半期決算短信〔日本基準〕（連結） 2026年9月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-10",
-          "baseline_close": 1176.0,
-          "next_session_date": "2026-09-14",
-          "next_close_pct": -0.51,
-          "after_3d_pct": -3.49,
-          "after_5d_pct": -2.47,
+          "event_date": "2026-09-14",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUR0l0d1liSXpWaS1RSTFaUWt1ZllUQ3p6ZjlxU1N2NnFUbnluLVdINm5LWGU1TE5tVnFWNEVEZEl4Sjh4QXFHQ0tQNXV3YXphOThwdGxnV3BhQm9jbXNiVE4yVkRxTE03RFE?oc=5",
+          "headline": "サンバイオ[4592]：2027年１月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 922.0,
+          "next_session_date": "2026-09-15",
+          "next_close_pct": -1.74,
+          "after_3d_pct": -0.65,
+          "after_5d_pct": -0.22,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9603/ir: HTTP 403",
-        "https://irbank.net/9603: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "3657",
-      "name": "ポールトゥウィンホールディングス",
+      "code": "4431",
+      "name": "スマレジ",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3657/ir: HTTP 403",
-        "https://irbank.net/3657: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "4382",
-      "name": "ＨＥＲＯＺ",
+      "code": "4446",
+      "name": "Ｌｉｎｋ－Ｕグループ",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/4382/ir: HTTP 403",
-        "https://irbank.net/4382: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "5889",
-      "name": "Ｊａｐａｎ　Ｅｙｅｗｅａｒ　Ｈｏｌｄｉｎｇｓ",
+      "code": "8917",
+      "name": "ファースト住建",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/5889/ir: HTTP 403",
-        "https://irbank.net/5889: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "9743",
-      "name": "丹青社",
+      "code": "3921",
+      "name": "ネオジャパン",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/9743/ir: HTTP 403",
-        "https://irbank.net/9743: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "5572",
-      "name": "Ｒｉｄｇｅ－ｉ",
+      "code": "7435",
+      "name": "ナ・デックス",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/5572/ir: HTTP 403",
-        "https://irbank.net/5572: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "3733",
-      "name": "ソフトウェア・サービス",
+      "code": "8979",
+      "name": "スターツプロシード投資法人",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3733/ir: HTTP 403",
-        "https://irbank.net/3733: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "7279",
-      "name": "ハイレックスコーポレーション",
+      "code": "3539",
+      "name": "ＪＭホールディングス",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/7279/ir: HTTP 403",
-        "https://irbank.net/7279: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
-      "code": "4996",
-      "name": "クミアイ化学工業",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/4996/ir: HTTP 403",
-        "https://irbank.net/4996: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "8142",
-      "name": "トーホー",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/8142/ir: HTTP 403",
-        "https://irbank.net/8142: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3444",
-      "name": "菊池製作所",
+      "code": "6037",
+      "name": "楽待",
       "events": [
         {
-          "event_date": "2026-09-11",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySlNQLTUwM0xIbXBaXzU4V0xJVEJqZTZRUU1kamg1SXlqWk53Z19VQmp4U09YUkV6c1BCY0lUWl9lTTU4VE5iU3RaVjQ3MW5OdzhXbkk0Qkg2TmhIMTF5ck9USFBDNU1kYVE?oc=5",
-          "headline": "菊池製作所[3444]：2027年４月期 第１四半期決算短信〔日本基準〕(連結) 2026年9月11日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-09-10",
-          "baseline_close": 1025.0,
-          "next_session_date": "2026-09-14",
-          "next_close_pct": 12.0,
-          "after_3d_pct": 7.41,
-          "after_5d_pct": 12.98,
+          "event_date": "2026-09-14",
+          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMzhsbzZaOHF0dFVmbks0RlR5Y0dMdWx6LUhLcjBpcEJsN0xaV01saG8zTjNzRlNrd0lGSUNzQy1HTTdRMU84dk5ObklGa2U0T001SjdQZElvR2tyZG4wb1dncHVFVFM3SkE?oc=5",
+          "headline": "楽待[6037]：2026年７月期 決算短信〔日本基準〕〈非連結〉 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 1071.0,
+          "next_session_date": "2026-09-15",
+          "next_close_pct": -0.19,
+          "after_3d_pct": -0.56,
+          "after_5d_pct": 1.68,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3444/ir: HTTP 403",
-        "https://irbank.net/3444: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "4813",
-      "name": "ＡＣＣＥＳＳ",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/4813/ir: HTTP 403",
-        "https://irbank.net/4813: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "6336",
-      "name": "石井表記",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/6336/ir: HTTP 403",
-        "https://irbank.net/6336: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3159",
-      "name": "丸善ＣＨＩホールディングス",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3159/ir: HTTP 403",
-        "https://irbank.net/3159: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "4175",
-      "name": "ｃｏｌｙ",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/4175/ir: HTTP 403",
-        "https://irbank.net/4175: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3421",
-      "name": "稲葉製作所",
-      "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3421/ir: HTTP 403",
-        "https://irbank.net/3421: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     }
   ]
 }

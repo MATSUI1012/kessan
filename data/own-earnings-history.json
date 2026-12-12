@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T16:52:09+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-12T17:13:42+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
-    "with_history": 3,
-    "events": 3
+    "with_history": 4,
+    "events": 4
   },
   "records": [
     {
@@ -38,7 +38,7 @@
       "events": [
         {
           "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzRXhSdUt5RlZnbkJjUkFjRk5rWW8zZGVma0FQaUROazhuZXVENWM2OGZpV1Z0LU1oOVJsRjVmTVo2SUFJdFJMRG1vcG9IZXFoai1LU2l5bFRlbFg2YkFPY1pVVjVZRkMxZWc?oc=5",
           "headline": "学情[2301]：2026年10月期 第3四半期決算短信（日本基準）（非連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-11",
@@ -67,8 +67,22 @@
     {
       "code": "9279",
       "name": "ギフトホールディングス",
-      "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "events": [
+        {
+          "event_date": "2026-09-14",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNUVNQ2hOdWFVZUZZczQ3OGFrY18taW92TU0yZTdNOENuLXU4S3IyTk1mOXFyQlFBNHpDaFdLTVJES21pY0w3eVlOdkNWYnFGOUs0QkJubkxxQlBtenpXaVJFV1pRaE5pOWc?oc=5",
+          "headline": "ギフトホールディングス[9279]：2026年10月期 第３四半期決算短信〔日本基準〕（連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-09-11",
+          "baseline_close": 2151.0,
+          "next_session_date": "2026-09-15",
+          "next_close_pct": -1.44,
+          "after_3d_pct": -8.09,
+          "after_5d_pct": -8.14,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3415",
@@ -94,7 +108,7 @@
       "events": [
         {
           "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUR0l0d1liSXpWaS1RSTFaUWt1ZllUQ3p6ZjlxU1N2NnFUbnluLVdINm5LWGU1TE5tVnFWNEVEZEl4Sjh4QXFHQ0tQNXV3YXphOThwdGxnV3BhQm9jbXNiVE4yVkRxTE03RFE?oc=5",
           "headline": "サンバイオ[4592]：2027年１月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-11",
@@ -156,7 +170,7 @@
       "events": [
         {
           "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMzhsbzZaOHF0dFVmbks0RlR5Y0dMdWx6LUhLcjBpcEJsN0xaV01saG8zTjNzRlNrd0lGSUNzQy1HTTdRMU84dk5ObklGa2U0T001SjdQZElvR2tyZG4wb1dncHVFVFM3SkE?oc=5",
           "headline": "楽待[6037]：2026年７月期 決算短信〔日本基準〕〈非連結〉 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-11",

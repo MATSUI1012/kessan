@@ -1,7 +1,7 @@
 {
-  "schema": 1,
-  "updated_at": "2026-12-12T17:13:42+09:00",
-  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
+  "schema": 2,
+  "updated_at": "2026-12-12T17:44:30+09:00",
+  "method": "複数のニュースRSS、JPX決算予定日、Yahoo決算カレンダーの出典日付を株価と照合。単なる記事配信日から開示日を推定しない。",
   "coverage": {
     "candidates": 20,
     "with_history": 4,
@@ -12,25 +12,41 @@
       "code": "8079",
       "name": "正栄食品工業",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3804",
       "name": "システム　ディ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "6838",
       "name": "多摩川ホールディングス",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "9166",
       "name": "ＧＥＮＤＡ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "2301",
@@ -50,19 +66,31 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "過去日付と翌営業日の終値を照合"
+      "status": "出典の日付と日足を照合",
+      "source_diagnostics": {
+        "google_and_bing_results": 3,
+        "rss_failures": 0
+      }
     },
     {
       "code": "7095",
       "name": "Ｍａｃｂｅｅ　Ｐｌａｎｅｔ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3418",
       "name": "バルニバービ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "9279",
@@ -82,25 +110,41 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "過去日付と翌営業日の終値を照合"
+      "status": "出典の日付と日足を照合",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3415",
       "name": "ＴＯＫＹＯ　ＢＡＳＥ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3475",
       "name": "グッドコムアセット",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "7614",
       "name": "オーエムツーネットワーク",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "4592",
@@ -120,49 +164,81 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "過去日付と翌営業日の終値を照合"
+      "status": "出典の日付と日足を照合",
+      "source_diagnostics": {
+        "google_and_bing_results": 3,
+        "rss_failures": 0
+      }
     },
     {
       "code": "4431",
       "name": "スマレジ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "4446",
       "name": "Ｌｉｎｋ－Ｕグループ",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "8917",
       "name": "ファースト住建",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3921",
       "name": "ネオジャパン",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "7435",
       "name": "ナ・デックス",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "8979",
       "name": "スターツプロシード投資法人",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "3539",
       "name": "ＪＭホールディングス",
       "events": [],
-      "status": "過去発表日または対応する株価が未取得"
+      "status": "本人の過去決算履歴は未確認",
+      "source_diagnostics": {
+        "google_and_bing_results": 0,
+        "rss_failures": 0
+      }
     },
     {
       "code": "6037",
@@ -182,7 +258,11 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "過去日付と翌営業日の終値を照合"
+      "status": "出典の日付と日足を照合",
+      "source_diagnostics": {
+        "google_and_bing_results": 3,
+        "rss_failures": 0
+      }
     }
   ]
 }

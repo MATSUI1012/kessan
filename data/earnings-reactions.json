@@ -1,13 +1,18 @@
 {
-  "schema": 2,
-  "description": "TDnet決算短信の掲載日付近の終値反応。開示時刻未確認、決算による因果効果や上昇確率は示さない。",
+  "schema": 1,
+  "description": "決算カレンダー日付付近の終値反応。実際の発表時刻未検証であり、決算による因果効果・上昇確率ではありません。",
   "sources": [
-    "TDnet決算短信開示一覧（掲載日）",
-    "既存の出典付き履歴"
+    "JPX保存済み発表予定日",
+    "Yahoo Finance決算カレンダー日付（取得可能な銘柄のみ）"
   ],
-  "event_date_count": 3,
-  "with_reactions": 1,
+  "event_date_count": 22,
+  "with_reactions": 2,
   "records": [
+    {
+      "code": "6838",
+      "name": "多摩川ホールディングス",
+      "reactions": []
+    },
     {
       "code": "4592",
       "name": "サンバイオ",
@@ -51,38 +56,13 @@
       ]
     },
     {
-      "code": "8079",
-      "name": "正栄食品工業",
+      "code": "3665",
+      "name": "エニグモ",
       "reactions": []
     },
     {
-      "code": "6838",
-      "name": "多摩川ホールディングス",
-      "reactions": []
-    },
-    {
-      "code": "3804",
-      "name": "システム　ディ",
-      "reactions": []
-    },
-    {
-      "code": "9166",
-      "name": "ＧＥＮＤＡ",
-      "reactions": []
-    },
-    {
-      "code": "2301",
-      "name": "学情",
-      "reactions": []
-    },
-    {
-      "code": "7095",
-      "name": "Ｍａｃｂｅｅ　Ｐｌａｎｅｔ",
-      "reactions": []
-    },
-    {
-      "code": "3418",
-      "name": "バルニバービ",
+      "code": "3955",
+      "name": "イムラ",
       "reactions": []
     },
     {
@@ -91,48 +71,76 @@
       "reactions": []
     },
     {
-      "code": "3415",
-      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
-      "reactions": []
-    },
-    {
-      "code": "3475",
-      "name": "グッドコムアセット",
-      "reactions": []
-    },
-    {
-      "code": "7614",
-      "name": "オーエムツーネットワーク",
-      "reactions": []
-    },
-    {
       "code": "4431",
       "name": "スマレジ",
       "reactions": []
     },
     {
-      "code": "4446",
-      "name": "Ｌｉｎｋ－Ｕグループ",
+      "code": "5136",
+      "name": "ｔｒｉｐｌａ",
       "reactions": []
     },
     {
-      "code": "6037",
-      "name": "楽待",
+      "code": "9163",
+      "name": "ナレルグループ",
       "reactions": []
     },
     {
-      "code": "8917",
-      "name": "ファースト住建",
+      "code": "3415",
+      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
       "reactions": []
     },
     {
-      "code": "3921",
-      "name": "ネオジャパン",
+      "code": "6905",
+      "name": "コーセル",
+      "reactions": [
+        {
+          "event_date": "2026-09-18",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-09-17",
+          "baseline_close": 1320.0,
+          "after_1d_date": "2026-09-24",
+          "after_1d_pct": 10.83,
+          "after_3d_pct": 10.61,
+          "after_5d_pct": 11.74,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
+    {
+      "code": "7683",
+      "name": "ダブルエー",
       "reactions": []
     },
     {
-      "code": "7435",
-      "name": "ナ・デックス",
+      "code": "4627",
+      "name": "ナトコ",
+      "reactions": []
+    },
+    {
+      "code": "7110",
+      "name": "クラシコム",
+      "reactions": []
+    },
+    {
+      "code": "5248",
+      "name": "テクノロジーズ",
+      "reactions": []
+    },
+    {
+      "code": "3451",
+      "name": "トーセイ・リート投資法人",
+      "reactions": []
+    },
+    {
+      "code": "7050",
+      "name": "フロンティアインターナショナル",
+      "reactions": []
+    },
+    {
+      "code": "5218",
+      "name": "オハラ",
       "reactions": []
     },
     {
@@ -141,17 +149,15 @@
       "reactions": []
     },
     {
-      "code": "3539",
-      "name": "ＪＭホールディングス",
+      "code": "3565",
+      "name": "アセンテック",
+      "reactions": []
+    },
+    {
+      "code": "5079",
+      "name": "ノバック",
       "reactions": []
     }
   ],
-  "generated_at": "2026-12-12T15:09:21+09:00",
-  "tdnet_days_requested": 136,
-  "tdnet_days_parsed": 0,
-  "tdnet_events_found": 0,
-  "tdnet_scan_diagnostics": {
-    "missing": 136,
-    "parsed": 0
-  }
+  "generated_at": "2026-12-15T19:02:51+09:00"
 }

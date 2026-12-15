@@ -738,7 +738,18 @@
         "analyst_count": 1,
         "period": "0q"
       },
-      "prior_reactions": [],
+      "prior_reactions": [
+        {
+          "event_date": "2026-09-18",
+          "after_1d_pct": 10.83,
+          "after_3d_pct": 10.61,
+          "after_5d_pct": 11.74,
+          "eps_surprise_pct": null,
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_quality": "JPX予定日。実際の発表日時は未検証",
+          "method": "予定日の前営業日終値から、その翌営業日以降の終値まで。発表時刻未調整"
+        }
+      ],
       "sources": {
         "fundamentals": "https://finance.yahoo.com/quote/6905.T/financials/",
         "estimates": "https://finance.yahoo.com/quote/6905.T/analysis/"
@@ -1423,13 +1434,14 @@
     }
   ],
   "count": 20,
-  "method": "調査優先度は公開価格・出来高・取得できた四半期業績等のみ。買い推奨や決算予測確率ではありません。",
+  "method": "Research PRIORITY only; no probability of an earnings beat. TTM revenue is not quarterly results. Prior reactions, if any, are based on historical JPX scheduled dates, not verified disclosure times.",
   "coverage": {
     "screened": 20,
-    "financials_any": 19,
-    "quarterly_or_annual": 0,
-    "ttm_only": 19,
-    "earnings_reaction_history": 1,
-    "analyst_estimates": 7
+    "official_ir_verified": 0,
+    "quarterly_or_annual_yahoo": 0,
+    "ttm_reference_only": 19,
+    "market_analyst_estimates": 7,
+    "historical_scheduled_event_reactions": 2,
+    "news_links": 19
   }
 }

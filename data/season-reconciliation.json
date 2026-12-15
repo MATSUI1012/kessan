@@ -1,41 +1,41 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T17:15:42+09:00",
+  "generated_at": "2026-12-15T21:47:12+09:00",
   "scope": "時価総額80億円以上1000億円未満。JPX決算予定日2026年10月〜11月。時価総額は現時点値であり過去再現ではない",
   "coverage": {
-    "frozen_snapshots": 3,
+    "frozen_snapshots": 0,
     "invalid_snapshots": 0,
-    "outcome_keys": 1528,
-    "matched": 3,
+    "outcome_keys": 1569,
+    "matched": 0,
     "pending_past_events": 0,
-    "eligible_season": 30,
-    "elapsed_events": 30,
+    "eligible_season": 137,
+    "elapsed_events": 137,
     "progress_fraction": 1.0
   },
   "overall": {
-    "n": 3,
-    "up": 1,
-    "down": 2,
-    "up_rate": 0.3333,
-    "mean_pct": -4.323
+    "n": 0,
+    "up": 0,
+    "down": 0,
+    "up_rate": null,
+    "mean_pct": null
   },
   "checks": [
     {
       "factor": "volume_ratio_5_20",
       "threshold": 1.5,
       "high": {
-        "n": 1,
+        "n": 0,
         "up": 0,
-        "down": 1,
-        "up_rate": 0.0,
-        "mean_pct": -5.06
+        "down": 0,
+        "up_rate": null,
+        "mean_pct": null
       },
       "low": {
-        "n": 2,
-        "up": 1,
-        "down": 1,
-        "up_rate": 0.5,
-        "mean_pct": -3.955
+        "n": 0,
+        "up": 0,
+        "down": 0,
+        "up_rate": null,
+        "mean_pct": null
       },
       "exploratory_sample_ready": false
     },
@@ -43,18 +43,18 @@
       "factor": "return_5d_pct",
       "threshold": 0,
       "high": {
-        "n": 2,
-        "up": 1,
-        "down": 1,
-        "up_rate": 0.5,
-        "mean_pct": -3.955
+        "n": 0,
+        "up": 0,
+        "down": 0,
+        "up_rate": null,
+        "mean_pct": null
       },
       "low": {
-        "n": 1,
+        "n": 0,
         "up": 0,
-        "down": 1,
-        "up_rate": 0.0,
-        "mean_pct": -5.06
+        "down": 0,
+        "up_rate": null,
+        "mean_pct": null
       },
       "exploratory_sample_ready": false
     }
@@ -79,50 +79,7 @@
   ],
   "pending_past_events": [],
   "invalid_snapshots": [],
-  "matched": [
-    {
-      "code": "3031",
-      "name": "ラクーンホールディングス",
-      "earnings_date": "2026-11-30",
-      "captured_at": "2026-11-09T22:19:06+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.6685,
-        "return_5d_pct": 1.926
-      },
-      "next_session_date": "2026-12-01",
-      "next_close_pct": -8.15,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
-    },
-    {
-      "code": "3329",
-      "name": "東和フードサービス",
-      "earnings_date": "2026-11-30",
-      "captured_at": "2026-11-09T22:19:06+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 0.4396,
-        "return_5d_pct": 1.589
-      },
-      "next_session_date": "2026-12-01",
-      "next_close_pct": 0.24,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
-    },
-    {
-      "code": "4369",
-      "name": "トリケミカル研究所",
-      "earnings_date": "2026-11-30",
-      "captured_at": "2026-11-09T22:19:06+09:00",
-      "pre_event_factors": {
-        "volume_ratio_5_20": 1.526,
-        "return_5d_pct": -16.678
-      },
-      "next_session_date": "2026-12-01",
-      "next_close_pct": -5.06,
-      "ohlc_complete": true,
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx"
-    }
-  ],
+  "matched": [],
   "limitations": [
     "JPX scheduled-date proxy, not verified disclosure timestamp.",
     "Event-window return cannot identify a causal earnings effect.",

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T21:13:20+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-15T21:41:11+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
     "with_history": 6,
-    "events": 7
+    "events": 8
   },
   "records": [
     {
@@ -20,7 +20,7 @@
       "events": [
         {
           "event_date": "2026-03-16",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmWU8zS0RkQ0w3aG5VV3daSnYwbUhjNzNWU2YzRXZjM2lZRl9hcVdFWmFTWUpMQTlxX25taE1pYlFUd1g1MmJ2VHRnUkE1T1NvVEFhUVZXdHRoanM3eXlVRkdYbmZJUDhGdFE?oc=5",
           "headline": "エニグモ[3665]：2026年１月期 決算短信〔日本基準〕（連結） 2026年3月16日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-03-13",
@@ -72,7 +72,7 @@
       "events": [
         {
           "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBodVliVWNMTC03ZTlxN2dUUjdGSjQtQUlyMC1lM09lZ0JyOHpwY2dubWNvbkNQQS1IRTdYbUdUX2xGdWI4ck12c0lKa0JzMGJwdW5qb3ZUUXhKckVqTG5WalgtYVhpRVNOTGc?oc=5",
           "headline": "ｔｒｉｐｌａ[5136]：2026年10月期 第３四半期決算短信〔日本基準〕(連結) 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-11",
@@ -116,7 +116,7 @@
         },
         {
           "event_date": "2026-06-19",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVXRxR0xFRU04SDNIaHEtT3d0MTkxMmx2S0RGWk4tODk5QnBIR0Z1TFYtRDVDQnFJLWJROVk0UGkzVnBQMW9ZdzNWQUFLVlZxZldydWpUTk1WX256bFdBMFV1QUFNLWJQTHc?oc=5",
           "headline": "コーセル[6905]：2026年５月期 決算短信〔日本基準〕（連結） 2026年6月19日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-06-18",
@@ -179,8 +179,21 @@
       "name": "テクノロジーズ",
       "events": [
         {
+          "event_date": "2026-11-10",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CZWRWalJYcEswZTVhZWIxbFMxOExpN3YzcVYyWTEyRnhSWVg1RWlvS3poSTlRQXRoYWI5VE1Jbzg0Z2lwN2JSYUVBeEtlY0l5ck14YjVXeDR5WG9RLVcwaTZqWEhhbFE5V1E?oc=5",
+          "headline": "川田テクノロジーズ[3443]：2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年11月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-11-09",
+          "baseline_close": 480.0,
+          "next_session_date": "2026-11-11",
+          "next_close_pct": 4.37,
+          "after_3d_pct": 5.21,
+          "after_5d_pct": 2.29,
+          "price_source": "Yahoo Finance 日足"
+        },
+        {
           "event_date": "2026-09-14",
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWms4NWQ5bDRiSW1Jal9FamNwd2IwbTltaE5JdjdqNW9nOTV5U19TUDlWaGRiVkJFeFdCWTlFM3pieWsxSWtadEtVSjN0bXpDQlFiTXI5R2hsVk5nY0g0cG1tTHBfdlpBN2c?oc=5",
           "headline": "テクノロジーズ[5248]：2027年１月期 第２四半期決算短信〔日本基準〕(連結) 2026年9月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-11",

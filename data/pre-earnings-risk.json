@@ -1,9 +1,8 @@
 {
-  "schema": 1,
-  "generated_at": "2026-12-17T05:24:44+09:00",
-  "source": "Repository data/prices.json + data/research.json; JPX scheduled earnings dates",
+  "schema": 2,
+  "generated_at": "2026-12-17T05:33:55+09:00",
   "source_research_at": "2026-12-17T05:03:44+09:00",
-  "description": "決算前の価格変動の統計。発表日・発表時刻や会社IRの実績を検証したものではない。",
+  "description": "決算前の価格変動。株価の鮮度は今日基準で測定し、将来の決算日を使わない。",
   "records": [
     {
       "code": "7068",
@@ -12,6 +11,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 2.1,
       "return_20d_pct": -6.17,
       "annualized_volatility_20d_pct": 27.3,
@@ -19,7 +20,7 @@
       "latest_turnover_oku": 0.28,
       "turnover_to_market_cap_ratio": 0.002,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "6905",
@@ -28,6 +29,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": -0.5,
       "return_20d_pct": -1.08,
       "annualized_volatility_20d_pct": 34.04,
@@ -35,7 +38,7 @@
       "latest_turnover_oku": 1.56,
       "turnover_to_market_cap_ratio": 0.003,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "7965",
@@ -44,6 +47,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 0.62,
       "return_20d_pct": -4.4,
       "annualized_volatility_20d_pct": 18.64,
@@ -51,7 +56,7 @@
       "latest_turnover_oku": 1.16,
       "turnover_to_market_cap_ratio": 0.001,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "3333",
@@ -60,6 +65,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 0.98,
       "return_20d_pct": -5.44,
       "annualized_volatility_20d_pct": 16.66,
@@ -67,16 +74,25 @@
       "latest_turnover_oku": 0.73,
       "turnover_to_market_cap_ratio": 0.002,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "4825",
       "name": "ウェザーニューズ",
       "earnings_date": "2026-12-28",
       "n": 265,
-      "status": "株価が古い",
+      "status": "計算済み",
       "last_price_date": "2026-12-15",
-      "gap_days": 13
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
+      "return_5d_pct": -0.34,
+      "return_20d_pct": -5.34,
+      "annualized_volatility_20d_pct": 16.55,
+      "volume_ratio_5_vs_previous20": 0.53,
+      "latest_turnover_oku": 2.43,
+      "turnover_to_market_cap_ratio": 0.003,
+      "quality_flags": [],
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "3451",
@@ -85,6 +101,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 4.15,
       "return_20d_pct": 1.4,
       "annualized_volatility_20d_pct": 15.14,
@@ -92,7 +110,7 @@
       "latest_turnover_oku": 1.85,
       "turnover_to_market_cap_ratio": 0.004,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "3476",
@@ -101,6 +119,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 4.74,
       "return_20d_pct": 3.01,
       "annualized_volatility_20d_pct": 15.32,
@@ -108,7 +128,7 @@
       "latest_turnover_oku": 2.67,
       "turnover_to_market_cap_ratio": 0.004,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "7447",
@@ -117,6 +137,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 1.85,
       "return_20d_pct": -0.7,
       "annualized_volatility_20d_pct": 17.1,
@@ -124,7 +146,7 @@
       "latest_turnover_oku": 1.67,
       "turnover_to_market_cap_ratio": 0.003,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "8217",
@@ -133,6 +155,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 2.87,
       "return_20d_pct": 0.51,
       "annualized_volatility_20d_pct": 14.47,
@@ -140,7 +164,7 @@
       "latest_turnover_oku": 0.51,
       "turnover_to_market_cap_ratio": 0.002,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "3321",
@@ -149,6 +173,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 3.23,
       "return_20d_pct": 19.93,
       "annualized_volatility_20d_pct": 58.28,
@@ -156,7 +182,7 @@
       "latest_turnover_oku": 0.46,
       "turnover_to_market_cap_ratio": 0.003,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "7624",
@@ -165,6 +191,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 0.61,
       "return_20d_pct": 6.49,
       "annualized_volatility_20d_pct": 24.35,
@@ -172,7 +200,7 @@
       "latest_turnover_oku": 0.08,
       "turnover_to_market_cap_ratio": 0.001,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "4465",
@@ -181,6 +209,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 0.38,
       "return_20d_pct": 4.01,
       "annualized_volatility_20d_pct": 26.33,
@@ -188,7 +218,7 @@
       "latest_turnover_oku": 0.16,
       "turnover_to_market_cap_ratio": 0.001,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "6264",
@@ -197,6 +227,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": -3.37,
       "return_20d_pct": 0.14,
       "annualized_volatility_20d_pct": 84.55,
@@ -204,7 +236,7 @@
       "latest_turnover_oku": 5.74,
       "turnover_to_market_cap_ratio": 0.014,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "2354",
@@ -213,6 +245,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 4.1,
       "return_20d_pct": -12.56,
       "annualized_volatility_20d_pct": 70.89,
@@ -220,7 +254,7 @@
       "latest_turnover_oku": 1.03,
       "turnover_to_market_cap_ratio": 0.007,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "7921",
@@ -229,6 +263,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 2.49,
       "return_20d_pct": -0.99,
       "annualized_volatility_20d_pct": 32.0,
@@ -236,7 +272,7 @@
       "latest_turnover_oku": 1.4,
       "turnover_to_market_cap_ratio": 0.003,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "2742",
@@ -245,6 +281,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 3.96,
       "return_20d_pct": -5.77,
       "annualized_volatility_20d_pct": 23.74,
@@ -252,7 +290,7 @@
       "latest_turnover_oku": 1.09,
       "turnover_to_market_cap_ratio": 0.001,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "6083",
@@ -261,6 +299,8 @@
       "n": 265,
       "status": "計算済み",
       "last_price_date": "2026-12-15",
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
       "return_5d_pct": 7.85,
       "return_20d_pct": -1.69,
       "annualized_volatility_20d_pct": 39.57,
@@ -268,34 +308,61 @@
       "latest_turnover_oku": 0.68,
       "turnover_to_market_cap_ratio": 0.002,
       "quality_flags": [],
-      "method": "決算予定日より前の取引日終値のみ。20営業日日次対数リターン標準偏差×√252で年率換算。決算結果の上昇確率ではない。"
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "8011",
       "name": "三陽商会",
       "earnings_date": "2026-12-28",
       "n": 265,
-      "status": "株価が古い",
+      "status": "計算済み",
       "last_price_date": "2026-12-15",
-      "gap_days": 13
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
+      "return_5d_pct": 0.51,
+      "return_20d_pct": -9.05,
+      "annualized_volatility_20d_pct": 18.12,
+      "volume_ratio_5_vs_previous20": 1.04,
+      "latest_turnover_oku": 0.93,
+      "turnover_to_market_cap_ratio": 0.003,
+      "quality_flags": [],
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "9651",
       "name": "日本プロセス",
       "earnings_date": "2026-12-28",
       "n": 265,
-      "status": "株価が古い",
+      "status": "計算済み",
       "last_price_date": "2026-12-15",
-      "gap_days": 13
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
+      "return_5d_pct": 1.16,
+      "return_20d_pct": -2.51,
+      "annualized_volatility_20d_pct": 20.81,
+      "volume_ratio_5_vs_previous20": 0.75,
+      "latest_turnover_oku": 0.39,
+      "turnover_to_market_cap_ratio": 0.002,
+      "quality_flags": [],
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     },
     {
       "code": "9872",
       "name": "北恵",
       "earnings_date": "2026-12-28",
       "n": 265,
-      "status": "株価が古い",
+      "status": "計算済み",
       "last_price_date": "2026-12-15",
-      "gap_days": 13
+      "freshness_asof": "2026-12-17",
+      "age_days": 2,
+      "return_5d_pct": 1.27,
+      "return_20d_pct": -8.05,
+      "annualized_volatility_20d_pct": 32.85,
+      "volume_ratio_5_vs_previous20": 0.47,
+      "latest_turnover_oku": 0.11,
+      "turnover_to_market_cap_ratio": 0.001,
+      "quality_flags": [],
+      "method": "決算日以降の株価を除外。鮮度は実行日（決算当日まで）基準。発表時刻未検証・上昇確率ではない。"
     }
   ]
 }

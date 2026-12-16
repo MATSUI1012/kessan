@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T16:29:18+09:00",
+  "generated_at": "2026-12-16T16:42:45+09:00",
   "description": "4項目の調査順位。本人の過去決算反応は出典のある発表予定日・カレンダー日・記事掲載日付近の株価変化。実際の発表時刻・変動原因は未確認。未取得0点は悪材料ではない。",
   "weights": {
     "own_earnings_reaction": 3,
@@ -109,13 +109,13 @@
         {
           "date": "2026-09-25",
           "next_close_pct": 1.31,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTXE2azBqemVTWlJUQTAtTHA0ZnZ6dm90WGVLT3NmVk02eUhxUnFJdUEwNHNDaGV4b1BCaTFzcHBDT1B0cFphajRLNDNoUG0wVkl6U2l6V3RkdW5fOXNaa1ZWaFRiV01fMGc?oc=5"
         },
         {
           "date": "2026-07-13",
           "next_close_pct": 3.45,
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XbzQ1dVhNVG4xQ2V0bk9zNGlJMjJHcXJQOFBVNERiMHQ4bU1JZjBXSWx6WHhnTlVob215eW5kQjh4OGlQa3Q0QlZ4RkZQckcxVGZ4MzVxa2hFTGhIbHNGekNZOWhwOEhGM0E?oc=5"
         }
       ],
@@ -238,6 +238,87 @@
         }
       ],
       "volume_ratio": 0.86,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": true,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
+      "code": "7921",
+      "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
+      "earnings_date": "2026-12-25",
+      "market_cap_oku": 550.64,
+      "score_total": 2,
+      "score_components": {
+        "own_earnings_reaction": 2,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 2,
+      "self_history_positive": 2,
+      "self_history_events": [
+        {
+          "date": "2026-09-29",
+          "next_close_pct": 1.34,
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+        },
+        {
+          "date": "2026-07-08",
+          "next_close_pct": 27.52,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkbndXSVVIS1lLbzNKa1o2THl0aWROY3BIMkVucGJDS0l4U0JIX1prOG5GWUpKUXk1TlM5Sm1kbDEyWm41eXJtM3lIc09GTkRhQVZNMWE0VkMzNE10N3R4TWszM2tJeDBXT3c?oc=5"
+        }
+      ],
+      "industry": "Specialty Business Services",
+      "sector": "Industrials",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 21,
+      "peer_positive_count": 12,
+      "peer_events": [
+        {
+          "code": "9743",
+          "name": "丹青社",
+          "date": "2026-12-11",
+          "next_close_pct": -2.61
+        },
+        {
+          "code": "9632",
+          "name": "スバル興業",
+          "date": "2026-12-10",
+          "next_close_pct": 18.0
+        },
+        {
+          "code": "4376",
+          "name": "くふうカンパニーホールディングス",
+          "date": "2026-11-16",
+          "next_close_pct": -4.95
+        },
+        {
+          "code": "4346",
+          "name": "ＮＥＸＹＺ．Ｇｒｏｕｐ",
+          "date": "2026-11-16",
+          "next_close_pct": 2.02
+        },
+        {
+          "code": "7814",
+          "name": "日本創発グループ",
+          "date": "2026-11-13",
+          "next_close_pct": -1.58
+        },
+        {
+          "code": "7377",
+          "name": "ＤＮホールディングス",
+          "date": "2026-11-13",
+          "next_close_pct": 1.36
+        }
+      ],
+      "volume_ratio": 0.55,
       "upgrade_events": [],
       "data_coverage": {
         "self_history": true,
@@ -467,81 +548,6 @@
       }
     },
     {
-      "code": "6264",
-      "name": "マルマエ",
-      "earnings_date": "2026-12-25",
-      "market_cap_oku": 407.47,
-      "score_total": 1,
-      "score_components": {
-        "own_earnings_reaction": 1,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 1,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-10-09",
-          "next_close_pct": 9.17,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
-        }
-      ],
-      "industry": "Specialty Industrial Machinery",
-      "sector": "Industrials",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 44,
-      "peer_positive_count": 21,
-      "peer_events": [
-        {
-          "code": "7435",
-          "name": "ナ・デックス",
-          "date": "2026-12-14",
-          "next_close_pct": -3.43
-        },
-        {
-          "code": "6336",
-          "name": "石井表記",
-          "date": "2026-12-11",
-          "next_close_pct": -5.77
-        },
-        {
-          "code": "6309",
-          "name": "巴工業",
-          "date": "2026-12-11",
-          "next_close_pct": 0.92
-        },
-        {
-          "code": "3444",
-          "name": "菊池製作所",
-          "date": "2026-12-11",
-          "next_close_pct": -5.96
-        },
-        {
-          "code": "7115",
-          "name": "アルファパーチェス",
-          "date": "2026-11-13",
-          "next_close_pct": -13.91
-        },
-        {
-          "code": "6405",
-          "name": "鈴茂器工",
-          "date": "2026-11-13",
-          "next_close_pct": -3.12
-        }
-      ],
-      "volume_ratio": 0.76,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
       "code": "7447",
       "name": "ナガイレーベン",
       "earnings_date": "2026-12-25",
@@ -559,8 +565,8 @@
         {
           "date": "2026-10-01",
           "next_close_pct": 4.41,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNUNXVE9kX19rd0xYNG1rYURyRGxURDYzbV81cUsyLUpQaWMwdzdRczcySmZhSlI0Ym1JVjNxMkxLU2FxRjVNOHNwa1lBQ0R1YkNrQkJCWFF2SWhBVTZEXzZJTUt0b1J3LVE?oc=5"
         }
       ],
       "industry": "Apparel Manufacturing",
@@ -607,81 +613,6 @@
         }
       ],
       "volume_ratio": 1.03,
-      "upgrade_events": [],
-      "data_coverage": {
-        "self_history": true,
-        "industry_peer_reactions": true,
-        "industry_identified": true,
-        "volume_ratio": true,
-        "upgrade_news_checked": true
-      }
-    },
-    {
-      "code": "7921",
-      "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
-      "earnings_date": "2026-12-25",
-      "market_cap_oku": 550.64,
-      "score_total": 1,
-      "score_components": {
-        "own_earnings_reaction": 1,
-        "volume_supply_demand": 0,
-        "recent_industry_peers": 0,
-        "analyst_upgrades_61d": 0
-      },
-      "self_history_count": 1,
-      "self_history_positive": 1,
-      "self_history_events": [
-        {
-          "date": "2026-09-29",
-          "next_close_pct": 1.34,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
-        }
-      ],
-      "industry": "Specialty Business Services",
-      "sector": "Industrials",
-      "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 21,
-      "peer_positive_count": 12,
-      "peer_events": [
-        {
-          "code": "9743",
-          "name": "丹青社",
-          "date": "2026-12-11",
-          "next_close_pct": -2.61
-        },
-        {
-          "code": "9632",
-          "name": "スバル興業",
-          "date": "2026-12-10",
-          "next_close_pct": 18.0
-        },
-        {
-          "code": "4376",
-          "name": "くふうカンパニーホールディングス",
-          "date": "2026-11-16",
-          "next_close_pct": -4.95
-        },
-        {
-          "code": "4346",
-          "name": "ＮＥＸＹＺ．Ｇｒｏｕｐ",
-          "date": "2026-11-16",
-          "next_close_pct": 2.02
-        },
-        {
-          "code": "7814",
-          "name": "日本創発グループ",
-          "date": "2026-11-13",
-          "next_close_pct": -1.58
-        },
-        {
-          "code": "7377",
-          "name": "ＤＮホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": 1.36
-        }
-      ],
-      "volume_ratio": 0.55,
       "upgrade_events": [],
       "data_coverage": {
         "self_history": true,
@@ -897,8 +828,8 @@
         {
           "date": "2026-10-02",
           "next_close_pct": -6.67,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16RWhXSDRlNXR0MEtLclItdjFqME00b0RlUjA4LUlXaDFQRzlMVl9nRnp2SzROMFB5UjJQUEEtaUNacHdTSTlFOGJrVHJQX05YZmxBMTdUSHNpVG8xcGpvSzNjMWR5ak9XSlE?oc=5"
         }
       ],
       "industry": "Electronic Components",
@@ -1105,6 +1036,87 @@
       }
     },
     {
+      "code": "6264",
+      "name": "マルマエ",
+      "earnings_date": "2026-12-25",
+      "market_cap_oku": 407.47,
+      "score_total": 0,
+      "score_components": {
+        "own_earnings_reaction": 0,
+        "volume_supply_demand": 0,
+        "recent_industry_peers": 0,
+        "analyst_upgrades_61d": 0
+      },
+      "self_history_count": 2,
+      "self_history_positive": 1,
+      "self_history_events": [
+        {
+          "date": "2026-10-09",
+          "next_close_pct": 9.17,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVm1vYld2djRVZldmb0ItT3IwdUlxRlZiRXdSTHZYdXJ6ZDVVUENKZ0ZabUFDTC10OFN6X3EwMlJnajdaUUYwcU9fNkMteVhtVHNSSWVUVGRMb3BQQ1cxaElTNGttMmw1V0E?oc=5"
+        },
+        {
+          "date": "2026-07-03",
+          "next_close_pct": -4.33,
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92cnlXd0wzS1lfektmaHY3cFJCaWNwdVRMeGhLaDNxTWY3TldzbEstcVdwZ1V0V2NOUGtPOWYtVU9KcTJYalJFSldOM1hDOUx2d2dSUThhUVpkakg0WlpGU3NxY1ROOEg1dGc?oc=5"
+        }
+      ],
+      "industry": "Specialty Industrial Machinery",
+      "sector": "Industrials",
+      "industry_source": "Yahoo Finance company profile",
+      "peer_reaction_count": 44,
+      "peer_positive_count": 21,
+      "peer_events": [
+        {
+          "code": "7435",
+          "name": "ナ・デックス",
+          "date": "2026-12-14",
+          "next_close_pct": -3.43
+        },
+        {
+          "code": "6336",
+          "name": "石井表記",
+          "date": "2026-12-11",
+          "next_close_pct": -5.77
+        },
+        {
+          "code": "6309",
+          "name": "巴工業",
+          "date": "2026-12-11",
+          "next_close_pct": 0.92
+        },
+        {
+          "code": "3444",
+          "name": "菊池製作所",
+          "date": "2026-12-11",
+          "next_close_pct": -5.96
+        },
+        {
+          "code": "7115",
+          "name": "アルファパーチェス",
+          "date": "2026-11-13",
+          "next_close_pct": -13.91
+        },
+        {
+          "code": "6405",
+          "name": "鈴茂器工",
+          "date": "2026-11-13",
+          "next_close_pct": -3.12
+        }
+      ],
+      "volume_ratio": 0.76,
+      "upgrade_events": [],
+      "data_coverage": {
+        "self_history": true,
+        "industry_peer_reactions": true,
+        "industry_identified": true,
+        "volume_ratio": true,
+        "upgrade_news_checked": true
+      }
+    },
+    {
       "code": "8217",
       "name": "オークワ",
       "earnings_date": "2026-12-25",
@@ -1173,13 +1185,13 @@
         {
           "date": "2026-10-08",
           "next_close_pct": -3.01,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWlFmZEtZdGpOcllIdnd2RTB6RTEzWFJoOFlKMzBhMzdlaDNuV0xWYkdZV1JJSENmbVpGS0doMl9jQUg0Vm9IbFFXRGtNRkFNYzBZQktoVkFITlpSeGdOTEdCRXJhLWZUOXc?oc=5"
         },
         {
           "date": "2026-07-09",
           "next_close_pct": -5.22,
-          "date_kind": "決算短信ニュース掲載日（実際の開示日時未確認）",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
           "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Gd3pjdVo2WEZuYVQ2Qi1NWkJDZm4zbjRYNy1HT3EyMnp3YnhRS0xLSldsX2RCSzNkSlhUZG40VXJfN0ZxbFZyRmVqUl9IV2M1MERMR2NMVFItb05JM1IxamZWYnphbzZKU0E?oc=5"
         }
       ],
@@ -1311,8 +1323,8 @@
         {
           "date": "2026-09-30",
           "next_close_pct": -1.65,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WSmRFNEZNZHhlTkhIYjdOVlJjTzZ4V2taek4xR0JLb1ZxTW1QeVA0bjJqQlozZnAtZ1FUQmh1MXVnbWJNTGVHUTJWZU5jQzVoMHhVT2tIRjEwUmtJOW9GdV9ma0RfQ1R5R2c?oc=5"
         }
       ],
       "industry": "Software - Application",

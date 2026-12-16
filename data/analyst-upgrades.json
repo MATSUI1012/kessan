@@ -1,10 +1,19 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T16:13:49+09:00",
-  "window_start": "2026-10-16",
-  "window_end": "2026-12-16",
+  "updated_at": "2026-12-17T07:25:35+09:00",
+  "window_start": "2026-10-17",
+  "window_end": "2026-12-17",
   "description": "ニュース見出しを用いた暫定検出。原文の格付け変更・コンセンサス時系列を検証したものではない。目標株価の引き上げ単独では加点しない。",
   "records": [
+    {
+      "code": "7068",
+      "name": "フィードフォースグループ",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
     {
       "code": "6905",
       "name": "コーセル",
@@ -15,8 +24,8 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "3333",
-      "name": "あさひ",
+      "code": "7965",
+      "name": "象印マホービン",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -24,8 +33,8 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "7965",
-      "name": "象印マホービン",
+      "code": "3333",
+      "name": "あさひ",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -60,8 +69,8 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "6083",
-      "name": "ＥＲＩホールディングス",
+      "code": "7447",
+      "name": "ナガイレーベン",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -69,8 +78,17 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "7447",
-      "name": "ナガイレーベン",
+      "code": "8217",
+      "name": "オークワ",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
+    {
+      "code": "3321",
+      "name": "ミタチ産業",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
@@ -114,15 +132,6 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "7068",
-      "name": "フィードフォースグループ",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
       "code": "7921",
       "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
       "events": [],
@@ -141,17 +150,8 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "3321",
-      "name": "ミタチ産業",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
-      "code": "8217",
-      "name": "オークワ",
+      "code": "6083",
+      "name": "ＥＲＩホールディングス",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,

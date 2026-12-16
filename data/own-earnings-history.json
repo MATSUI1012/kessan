@@ -1,14 +1,32 @@
 {
-  "schema": 4,
-  "updated_at": "2026-12-16T17:41:35+09:00",
+  "schema": 1,
+  "updated_at": "2026-12-17T07:47:03+09:00",
+  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
   "coverage": {
     "candidates": 20,
     "with_history": 19,
-    "events": 25,
-    "new_events": 0
+    "events": 25
   },
-  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
+    {
+      "code": "7068",
+      "name": "フィードフォースグループ",
+      "events": [
+        {
+          "event_date": "2026-09-29",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-09-28",
+          "baseline_close": 612.0,
+          "next_session_date": "2026-09-30",
+          "next_close_pct": -6.86,
+          "after_3d_pct": -8.5,
+          "after_5d_pct": -6.37,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
     {
       "code": "6905",
       "name": "コーセル",
@@ -53,34 +71,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/6905/ir: HTTP 403",
-        "https://irbank.net/6905: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3333",
-      "name": "あさひ",
-      "events": [
-        {
-          "event_date": "2026-09-25",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-24",
-          "baseline_close": 1293.0,
-          "next_session_date": "2026-09-28",
-          "next_close_pct": -0.15,
-          "after_3d_pct": -1.55,
-          "after_5d_pct": -2.32,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/3333/ir: HTTP 403",
-        "https://irbank.net/3333: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7965",
@@ -99,11 +90,26 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7965/ir: HTTP 403",
-        "https://irbank.net/7965: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "3333",
+      "name": "あさひ",
+      "events": [
+        {
+          "event_date": "2026-09-25",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-09-24",
+          "baseline_close": 1293.0,
+          "next_session_date": "2026-09-28",
+          "next_close_pct": -0.15,
+          "after_3d_pct": -1.55,
+          "after_5d_pct": -2.32,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "4825",
@@ -111,9 +117,8 @@
       "events": [
         {
           "event_date": "2026-10-08",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWlFmZEtZdGpOcllIdnd2RTB6RTEzWFJoOFlKMzBhMzdlaDNuV0xWYkdZV1JJSENmbVpGS0doMl9jQUg0Vm9IbFFXRGtNRkFNYzBZQktoVkFITlpSeGdOTEdCRXJhLWZUOXc?oc=5",
-          "headline": "ウェザーニューズ[4825]：2027年５月期 第１四半期決算短信〔日本基準〕（連結） 2026年10月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-10-07",
           "baseline_close": 1960.0,
           "next_session_date": "2026-10-09",
@@ -136,11 +141,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/4825/ir: HTTP 403",
-        "https://irbank.net/4825: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3451",
@@ -161,44 +162,13 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3451/ir: HTTP 403",
-        "https://irbank.net/3451: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3476",
       "name": "投資法人みらい",
       "events": [],
-      "archive_diagnostics": [
-        "https://irbank.net/3476/ir: HTTP 403",
-        "https://irbank.net/3476: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "6083",
-      "name": "ＥＲＩホールディングス",
-      "events": [
-        {
-          "event_date": "2026-09-30",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-29",
-          "baseline_close": 1758.0,
-          "next_session_date": "2026-10-01",
-          "next_close_pct": -17.75,
-          "after_3d_pct": -21.9,
-          "after_5d_pct": -20.36,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/6083/ir: HTTP 403",
-        "https://irbank.net/6083: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去発表日または対応する株価が未取得"
     },
     {
       "code": "7447",
@@ -206,9 +176,8 @@
       "events": [
         {
           "event_date": "2026-10-01",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNUNXVE9kX19rd0xYNG1rYURyRGxURDYzbV81cUsyLUpQaWMwdzdRczcySmZhSlI0Ym1JVjNxMkxLU2FxRjVNOHNwa1lBQ0R1YkNrQkJCWFF2SWhBVTZEXzZJTUt0b1J3LVE?oc=5",
-          "headline": "ナガイレーベン[7447]：2026年８月期 決算短信〔日本基準〕（連結） 2026年10月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-09-30",
           "baseline_close": 1632.0,
           "next_session_date": "2026-10-02",
@@ -218,11 +187,45 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7447/ir: HTTP 403",
-        "https://irbank.net/7447: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "8217",
+      "name": "オークワ",
+      "events": [
+        {
+          "event_date": "2026-09-29",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-09-28",
+          "baseline_close": 776.0,
+          "next_session_date": "2026-09-30",
+          "next_close_pct": -0.64,
+          "after_3d_pct": -0.9,
+          "after_5d_pct": -0.64,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "3321",
+      "name": "ミタチ産業",
+      "events": [
+        {
+          "event_date": "2026-10-02",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-01",
+          "baseline_close": 1919.0,
+          "next_session_date": "2026-10-05",
+          "next_close_pct": -6.67,
+          "after_3d_pct": -9.07,
+          "after_5d_pct": -8.81,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7624",
@@ -241,11 +244,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7624/ir: HTTP 403",
-        "https://irbank.net/7624: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "4465",
@@ -253,9 +252,8 @@
       "events": [
         {
           "event_date": "2026-09-25",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTXE2azBqemVTWlJUQTAtTHA0ZnZ6dm90WGVLT3NmVk02eUhxUnFJdUEwNHNDaGV4b1BCaTFzcHBDT1B0cFphajRLNDNoUG0wVkl6U2l6V3RkdW5fOXNaa1ZWaFRiV01fMGc?oc=5",
-          "headline": "ニイタカ[4465]：2027年５月期 第１四半期決算短信〔日本基準〕（連結） 2026年9月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-09-24",
           "baseline_close": 2438.0,
           "next_session_date": "2026-09-28",
@@ -278,11 +276,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/4465/ir: HTTP 403",
-        "https://irbank.net/4465: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "6264",
@@ -290,9 +284,8 @@
       "events": [
         {
           "event_date": "2026-10-09",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVm1vYld2djRVZldmb0ItT3IwdUlxRlZiRXdSTHZYdXJ6ZDVVUENKZ0ZabUFDTC10OFN6X3EwMlJnajdaUUYwcU9fNkMteVhtVHNSSWVUVGRMb3BQQ1cxaElTNGttMmw1V0E?oc=5",
-          "headline": "マルマエ[6264]：2026年8月期 決算短信[日本基準](連結) 2026年10月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-10-08",
           "baseline_close": 2084.0,
           "next_session_date": "2026-10-13",
@@ -315,11 +308,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/6264/ir: HTTP 403",
-        "https://irbank.net/6264: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2354",
@@ -338,34 +327,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2354/ir: HTTP 403",
-        "https://irbank.net/2354: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "7068",
-      "name": "フィードフォースグループ",
-      "events": [
-        {
-          "event_date": "2026-09-29",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-28",
-          "baseline_close": 612.0,
-          "next_session_date": "2026-09-30",
-          "next_close_pct": -6.86,
-          "after_3d_pct": -8.5,
-          "after_5d_pct": -6.37,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/7068/ir: HTTP 403",
-        "https://irbank.net/7068: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7921",
@@ -397,11 +359,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7921/ir: HTTP 403",
-        "https://irbank.net/7921: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2742",
@@ -420,58 +378,26 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2742/ir: HTTP 403",
-        "https://irbank.net/2742: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
-      "code": "3321",
-      "name": "ミタチ産業",
+      "code": "6083",
+      "name": "ＥＲＩホールディングス",
       "events": [
         {
-          "event_date": "2026-10-02",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16RWhXSDRlNXR0MEtLclItdjFqME00b0RlUjA4LUlXaDFQRzlMVl9nRnp2SzROMFB5UjJQUEEtaUNacHdTSTlFOGJrVHJQX05YZmxBMTdUSHNpVG8xcGpvSzNjMWR5ak9XSlE?oc=5",
-          "headline": "ミタチ産業[3321]：2027年５月期 第１四半期決算短信〔日本基準〕（連結） 2026年10月2日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-10-01",
-          "baseline_close": 1919.0,
-          "next_session_date": "2026-10-05",
-          "next_close_pct": -6.67,
-          "after_3d_pct": -9.07,
-          "after_5d_pct": -8.81,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/3321/ir: HTTP 403",
-        "https://irbank.net/3321: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "8217",
-      "name": "オークワ",
-      "events": [
-        {
-          "event_date": "2026-09-29",
+          "event_date": "2026-09-30",
           "date_kind": "JPX決算予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-28",
-          "baseline_close": 776.0,
-          "next_session_date": "2026-09-30",
-          "next_close_pct": -0.64,
-          "after_3d_pct": -0.9,
-          "after_5d_pct": -0.64,
+          "baseline_date": "2026-09-29",
+          "baseline_close": 1758.0,
+          "next_session_date": "2026-10-01",
+          "next_close_pct": -17.75,
+          "after_3d_pct": -21.9,
+          "after_5d_pct": -20.36,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/8217/ir: HTTP 403",
-        "https://irbank.net/8217: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "8011",
@@ -490,11 +416,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/8011/ir: HTTP 403",
-        "https://irbank.net/8011: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "9651",
@@ -502,9 +424,8 @@
       "events": [
         {
           "event_date": "2026-09-30",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WSmRFNEZNZHhlTkhIYjdOVlJjTzZ4V2taek4xR0JLb1ZxTW1QeVA0bjJqQlozZnAtZ1FUQmh1MXVnbWJNTGVHUTJWZU5jQzVoMHhVT2tIRjEwUmtJOW9GdV9ma0RfQ1R5R2c?oc=5",
-          "headline": "日本プロセス[9651]：2027年５月期 第１四半期決算短信 〔日本基準〕（連結） 2026年9月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-09-29",
           "baseline_close": 2003.0,
           "next_session_date": "2026-10-01",
@@ -514,11 +435,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9651/ir: HTTP 403",
-        "https://irbank.net/9651: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "9872",
@@ -537,11 +454,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9872/ir: HTTP 403",
-        "https://irbank.net/9872: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     }
   ]
 }

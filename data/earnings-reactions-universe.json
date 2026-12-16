@@ -2,16 +2,144 @@
   "schema": 1,
   "description": "JPXの決算発表予定日の前後の株価変化。実際の決算発表日時や因果関係は未確認。今回の20銘柄自身の過去決算成績ではない。",
   "source": "JPX archived scheduled dates + repository daily stock closes",
-  "events_available": 3622,
-  "samples": 382,
+  "events_available": 3671,
+  "samples": 392,
   "missing_reason_counts": {
-    "no_pre_event_close": 3117,
-    "fewer_than_five_post_sessions": 123
+    "no_pre_event_close": 3121,
+    "fewer_than_five_post_sessions": 158
   },
   "records": [
     {
+      "code": "7804",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": 1.41,
+      "after_3d_pct": 0.82,
+      "after_5d_pct": 1.18,
+      "turnover_oku_before": 0.13,
+      "current_market_cap_oku": 51.86
+    },
+    {
+      "code": "7678",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": 2.18,
+      "after_3d_pct": 4.59,
+      "after_5d_pct": 9.87,
+      "turnover_oku_before": 0.77,
+      "current_market_cap_oku": 502.25
+    },
+    {
+      "code": "7064",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": -8.5,
+      "after_3d_pct": -12.6,
+      "after_5d_pct": -20.9,
+      "turnover_oku_before": 0.02,
+      "current_market_cap_oku": 21.5
+    },
+    {
+      "code": "5132",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": -22.68,
+      "after_3d_pct": -33.99,
+      "after_5d_pct": -37.48,
+      "turnover_oku_before": 0.3,
+      "current_market_cap_oku": 74.26
+    },
+    {
+      "code": "5032",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": 16.72,
+      "after_3d_pct": 17.4,
+      "after_5d_pct": 12.26,
+      "turnover_oku_before": 9.08,
+      "current_market_cap_oku": 1934.51
+    },
+    {
+      "code": "4599",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1120.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": -3.79,
+      "after_3d_pct": -1.52,
+      "after_5d_pct": 1.52,
+      "turnover_oku_before": 0.26,
+      "current_market_cap_oku": 83.99
+    },
+    {
+      "code": "2751",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": -1.25,
+      "after_3d_pct": -1.39,
+      "after_5d_pct": -2.22,
+      "turnover_oku_before": 0.11,
+      "current_market_cap_oku": 430.61
+    },
+    {
+      "code": "2217",
+      "name": "",
+      "scheduled_date": "2026-12-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
+      "baseline_date": "2026-12-08",
+      "after_1d_date": "2026-12-10",
+      "after_3d_date": "2026-12-14",
+      "after_5d_date": "2026-12-16",
+      "after_1d_pct": 1.73,
+      "after_3d_pct": 1.66,
+      "after_5d_pct": 1.37,
+      "turnover_oku_before": 0.29,
+      "current_market_cap_oku": 281.94
+    },
+    {
       "code": "9824",
-      "name": "泉州電業",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -21,13 +149,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": 3.48,
       "after_3d_pct": -0.15,
-      "after_5d_pct": 1.31,
+      "after_5d_pct": 0.73,
       "turnover_oku_before": 3.49,
-      "current_market_cap_oku": 1187.19
+      "current_market_cap_oku": 1204.2
     },
     {
       "code": "6387",
-      "name": "サムコ",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -37,13 +165,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": -2.54,
       "after_3d_pct": -8.27,
-      "after_5d_pct": -2.07,
+      "after_5d_pct": -1.43,
       "turnover_oku_before": 11.64,
-      "current_market_cap_oku": 494.79
+      "current_market_cap_oku": 519.69
     },
     {
       "code": "4880",
-      "name": "セルソース",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -53,13 +181,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": -3.37,
       "after_3d_pct": -4.49,
-      "after_5d_pct": -0.37,
+      "after_5d_pct": -0.75,
       "turnover_oku_before": 0.18,
-      "current_market_cap_oku": 52.8
+      "current_market_cap_oku": 45.06
     },
     {
       "code": "4287",
-      "name": "ジャストプランニング",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -69,13 +197,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": 0.4,
       "after_3d_pct": 2.61,
-      "after_5d_pct": 3.61,
+      "after_5d_pct": 4.61,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 56.81
+      "current_market_cap_oku": 57.14
     },
     {
       "code": "4238",
-      "name": "ミライアル",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -85,13 +213,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": 9.83,
       "after_3d_pct": 6.45,
-      "after_5d_pct": 13.56,
+      "after_5d_pct": 13.68,
       "turnover_oku_before": 1.7,
-      "current_market_cap_oku": 165.4
+      "current_market_cap_oku": 171.9
     },
     {
       "code": "3180",
-      "name": "ビューティガレージ",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -101,13 +229,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": -3.89,
       "after_3d_pct": -7.29,
-      "after_5d_pct": -6.61,
+      "after_5d_pct": -6.68,
       "turnover_oku_before": 1.54,
-      "current_market_cap_oku": 171.87
+      "current_market_cap_oku": 171.24
     },
     {
       "code": "3071",
-      "name": "ストリーム",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -119,11 +247,11 @@
       "after_3d_pct": -3.81,
       "after_5d_pct": -0.95,
       "turnover_oku_before": 0.13,
-      "current_market_cap_oku": 28.74
+      "current_market_cap_oku": 28.47
     },
     {
       "code": "2438",
-      "name": "アスカネット",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -135,11 +263,11 @@
       "after_3d_pct": -2.44,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 0.16,
-      "current_market_cap_oku": 36.89
+      "current_market_cap_oku": 36.66
     },
     {
       "code": "1436",
-      "name": "グリーンエナジー＆カンパニー",
+      "name": "",
       "scheduled_date": "2026-12-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -149,13 +277,13 @@
       "after_5d_date": "2026-12-15",
       "after_1d_pct": -17.41,
       "after_3d_pct": -17.41,
-      "after_5d_pct": -12.05,
+      "after_5d_pct": -12.31,
       "turnover_oku_before": 0.98,
-      "current_market_cap_oku": 123.97
+      "current_market_cap_oku": 125.46
     },
     {
       "code": "7856",
-      "name": "萩原工業",
+      "name": "",
       "scheduled_date": "2026-12-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -167,11 +295,11 @@
       "after_3d_pct": -2.58,
       "after_5d_pct": -4.34,
       "turnover_oku_before": 1.08,
-      "current_market_cap_oku": 254.69
+      "current_market_cap_oku": 251.92
     },
     {
       "code": "5971",
-      "name": "共和工業所",
+      "name": "",
       "scheduled_date": "2026-12-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -183,11 +311,11 @@
       "after_3d_pct": -3.27,
       "after_5d_pct": -4.17,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 108.86
+      "current_market_cap_oku": 107.58
     },
     {
       "code": "3854",
-      "name": "アイル",
+      "name": "",
       "scheduled_date": "2026-12-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -199,11 +327,11 @@
       "after_3d_pct": 0.26,
       "after_5d_pct": -2.73,
       "turnover_oku_before": 3.31,
-      "current_market_cap_oku": 567.74
+      "current_market_cap_oku": 564.49
     },
     {
       "code": "9678",
-      "name": "カナモト",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -215,11 +343,11 @@
       "after_3d_pct": 9.78,
       "after_5d_pct": 4.53,
       "turnover_oku_before": 5.67,
-      "current_market_cap_oku": 1992.67
+      "current_market_cap_oku": 1955.39
     },
     {
       "code": "7265",
-      "name": "エイケン工業",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -235,7 +363,7 @@
     },
     {
       "code": "6696",
-      "name": "トラース・オン・プロダクト",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -247,11 +375,11 @@
       "after_3d_pct": 3.26,
       "after_5d_pct": -16.3,
       "turnover_oku_before": 0.14,
-      "current_market_cap_oku": 11.25
+      "current_market_cap_oku": 11.15
     },
     {
       "code": "6040",
-      "name": "日本スキー場開発",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -263,11 +391,11 @@
       "after_3d_pct": -5.3,
       "after_5d_pct": -4.68,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 216.95
+      "current_market_cap_oku": 218.34
     },
     {
       "code": "4707",
-      "name": "キタック",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -283,7 +411,7 @@
     },
     {
       "code": "3816",
-      "name": "大和コンピューター",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -295,11 +423,11 @@
       "after_3d_pct": -5.22,
       "after_5d_pct": -5.83,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 41.11
+      "current_market_cap_oku": 41.07
     },
     {
       "code": "3662",
-      "name": "エイチームホールディングス",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -311,11 +439,11 @@
       "after_3d_pct": -3.66,
       "after_5d_pct": -0.37,
       "turnover_oku_before": 0.99,
-      "current_market_cap_oku": 162.33
+      "current_market_cap_oku": 161.75
     },
     {
       "code": "3172",
-      "name": "ティーライフ",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -327,11 +455,11 @@
       "after_3d_pct": -0.09,
       "after_5d_pct": 0.09,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 48.37
+      "current_market_cap_oku": 48.46
     },
     {
       "code": "2910",
-      "name": "ロック・フィールド",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -343,11 +471,11 @@
       "after_3d_pct": 2.35,
       "after_5d_pct": 9.31,
       "turnover_oku_before": 0.66,
-      "current_market_cap_oku": 413.98
+      "current_market_cap_oku": 406.92
     },
     {
       "code": "1873",
-      "name": "日本ハウスホールディングス",
+      "name": "",
       "scheduled_date": "2026-12-04",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -359,11 +487,11 @@
       "after_3d_pct": 8.07,
       "after_5d_pct": 5.59,
       "turnover_oku_before": 0.64,
-      "current_market_cap_oku": 137.59
+      "current_market_cap_oku": 134.26
     },
     {
       "code": "8057",
-      "name": "内田洋行",
+      "name": "",
       "scheduled_date": "2026-12-03",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -375,11 +503,11 @@
       "after_3d_pct": 8.27,
       "after_5d_pct": 9.26,
       "turnover_oku_before": 2.62,
-      "current_market_cap_oku": 1360.54
+      "current_market_cap_oku": 1329.4
     },
     {
       "code": "6654",
-      "name": "不二電機工業",
+      "name": "",
       "scheduled_date": "2026-12-03",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -395,7 +523,7 @@
     },
     {
       "code": "4750",
-      "name": "ダイサン",
+      "name": "",
       "scheduled_date": "2026-12-03",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
@@ -407,27 +535,11 @@
       "after_3d_pct": -5.57,
       "after_5d_pct": -5.76,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 30.85
-    },
-    {
-      "code": "2593",
-      "name": "伊藤園",
-      "scheduled_date": "2026-12-01",
-      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
-      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan10_1106.xlsx",
-      "baseline_date": "2026-11-30",
-      "after_1d_date": "2026-12-02",
-      "after_3d_date": "2026-12-04",
-      "after_5d_date": "2026-12-08",
-      "after_1d_pct": 6.78,
-      "after_3d_pct": 9.58,
-      "after_5d_pct": 8.21,
-      "turnover_oku_before": 20.56,
-      "current_market_cap_oku": 4080.3
+      "current_market_cap_oku": 30.78
     },
     {
       "code": "9979",
-      "name": "大庄",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -439,11 +551,11 @@
       "after_3d_pct": 0.3,
       "after_5d_pct": -0.69,
       "turnover_oku_before": 0.21,
-      "current_market_cap_oku": 216.57
+      "current_market_cap_oku": 214.26
     },
     {
       "code": "9978",
-      "name": "文教堂グループホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -459,7 +571,7 @@
     },
     {
       "code": "9778",
-      "name": "昴",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -471,11 +583,11 @@
       "after_3d_pct": 0.72,
       "after_5d_pct": -1.43,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 34.98
+      "current_market_cap_oku": 35.46
     },
     {
       "code": "9628",
-      "name": "燦ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -487,11 +599,11 @@
       "after_3d_pct": -3.69,
       "after_5d_pct": -9.41,
       "turnover_oku_before": 0.87,
-      "current_market_cap_oku": 247.67
+      "current_market_cap_oku": 243.91
     },
     {
       "code": "9602",
-      "name": "東宝",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -503,11 +615,11 @@
       "after_3d_pct": 12.91,
       "after_5d_pct": 12.25,
       "turnover_oku_before": 53.3,
-      "current_market_cap_oku": 16064.47
+      "current_market_cap_oku": 15789.93
     },
     {
       "code": "9326",
-      "name": "関通ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -519,11 +631,11 @@
       "after_3d_pct": -10.23,
       "after_5d_pct": -11.69,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 39.79
+      "current_market_cap_oku": 39.69
     },
     {
       "code": "9252",
-      "name": "ラストワンマイル",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -535,11 +647,11 @@
       "after_3d_pct": -14.45,
       "after_5d_pct": -16.2,
       "turnover_oku_before": 0.46,
-      "current_market_cap_oku": 107.99
+      "current_market_cap_oku": 106.48
     },
     {
       "code": "9250",
-      "name": "ＧＲＣＳ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -551,11 +663,11 @@
       "after_3d_pct": -43.05,
       "after_5d_pct": -10.48,
       "turnover_oku_before": 12.74,
-      "current_market_cap_oku": 20.86
+      "current_market_cap_oku": 21.07
     },
     {
       "code": "9241",
-      "name": "フューチャーリンクネットワーク",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -567,11 +679,11 @@
       "after_3d_pct": -5.39,
       "after_5d_pct": -6.18,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 10.08
+      "current_market_cap_oku": 9.88
     },
     {
       "code": "9238",
-      "name": "バリュークリエーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -583,11 +695,11 @@
       "after_3d_pct": -13.03,
       "after_5d_pct": -10.2,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 6.25
+      "current_market_cap_oku": 6.48
     },
     {
       "code": "9215",
-      "name": "ＣａＳｙ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -599,11 +711,11 @@
       "after_3d_pct": -3.59,
       "after_5d_pct": -2.39,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 16.67
+      "current_market_cap_oku": 16.63
     },
     {
       "code": "8887",
-      "name": "シーラホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -615,11 +727,11 @@
       "after_3d_pct": -4.0,
       "after_5d_pct": -4.86,
       "turnover_oku_before": 0.16,
-      "current_market_cap_oku": 117.49
+      "current_market_cap_oku": 115.99
     },
     {
       "code": "8783",
-      "name": "ａｂｃ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -631,11 +743,11 @@
       "after_3d_pct": -18.18,
       "after_5d_pct": -6.82,
       "turnover_oku_before": 0.11,
-      "current_market_cap_oku": 19.73
+      "current_market_cap_oku": 21.33
     },
     {
       "code": "8233",
-      "name": "高島屋",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -647,11 +759,11 @@
       "after_3d_pct": -1.45,
       "after_5d_pct": 0.73,
       "turnover_oku_before": 42.03,
-      "current_market_cap_oku": 6008.45
+      "current_market_cap_oku": 5693.45
     },
     {
       "code": "8167",
-      "name": "リテールパートナーズ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -663,11 +775,11 @@
       "after_3d_pct": 0.21,
       "after_5d_pct": -1.47,
       "turnover_oku_before": 0.76,
-      "current_market_cap_oku": 542.92
+      "current_market_cap_oku": 537.52
     },
     {
       "code": "7997",
-      "name": "くろがね工作所",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -679,11 +791,11 @@
       "after_3d_pct": -1.69,
       "after_5d_pct": -0.93,
       "turnover_oku_before": 0.07,
-      "current_market_cap_oku": 16.59
+      "current_market_cap_oku": 16.62
     },
     {
       "code": "7818",
-      "name": "トランザクション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -695,11 +807,11 @@
       "after_3d_pct": 8.31,
       "after_5d_pct": 5.51,
       "turnover_oku_before": 1.34,
-      "current_market_cap_oku": 676.95
+      "current_market_cap_oku": 665.6
     },
     {
       "code": "7815",
-      "name": "東京ボード工業",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -711,11 +823,11 @@
       "after_3d_pct": -8.41,
       "after_5d_pct": -6.91,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 7.54
+      "current_market_cap_oku": 7.49
     },
     {
       "code": "7807",
-      "name": "幸和製作所",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -727,11 +839,11 @@
       "after_3d_pct": -0.11,
       "after_5d_pct": 2.76,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 36.73
+      "current_market_cap_oku": 37.11
     },
     {
       "code": "7730",
-      "name": "マニー",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -743,11 +855,11 @@
       "after_3d_pct": 0.46,
       "after_5d_pct": 1.99,
       "turnover_oku_before": 6.53,
-      "current_market_cap_oku": 1568.86
+      "current_market_cap_oku": 1545.22
     },
     {
       "code": "7719",
-      "name": "東京衡機",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -759,11 +871,11 @@
       "after_3d_pct": -19.49,
       "after_5d_pct": -26.27,
       "turnover_oku_before": 0.44,
-      "current_market_cap_oku": 21.74
+      "current_market_cap_oku": 21.67
     },
     {
       "code": "7689",
-      "name": "コパ・コーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -775,11 +887,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": -3.59,
       "turnover_oku_before": 0.1,
-      "current_market_cap_oku": 12.74
+      "current_market_cap_oku": 12.77
     },
     {
       "code": "7610",
-      "name": "テイツー",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -791,11 +903,11 @@
       "after_3d_pct": -3.73,
       "after_5d_pct": -3.73,
       "turnover_oku_before": 0.57,
-      "current_market_cap_oku": 74.87
+      "current_market_cap_oku": 74.25
     },
     {
       "code": "7514",
-      "name": "ヒマラヤ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -807,11 +919,11 @@
       "after_3d_pct": 0.7,
       "after_5d_pct": 0.23,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 97.48
+      "current_market_cap_oku": 96.91
     },
     {
       "code": "7388",
-      "name": "ＦＰパートナー",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -823,11 +935,11 @@
       "after_3d_pct": 1.49,
       "after_5d_pct": 3.59,
       "turnover_oku_before": 0.61,
-      "current_market_cap_oku": 495.38
+      "current_market_cap_oku": 492.38
     },
     {
       "code": "7360",
-      "name": "オンデック",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -839,11 +951,11 @@
       "after_3d_pct": 92.56,
       "after_5d_pct": 71.52,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 22.87
+      "current_market_cap_oku": 22.97
     },
     {
       "code": "7357",
-      "name": "ジオコード",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -855,11 +967,11 @@
       "after_3d_pct": -0.06,
       "after_5d_pct": -0.18,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 49.54
+      "current_market_cap_oku": 49.57
     },
     {
       "code": "7352",
-      "name": "ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -871,11 +983,11 @@
       "after_3d_pct": 13.24,
       "after_5d_pct": 22.22,
       "turnover_oku_before": 19.63,
-      "current_market_cap_oku": 129.11
+      "current_market_cap_oku": 129.56
     },
     {
       "code": "7351",
-      "name": "グッドパッチ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -887,11 +999,27 @@
       "after_3d_pct": -4.27,
       "after_5d_pct": -3.42,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 33.66
+      "current_market_cap_oku": 33.31
+    },
+    {
+      "code": "7083",
+      "name": "",
+      "scheduled_date": "2026-10-15",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+      "baseline_date": "2026-10-14",
+      "after_1d_date": "2026-10-16",
+      "after_3d_date": "2026-10-20",
+      "after_5d_date": "2026-10-22",
+      "after_1d_pct": 1.01,
+      "after_3d_pct": 1.73,
+      "after_5d_pct": 2.6,
+      "turnover_oku_before": 1.87,
+      "current_market_cap_oku": 20.64
     },
     {
       "code": "7077",
-      "name": "ＡＬｉＮＫインターネット",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -903,11 +1031,11 @@
       "after_3d_pct": 1.01,
       "after_5d_pct": -0.81,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 15.65
+      "current_market_cap_oku": 15.76
     },
     {
       "code": "7074",
-      "name": "トゥエンティーフォーセブンホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -919,11 +1047,11 @@
       "after_3d_pct": 1.08,
       "after_5d_pct": 1.61,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 14.26
+      "current_market_cap_oku": 14.34
     },
     {
       "code": "7065",
-      "name": "ユーピーアール",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -935,11 +1063,11 @@
       "after_3d_pct": -11.97,
       "after_5d_pct": -10.36,
       "turnover_oku_before": 0.08,
-      "current_market_cap_oku": 58.14
+      "current_market_cap_oku": 58.29
     },
     {
       "code": "7049",
-      "name": "識学",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -951,11 +1079,11 @@
       "after_3d_pct": -0.92,
       "after_5d_pct": -1.44,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 57.97
+      "current_market_cap_oku": 58.31
     },
     {
       "code": "6578",
-      "name": "コレックホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -971,7 +1099,7 @@
     },
     {
       "code": "6572",
-      "name": "オープングループ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -983,11 +1111,11 @@
       "after_3d_pct": -11.28,
       "after_5d_pct": -13.91,
       "turnover_oku_before": 0.43,
-      "current_market_cap_oku": 117.0
+      "current_market_cap_oku": 113.62
     },
     {
       "code": "6555",
-      "name": "ＭＳ＆Ｃｏｎｓｕｌｔｉｎｇ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -999,11 +1127,11 @@
       "after_3d_pct": 30.91,
       "after_5d_pct": 28.1,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 22.99
+      "current_market_cap_oku": 22.1
     },
     {
       "code": "6543",
-      "name": "日宣",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1015,11 +1143,11 @@
       "after_3d_pct": -1.87,
       "after_5d_pct": -1.36,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 48.48
+      "current_market_cap_oku": 48.09
     },
     {
       "code": "6532",
-      "name": "ベイカレント",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1031,11 +1159,11 @@
       "after_3d_pct": 24.66,
       "after_5d_pct": 31.49,
       "turnover_oku_before": 151.62,
-      "current_market_cap_oku": 21143.65
+      "current_market_cap_oku": 21062.81
     },
     {
       "code": "6522",
-      "name": "アスタリスク",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1047,11 +1175,11 @@
       "after_3d_pct": -18.44,
       "after_5d_pct": -23.71,
       "turnover_oku_before": 2.3,
-      "current_market_cap_oku": 80.65
+      "current_market_cap_oku": 83.78
     },
     {
       "code": "6521",
-      "name": "オキサイド",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1063,11 +1191,11 @@
       "after_3d_pct": -5.74,
       "after_5d_pct": -13.08,
       "turnover_oku_before": 8.16,
-      "current_market_cap_oku": 354.74
+      "current_market_cap_oku": 370.39
     },
     {
       "code": "6224",
-      "name": "ＪＲＣ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1079,11 +1207,11 @@
       "after_3d_pct": -0.26,
       "after_5d_pct": 1.13,
       "turnover_oku_before": 0.11,
-      "current_market_cap_oku": 161.62
+      "current_market_cap_oku": 160.17
     },
     {
       "code": "6199",
-      "name": "セラク",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1095,11 +1223,11 @@
       "after_3d_pct": 12.26,
       "after_5d_pct": 11.6,
       "turnover_oku_before": 0.27,
-      "current_market_cap_oku": 195.98
+      "current_market_cap_oku": 196.99
     },
     {
       "code": "6182",
-      "name": "メタリアル",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1111,11 +1239,11 @@
       "after_3d_pct": -1.04,
       "after_5d_pct": -2.29,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 42.13
+      "current_market_cap_oku": 41.37
     },
     {
       "code": "6150",
-      "name": "タケダ機械",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1127,11 +1255,11 @@
       "after_3d_pct": -0.36,
       "after_5d_pct": 0.11,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 25.61
+      "current_market_cap_oku": 25.68
     },
     {
       "code": "6058",
-      "name": "ベクトル",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1143,11 +1271,11 @@
       "after_3d_pct": 2.72,
       "after_5d_pct": 11.2,
       "turnover_oku_before": 8.11,
-      "current_market_cap_oku": 953.57
+      "current_market_cap_oku": 935.74
     },
     {
       "code": "5869",
-      "name": "早稲田学習研究会",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1159,11 +1287,11 @@
       "after_3d_pct": 0.16,
       "after_5d_pct": 0.08,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 114.23
+      "current_market_cap_oku": 112.78
     },
     {
       "code": "5817",
-      "name": "ＪＭＡＣＳ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1175,11 +1303,11 @@
       "after_3d_pct": -26.52,
       "after_5d_pct": -30.05,
       "turnover_oku_before": 3.1,
-      "current_market_cap_oku": 50.07
+      "current_market_cap_oku": 51.48
     },
     {
       "code": "5580",
-      "name": "プロディライト",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1191,11 +1319,11 @@
       "after_3d_pct": 0.8,
       "after_5d_pct": 0.31,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 29.66
+      "current_market_cap_oku": 29.31
     },
     {
       "code": "5575",
-      "name": "Ｇｌｏｂｅｅ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1207,11 +1335,11 @@
       "after_3d_pct": -0.08,
       "after_5d_pct": 3.1,
       "turnover_oku_before": 0.24,
-      "current_market_cap_oku": 47.86
+      "current_market_cap_oku": 47.28
     },
     {
       "code": "5527",
-      "name": "ｐｒｏｐｅｒｔｙ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1223,11 +1351,11 @@
       "after_3d_pct": 7.16,
       "after_5d_pct": 9.14,
       "turnover_oku_before": 0.35,
-      "current_market_cap_oku": 81.58
+      "current_market_cap_oku": 80.09
     },
     {
       "code": "5078",
-      "name": "セレコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1243,7 +1371,7 @@
     },
     {
       "code": "5026",
-      "name": "トリプルアイズ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1255,11 +1383,11 @@
       "after_3d_pct": -10.03,
       "after_5d_pct": -7.12,
       "turnover_oku_before": 0.42,
-      "current_market_cap_oku": 26.11
+      "current_market_cap_oku": 26.02
     },
     {
       "code": "5025",
-      "name": "マーキュリー",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1271,11 +1399,11 @@
       "after_3d_pct": 4.14,
       "after_5d_pct": 4.14,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 14.39
+      "current_market_cap_oku": 14.25
     },
     {
       "code": "5018",
-      "name": "ＭＯＲＥＳＣＯ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1287,11 +1415,11 @@
       "after_3d_pct": 13.7,
       "after_5d_pct": 12.65,
       "turnover_oku_before": 1.74,
-      "current_market_cap_oku": 264.75
+      "current_market_cap_oku": 266.22
     },
     {
       "code": "4885",
-      "name": "室町ケミカル",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1303,11 +1431,11 @@
       "after_3d_pct": 2.8,
       "after_5d_pct": 3.36,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 31.92
+      "current_market_cap_oku": 31.88
     },
     {
       "code": "4616",
-      "name": "川上塗料",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1323,7 +1451,7 @@
     },
     {
       "code": "4439",
-      "name": "東名",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1335,11 +1463,11 @@
       "after_3d_pct": 15.28,
       "after_5d_pct": 15.16,
       "turnover_oku_before": 0.12,
-      "current_market_cap_oku": 402.63
+      "current_market_cap_oku": 397.51
     },
     {
       "code": "4434",
-      "name": "サーバーワークス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1351,11 +1479,11 @@
       "after_3d_pct": 17.42,
       "after_5d_pct": 21.89,
       "turnover_oku_before": 1.72,
-      "current_market_cap_oku": 229.57
+      "current_market_cap_oku": 229.94
     },
     {
       "code": "4370",
-      "name": "モビルス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1367,11 +1495,11 @@
       "after_3d_pct": -18.33,
       "after_5d_pct": -19.44,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 19.22
+      "current_market_cap_oku": 16.94
     },
     {
       "code": "4270",
-      "name": "ＢｅｅＸ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1383,11 +1511,11 @@
       "after_3d_pct": 1.0,
       "after_5d_pct": -2.8,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 39.21
+      "current_market_cap_oku": 39.1
     },
     {
       "code": "4197",
-      "name": "アスマーク",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1399,11 +1527,11 @@
       "after_3d_pct": -2.52,
       "after_5d_pct": -2.36,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 25.2
+      "current_market_cap_oku": 24.86
     },
     {
       "code": "4016",
-      "name": "ＭＩＴホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1415,11 +1543,11 @@
       "after_3d_pct": 1.75,
       "after_5d_pct": -0.1,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 15.94
+      "current_market_cap_oku": 15.86
     },
     {
       "code": "4015",
-      "name": "ペイクラウドホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1431,11 +1559,11 @@
       "after_3d_pct": -7.76,
       "after_5d_pct": -2.35,
       "turnover_oku_before": 0.28,
-      "current_market_cap_oku": 49.83
+      "current_market_cap_oku": 49.22
     },
     {
       "code": "3994",
-      "name": "マネーフォワード",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1447,11 +1575,11 @@
       "after_3d_pct": 1.57,
       "after_5d_pct": 4.12,
       "turnover_oku_before": 42.07,
-      "current_market_cap_oku": 3269.66
+      "current_market_cap_oku": 3195.34
     },
     {
       "code": "3935",
-      "name": "エディア",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1463,11 +1591,11 @@
       "after_3d_pct": 1.94,
       "after_5d_pct": -0.97,
       "turnover_oku_before": 0.31,
-      "current_market_cap_oku": 39.83
+      "current_market_cap_oku": 39.1
     },
     {
       "code": "3915",
-      "name": "テラスカイ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1479,11 +1607,11 @@
       "after_3d_pct": 6.51,
       "after_5d_pct": 7.49,
       "turnover_oku_before": 2.58,
-      "current_market_cap_oku": 274.44
+      "current_market_cap_oku": 270.05
     },
     {
       "code": "3826",
-      "name": "システムインテグレータ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1499,7 +1627,7 @@
     },
     {
       "code": "3810",
-      "name": "サイバーステップホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1511,11 +1639,11 @@
       "after_3d_pct": -6.9,
       "after_5d_pct": -8.05,
       "turnover_oku_before": 0.76,
-      "current_market_cap_oku": 101.57
+      "current_market_cap_oku": 104.03
     },
     {
       "code": "3791",
-      "name": "ＩＧポート",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1527,11 +1655,11 @@
       "after_3d_pct": 2.81,
       "after_5d_pct": -3.86,
       "turnover_oku_before": 0.36,
-      "current_market_cap_oku": 214.71
+      "current_market_cap_oku": 217.71
     },
     {
       "code": "3697",
-      "name": "ＳＨＩＦＴ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1543,11 +1671,11 @@
       "after_3d_pct": 21.73,
       "after_5d_pct": 27.52,
       "turnover_oku_before": 55.11,
-      "current_market_cap_oku": 2929.37
+      "current_market_cap_oku": 2846.29
     },
     {
       "code": "3645",
-      "name": "メディカルネット",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1559,11 +1687,11 @@
       "after_3d_pct": -7.45,
       "after_5d_pct": -7.45,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 19.23
+      "current_market_cap_oku": 19.14
     },
     {
       "code": "3558",
-      "name": "ジェイドグループ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1575,11 +1703,11 @@
       "after_3d_pct": -10.49,
       "after_5d_pct": -10.33,
       "turnover_oku_before": 1.26,
-      "current_market_cap_oku": 141.83
+      "current_market_cap_oku": 140.74
     },
     {
       "code": "3557",
-      "name": "ユナイテッド＆コレクティブ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1591,11 +1719,11 @@
       "after_3d_pct": -4.37,
       "after_5d_pct": -4.37,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 19.87
+      "current_market_cap_oku": 19.92
     },
     {
       "code": "3548",
-      "name": "バロックジャパンリミテッド",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1607,11 +1735,11 @@
       "after_3d_pct": -5.12,
       "after_5d_pct": -5.12,
       "turnover_oku_before": 0.51,
-      "current_market_cap_oku": 176.49
+      "current_market_cap_oku": 171.42
     },
     {
       "code": "3547",
-      "name": "ユニシアホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1623,11 +1751,11 @@
       "after_3d_pct": 3.74,
       "after_5d_pct": 1.18,
       "turnover_oku_before": 0.4,
-      "current_market_cap_oku": 213.43
+      "current_market_cap_oku": 208.19
     },
     {
       "code": "3479",
-      "name": "ＴＫＰ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1639,11 +1767,11 @@
       "after_3d_pct": 4.38,
       "after_5d_pct": 4.81,
       "turnover_oku_before": 1.24,
-      "current_market_cap_oku": 725.6
+      "current_market_cap_oku": 720.15
     },
     {
       "code": "3440",
-      "name": "日創グループ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1655,11 +1783,11 @@
       "after_3d_pct": -8.08,
       "after_5d_pct": -5.5,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 48.86
+      "current_market_cap_oku": 48.35
     },
     {
       "code": "3266",
-      "name": "ファンドクリエーショングループ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1675,7 +1803,7 @@
     },
     {
       "code": "3223",
-      "name": "エスエルディー",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1687,11 +1815,11 @@
       "after_3d_pct": -0.3,
       "after_5d_pct": -0.3,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 15.25
+      "current_market_cap_oku": 15.0
     },
     {
       "code": "3174",
-      "name": "ハピネス・アンド・ディ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1703,11 +1831,11 @@
       "after_3d_pct": -0.9,
       "after_5d_pct": -0.9,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 11.53
+      "current_market_cap_oku": 11.57
     },
     {
       "code": "3021",
-      "name": "パシフィックネット",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1719,11 +1847,11 @@
       "after_3d_pct": -25.22,
       "after_5d_pct": -25.47,
       "turnover_oku_before": 0.13,
-      "current_market_cap_oku": 61.06
+      "current_market_cap_oku": 59.96
     },
     {
       "code": "2936",
-      "name": "ベースフード",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1739,7 +1867,7 @@
     },
     {
       "code": "2934",
-      "name": "ジェイフロンティア",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1751,11 +1879,11 @@
       "after_3d_pct": 0.61,
       "after_5d_pct": -1.37,
       "turnover_oku_before": 0.1,
-      "current_market_cap_oku": 74.55
+      "current_market_cap_oku": 73.59
     },
     {
       "code": "2930",
-      "name": "北の達人コーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1767,11 +1895,11 @@
       "after_3d_pct": 6.52,
       "after_5d_pct": 9.42,
       "turnover_oku_before": 0.73,
-      "current_market_cap_oku": 199.74
+      "current_market_cap_oku": 146.67
     },
     {
       "code": "2927",
-      "name": "ＡＦＣ－ＨＤアムスライフサイエンス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1783,11 +1911,11 @@
       "after_3d_pct": 0.95,
       "after_5d_pct": 1.42,
       "turnover_oku_before": 0.24,
-      "current_market_cap_oku": 123.32
+      "current_market_cap_oku": 123.03
     },
     {
       "code": "2884",
-      "name": "ヨシムラ・フード・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1799,11 +1927,11 @@
       "after_3d_pct": 0.52,
       "after_5d_pct": -2.27,
       "turnover_oku_before": 0.57,
-      "current_market_cap_oku": 123.97
+      "current_market_cap_oku": 121.58
     },
     {
       "code": "2798",
-      "name": "ワイズテーブルコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1819,7 +1947,7 @@
     },
     {
       "code": "2484",
-      "name": "出前館",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1831,11 +1959,11 @@
       "after_3d_pct": -5.71,
       "after_5d_pct": -7.86,
       "turnover_oku_before": 0.92,
-      "current_market_cap_oku": 181.43
+      "current_market_cap_oku": 180.32
     },
     {
       "code": "2449",
-      "name": "プラップジャパン",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1847,11 +1975,11 @@
       "after_3d_pct": 5.48,
       "after_5d_pct": 3.22,
       "turnover_oku_before": 0.08,
-      "current_market_cap_oku": 49.32
+      "current_market_cap_oku": 49.72
     },
     {
       "code": "2437",
-      "name": "Ｓｈｉｎｗａ　Ｗｉｓｅ　Ｈｏｌｄｉｎｇｓ",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1863,11 +1991,11 @@
       "after_3d_pct": -10.28,
       "after_5d_pct": -8.29,
       "turnover_oku_before": 0.22,
-      "current_market_cap_oku": 56.63
+      "current_market_cap_oku": 58.5
     },
     {
       "code": "2404",
-      "name": "鉄人化ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1879,11 +2007,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 1.33,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 69.87
+      "current_market_cap_oku": 69.47
     },
     {
       "code": "1887",
-      "name": "日本国土開発",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1895,11 +2023,11 @@
       "after_3d_pct": -2.71,
       "after_5d_pct": -0.97,
       "turnover_oku_before": 0.92,
-      "current_market_cap_oku": 399.78
+      "current_market_cap_oku": 395.79
     },
     {
       "code": "1430",
-      "name": "ファーストコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1911,11 +2039,11 @@
       "after_3d_pct": -1.92,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 0.22,
-      "current_market_cap_oku": 125.06
+      "current_market_cap_oku": 123.98
     },
     {
       "code": "1418",
-      "name": "インターライフホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1927,11 +2055,11 @@
       "after_3d_pct": -1.49,
       "after_5d_pct": 1.16,
       "turnover_oku_before": 0.38,
-      "current_market_cap_oku": 89.23
+      "current_market_cap_oku": 89.07
     },
     {
       "code": "1407",
-      "name": "ウエストホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1943,11 +2071,11 @@
       "after_3d_pct": -0.09,
       "after_5d_pct": 0.93,
       "turnover_oku_before": 8.65,
-      "current_market_cap_oku": 683.33
+      "current_market_cap_oku": 685.31
     },
     {
       "code": "9993",
-      "name": "ヤマザワ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1959,11 +2087,11 @@
       "after_3d_pct": 0.35,
       "after_5d_pct": 0.18,
       "turnover_oku_before": 0.11,
-      "current_market_cap_oku": 117.24
+      "current_market_cap_oku": 117.55
     },
     {
       "code": "9837",
-      "name": "モリト",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1975,11 +2103,11 @@
       "after_3d_pct": -0.11,
       "after_5d_pct": -0.55,
       "turnover_oku_before": 1.16,
-      "current_market_cap_oku": 436.82
+      "current_market_cap_oku": 433.12
     },
     {
       "code": "9601",
-      "name": "松竹",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -1991,11 +2119,11 @@
       "after_3d_pct": 6.99,
       "after_5d_pct": 6.25,
       "turnover_oku_before": 4.19,
-      "current_market_cap_oku": 1770.19
+      "current_market_cap_oku": 1731.7
     },
     {
       "code": "9560",
-      "name": "プログリット",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2007,11 +2135,11 @@
       "after_3d_pct": 20.88,
       "after_5d_pct": 16.36,
       "turnover_oku_before": 0.42,
-      "current_market_cap_oku": 117.03
+      "current_market_cap_oku": 113.96
     },
     {
       "code": "9331",
-      "name": "キャスター",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2023,11 +2151,11 @@
       "after_3d_pct": -16.4,
       "after_5d_pct": -15.11,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 10.0
+      "current_market_cap_oku": 10.31
     },
     {
       "code": "9168",
-      "name": "ライズ・コンサルティング・グループ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2039,11 +2167,11 @@
       "after_3d_pct": -9.93,
       "after_5d_pct": -12.77,
       "turnover_oku_before": 0.68,
-      "current_market_cap_oku": 85.55
+      "current_market_cap_oku": 84.83
     },
     {
       "code": "8260",
-      "name": "井筒屋",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2055,11 +2183,11 @@
       "after_3d_pct": -0.53,
       "after_5d_pct": -1.87,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 39.11
+      "current_market_cap_oku": 39.0
     },
     {
       "code": "8237",
-      "name": "松屋",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2071,11 +2199,11 @@
       "after_3d_pct": 2.51,
       "after_5d_pct": 12.4,
       "turnover_oku_before": 6.44,
-      "current_market_cap_oku": 1628.88
+      "current_market_cap_oku": 1523.17
     },
     {
       "code": "8143",
-      "name": "ラピーヌ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2087,11 +2215,11 @@
       "after_3d_pct": 4.17,
       "after_5d_pct": 3.47,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 3.52
+      "current_market_cap_oku": 3.55
     },
     {
       "code": "7928",
-      "name": "旭化学工業",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2103,11 +2231,11 @@
       "after_3d_pct": -0.98,
       "after_5d_pct": -0.98,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 18.05
+      "current_market_cap_oku": 18.02
     },
     {
       "code": "7879",
-      "name": "ノダ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2119,11 +2247,11 @@
       "after_3d_pct": 0.75,
       "after_5d_pct": 0.6,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 88.01
+      "current_market_cap_oku": 87.87
     },
     {
       "code": "7847",
-      "name": "グラファイトデザイン",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2135,11 +2263,11 @@
       "after_3d_pct": -2.39,
       "after_5d_pct": -5.48,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 45.98
+      "current_market_cap_oku": 46.44
     },
     {
       "code": "7805",
-      "name": "プリントネット",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2151,11 +2279,11 @@
       "after_3d_pct": -4.02,
       "after_5d_pct": -4.45,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 31.1
+      "current_market_cap_oku": 30.95
     },
     {
       "code": "7608",
-      "name": "エスケイジャパン",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2167,11 +2295,11 @@
       "after_3d_pct": -16.77,
       "after_5d_pct": -20.7,
       "turnover_oku_before": 0.51,
-      "current_market_cap_oku": 117.64
+      "current_market_cap_oku": 117.13
     },
     {
       "code": "7601",
-      "name": "ポプラ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2187,7 +2315,7 @@
     },
     {
       "code": "7599",
-      "name": "ＩＤＯＭ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2199,11 +2327,11 @@
       "after_3d_pct": -17.32,
       "after_5d_pct": -13.77,
       "turnover_oku_before": 9.7,
-      "current_market_cap_oku": 902.66
+      "current_market_cap_oku": 890.61
     },
     {
       "code": "7581",
-      "name": "サイゼリヤ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2215,11 +2343,11 @@
       "after_3d_pct": 11.16,
       "after_5d_pct": 13.36,
       "turnover_oku_before": 35.05,
-      "current_market_cap_oku": 4053.99
+      "current_market_cap_oku": 4009.66
     },
     {
       "code": "7373",
-      "name": "アイドマ・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2231,11 +2359,11 @@
       "after_3d_pct": -9.14,
       "after_5d_pct": -9.03,
       "turnover_oku_before": 0.9,
-      "current_market_cap_oku": 98.2
+      "current_market_cap_oku": 96.61
     },
     {
       "code": "6897",
-      "name": "ツインバード",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2251,7 +2379,7 @@
     },
     {
       "code": "6558",
-      "name": "クックビズ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2263,11 +2391,11 @@
       "after_3d_pct": 1.07,
       "after_5d_pct": 0.46,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 15.89
+      "current_market_cap_oku": 15.92
     },
     {
       "code": "6552",
-      "name": "ＧａｍｅＷｉｔｈ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2283,7 +2411,7 @@
     },
     {
       "code": "6505",
-      "name": "東洋電機製造",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2295,11 +2423,11 @@
       "after_3d_pct": 32.18,
       "after_5d_pct": 32.81,
       "turnover_oku_before": 0.69,
-      "current_market_cap_oku": 307.7
+      "current_market_cap_oku": 310.1
     },
     {
       "code": "6183",
-      "name": "ベルシステム２４ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2311,11 +2439,11 @@
       "after_3d_pct": 3.01,
       "after_5d_pct": 3.32,
       "turnover_oku_before": 3.3,
-      "current_market_cap_oku": 1001.39
+      "current_market_cap_oku": 975.39
     },
     {
       "code": "6086",
-      "name": "三機シンメンテホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2327,11 +2455,11 @@
       "after_3d_pct": 3.69,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 0.09,
-      "current_market_cap_oku": 189.68
+      "current_market_cap_oku": 189.49
     },
     {
       "code": "6047",
-      "name": "Ｇｕｎｏｓｙ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2343,11 +2471,11 @@
       "after_3d_pct": -2.95,
       "after_5d_pct": -4.56,
       "turnover_oku_before": 0.18,
-      "current_market_cap_oku": 60.6
+      "current_market_cap_oku": 59.38
     },
     {
       "code": "5967",
-      "name": "ＴＯＮＥ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2359,11 +2487,11 @@
       "after_3d_pct": -4.51,
       "after_5d_pct": -4.74,
       "turnover_oku_before": 0.08,
-      "current_market_cap_oku": 84.83
+      "current_market_cap_oku": 85.46
     },
     {
       "code": "5885",
-      "name": "ジーデップ・アドバンス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2375,11 +2503,11 @@
       "after_3d_pct": 13.53,
       "after_5d_pct": 9.9,
       "turnover_oku_before": 0.81,
-      "current_market_cap_oku": 134.26
+      "current_market_cap_oku": 135.96
     },
     {
       "code": "5578",
-      "name": "ＡＲアドバンストテクノロジ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2391,11 +2519,11 @@
       "after_3d_pct": -10.71,
       "after_5d_pct": -14.39,
       "turnover_oku_before": 0.44,
-      "current_market_cap_oku": 66.26
+      "current_market_cap_oku": 65.97
     },
     {
       "code": "5246",
-      "name": "ＥＬＥＭＥＮＴＳ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2407,11 +2535,11 @@
       "after_3d_pct": 12.57,
       "after_5d_pct": -4.32,
       "turnover_oku_before": 182.25,
-      "current_market_cap_oku": 253.2
+      "current_market_cap_oku": 249.93
     },
     {
       "code": "4673",
-      "name": "川崎地質",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2423,11 +2551,11 @@
       "after_3d_pct": -16.19,
       "after_5d_pct": -17.22,
       "turnover_oku_before": 0.17,
-      "current_market_cap_oku": 33.73
+      "current_market_cap_oku": 34.13
     },
     {
       "code": "4668",
-      "name": "明光ネットワークジャパン",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2439,11 +2567,11 @@
       "after_3d_pct": -3.73,
       "after_5d_pct": -4.13,
       "turnover_oku_before": 0.33,
-      "current_market_cap_oku": 184.03
+      "current_market_cap_oku": 182.76
     },
     {
       "code": "4577",
-      "name": "ダイト",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2455,11 +2583,11 @@
       "after_3d_pct": -0.51,
       "after_5d_pct": -1.69,
       "turnover_oku_before": 1.47,
-      "current_market_cap_oku": 367.06
+      "current_market_cap_oku": 361.52
     },
     {
       "code": "4432",
-      "name": "ウイングアーク１ｓｔ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2471,11 +2599,11 @@
       "after_3d_pct": 8.61,
       "after_5d_pct": 7.17,
       "turnover_oku_before": 4.56,
-      "current_market_cap_oku": 1196.5
+      "current_market_cap_oku": 1182.57
     },
     {
       "code": "4429",
-      "name": "リックソフト",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2487,11 +2615,11 @@
       "after_3d_pct": 8.18,
       "after_5d_pct": 7.91,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 28.2
+      "current_market_cap_oku": 27.66
     },
     {
       "code": "4397",
-      "name": "チームスピリット",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2503,11 +2631,11 @@
       "after_3d_pct": 0.81,
       "after_5d_pct": -0.54,
       "turnover_oku_before": 0.43,
-      "current_market_cap_oku": 51.32
+      "current_market_cap_oku": 50.42
     },
     {
       "code": "4076",
-      "name": "シイエヌエス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2519,11 +2647,11 @@
       "after_3d_pct": -4.29,
       "after_5d_pct": -4.09,
       "turnover_oku_before": 0.07,
-      "current_market_cap_oku": 50.74
+      "current_market_cap_oku": 50.91
     },
     {
       "code": "4057",
-      "name": "インターファクトリー",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2535,11 +2663,11 @@
       "after_3d_pct": -3.75,
       "after_5d_pct": -3.75,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 15.58
+      "current_market_cap_oku": 16.14
     },
     {
       "code": "3991",
-      "name": "ウォンテッドリー",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2551,11 +2679,11 @@
       "after_3d_pct": -10.86,
       "after_5d_pct": -11.27,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 76.44
+      "current_market_cap_oku": 77.48
     },
     {
       "code": "3987",
-      "name": "エコモット",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2567,11 +2695,11 @@
       "after_3d_pct": -1.3,
       "after_5d_pct": -3.09,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 30.74
+      "current_market_cap_oku": 31.21
     },
     {
       "code": "3967",
-      "name": "エルテス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2587,7 +2715,7 @@
     },
     {
       "code": "3922",
-      "name": "ＰＲ　ＴＩＭＥＳ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2599,11 +2727,11 @@
       "after_3d_pct": 21.91,
       "after_5d_pct": 18.02,
       "turnover_oku_before": 0.6,
-      "current_market_cap_oku": 293.22
+      "current_market_cap_oku": 298.78
     },
     {
       "code": "3892",
-      "name": "岡山製紙",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2619,7 +2747,7 @@
     },
     {
       "code": "3760",
-      "name": "ケイブ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2631,11 +2759,11 @@
       "after_3d_pct": 24.69,
       "after_5d_pct": 19.42,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 52.49
+      "current_market_cap_oku": 52.08
     },
     {
       "code": "3678",
-      "name": "メディアドゥ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2647,11 +2775,11 @@
       "after_3d_pct": 10.89,
       "after_5d_pct": 11.56,
       "turnover_oku_before": 0.33,
-      "current_market_cap_oku": 216.58
+      "current_market_cap_oku": 216.73
     },
     {
       "code": "3608",
-      "name": "ＴＳＩホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2663,11 +2791,11 @@
       "after_3d_pct": 1.15,
       "after_5d_pct": -1.15,
       "turnover_oku_before": 3.73,
-      "current_market_cap_oku": 669.6
+      "current_market_cap_oku": 657.79
     },
     {
       "code": "3562",
-      "name": "Ｎｏ．１",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2679,11 +2807,11 @@
       "after_3d_pct": -4.84,
       "after_5d_pct": -3.7,
       "turnover_oku_before": 7.65,
-      "current_market_cap_oku": 106.84
+      "current_market_cap_oku": 106.1
     },
     {
       "code": "3560",
-      "name": "ほぼ日",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2695,11 +2823,11 @@
       "after_3d_pct": -4.46,
       "after_5d_pct": 0.78,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 135.33
+      "current_market_cap_oku": 134.63
     },
     {
       "code": "3543",
-      "name": "コメダホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2711,11 +2839,11 @@
       "after_3d_pct": 4.35,
       "after_5d_pct": 4.6,
       "turnover_oku_before": 5.83,
-      "current_market_cap_oku": 1406.8
+      "current_market_cap_oku": 1388.58
     },
     {
       "code": "3536",
-      "name": "アクサスホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2727,11 +2855,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": -0.79,
       "turnover_oku_before": 0.07,
-      "current_market_cap_oku": 36.69
+      "current_market_cap_oku": 37.0
     },
     {
       "code": "3387",
-      "name": "クリエイト・レストランツ・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2743,11 +2871,11 @@
       "after_3d_pct": -2.48,
       "after_5d_pct": -2.85,
       "turnover_oku_before": 12.11,
-      "current_market_cap_oku": 3983.02
+      "current_market_cap_oku": 3928.89
     },
     {
       "code": "3280",
-      "name": "エストラスト",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2759,11 +2887,11 @@
       "after_3d_pct": -1.86,
       "after_5d_pct": -2.29,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 58.17
+      "current_market_cap_oku": 60.65
     },
     {
       "code": "3181",
-      "name": "買取王国",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2775,11 +2903,11 @@
       "after_3d_pct": -0.56,
       "after_5d_pct": -0.38,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 36.93
+      "current_market_cap_oku": 36.86
     },
     {
       "code": "3177",
-      "name": "ありがとうサービス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2791,11 +2919,11 @@
       "after_3d_pct": -8.11,
       "after_5d_pct": -12.21,
       "turnover_oku_before": 0.14,
-      "current_market_cap_oku": 35.86
+      "current_market_cap_oku": 36.93
     },
     {
       "code": "3168",
-      "name": "ＭＥＲＦ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2807,11 +2935,11 @@
       "after_3d_pct": -7.73,
       "after_5d_pct": -10.47,
       "turnover_oku_before": 1.44,
-      "current_market_cap_oku": 114.22
+      "current_market_cap_oku": 116.91
     },
     {
       "code": "3139",
-      "name": "ラクト・ジャパン",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2823,11 +2951,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 1.0,
-      "current_market_cap_oku": 337.86
+      "current_market_cap_oku": 332.85
     },
     {
       "code": "3093",
-      "name": "トレジャー・ファクトリー",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2839,11 +2967,11 @@
       "after_3d_pct": -1.29,
       "after_5d_pct": -2.88,
       "turnover_oku_before": 2.98,
-      "current_market_cap_oku": 414.1
+      "current_market_cap_oku": 402.14
     },
     {
       "code": "3083",
-      "name": "スターシーズ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2855,11 +2983,11 @@
       "after_3d_pct": -5.21,
       "after_5d_pct": -3.56,
       "turnover_oku_before": 3.46,
-      "current_market_cap_oku": 88.04
+      "current_market_cap_oku": 87.39
     },
     {
       "code": "3075",
-      "name": "銚子丸",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2871,11 +2999,11 @@
       "after_3d_pct": 0.41,
       "after_5d_pct": 0.18,
       "turnover_oku_before": 0.1,
-      "current_market_cap_oku": 226.2
+      "current_market_cap_oku": 227.2
     },
     {
       "code": "3045",
-      "name": "カワサキ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2887,11 +3015,11 @@
       "after_3d_pct": 1.7,
       "after_5d_pct": 1.09,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 31.27
+      "current_market_cap_oku": 31.54
     },
     {
       "code": "3030",
-      "name": "ハブ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2903,11 +3031,11 @@
       "after_3d_pct": -1.0,
       "after_5d_pct": -1.34,
       "turnover_oku_before": 0.08,
-      "current_market_cap_oku": 111.57
+      "current_market_cap_oku": 110.94
     },
     {
       "code": "2882",
-      "name": "イートアンドホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2919,11 +3047,11 @@
       "after_3d_pct": -0.5,
       "after_5d_pct": -0.4,
       "turnover_oku_before": 0.44,
-      "current_market_cap_oku": 235.37
+      "current_market_cap_oku": 232.3
     },
     {
       "code": "2872",
-      "name": "セイヒョー",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2935,11 +3063,11 @@
       "after_3d_pct": -0.05,
       "after_5d_pct": 0.26,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 27.1
+      "current_market_cap_oku": 27.17
     },
     {
       "code": "2471",
-      "name": "エスプール",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2955,7 +3083,7 @@
     },
     {
       "code": "2462",
-      "name": "ライク",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2967,11 +3095,11 @@
       "after_3d_pct": 1.0,
       "after_5d_pct": 1.07,
       "turnover_oku_before": 0.45,
-      "current_market_cap_oku": 269.24
+      "current_market_cap_oku": 266.93
     },
     {
       "code": "2459",
-      "name": "アウンコンサルティング",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2983,11 +3111,11 @@
       "after_3d_pct": -4.79,
       "after_5d_pct": -5.39,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 6.75
+      "current_market_cap_oku": 6.53
     },
     {
       "code": "2337",
-      "name": "いちご",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -2999,11 +3127,11 @@
       "after_3d_pct": 6.15,
       "after_5d_pct": 6.92,
       "turnover_oku_before": 5.92,
-      "current_market_cap_oku": 1827.04
+      "current_market_cap_oku": 1765.09
     },
     {
       "code": "2292",
-      "name": "Ｓ　Ｆｏｏｄｓ",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3015,11 +3143,11 @@
       "after_3d_pct": -2.16,
       "after_5d_pct": 0.63,
       "turnover_oku_before": 5.22,
-      "current_market_cap_oku": 893.19
+      "current_market_cap_oku": 883.05
     },
     {
       "code": "2186",
-      "name": "ソーバル",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3031,11 +3159,11 @@
       "after_3d_pct": 0.56,
       "after_5d_pct": 0.11,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 69.0
+      "current_market_cap_oku": 69.07
     },
     {
       "code": "2153",
-      "name": "Ｅ・Ｊホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3047,11 +3175,11 @@
       "after_3d_pct": -0.97,
       "after_5d_pct": -0.97,
       "turnover_oku_before": 0.56,
-      "current_market_cap_oku": 334.0
+      "current_market_cap_oku": 329.32
     },
     {
       "code": "1434",
-      "name": "ＪＥＳＣＯホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-14",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3063,11 +3191,11 @@
       "after_3d_pct": -4.38,
       "after_5d_pct": -7.28,
       "turnover_oku_before": 1.0,
-      "current_market_cap_oku": 107.93
+      "current_market_cap_oku": 107.72
     },
     {
       "code": "9948",
-      "name": "アークス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3079,11 +3207,11 @@
       "after_3d_pct": -3.28,
       "after_5d_pct": -1.85,
       "turnover_oku_before": 3.56,
-      "current_market_cap_oku": 1976.69
+      "current_market_cap_oku": 1926.08
     },
     {
       "code": "9876",
-      "name": "コックス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3095,11 +3223,11 @@
       "after_3d_pct": -4.85,
       "after_5d_pct": -6.61,
       "turnover_oku_before": 0.09,
-      "current_market_cap_oku": 52.76
+      "current_market_cap_oku": 52.49
     },
     {
       "code": "9812",
-      "name": "テーオーホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3111,11 +3239,11 @@
       "after_3d_pct": -1.3,
       "after_5d_pct": -2.61,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 12.05
+      "current_market_cap_oku": 12.11
     },
     {
       "code": "9661",
-      "name": "歌舞伎座",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3127,11 +3255,11 @@
       "after_3d_pct": -0.49,
       "after_5d_pct": -0.49,
       "turnover_oku_before": 0.32,
-      "current_market_cap_oku": 446.0
+      "current_market_cap_oku": 445.4
     },
     {
       "code": "9278",
-      "name": "ブックオフグループホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3143,11 +3271,11 @@
       "after_3d_pct": -4.87,
       "after_5d_pct": -7.1,
       "turnover_oku_before": 5.81,
-      "current_market_cap_oku": 401.95
+      "current_market_cap_oku": 388.26
     },
     {
       "code": "9216",
-      "name": "ビーウィズ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3159,11 +3287,11 @@
       "after_3d_pct": 2.43,
       "after_5d_pct": 1.31,
       "turnover_oku_before": 0.69,
-      "current_market_cap_oku": 243.57
+      "current_market_cap_oku": 242.7
     },
     {
       "code": "8904",
-      "name": "ＡＶＡＮＴＩＡ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3175,11 +3303,11 @@
       "after_3d_pct": 1.09,
       "after_5d_pct": -0.36,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 117.28
+      "current_market_cap_oku": 117.13
     },
     {
       "code": "8273",
-      "name": "イズミ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3191,11 +3319,11 @@
       "after_3d_pct": -1.18,
       "after_5d_pct": -1.93,
       "turnover_oku_before": 3.54,
-      "current_market_cap_oku": 2139.88
+      "current_market_cap_oku": 2066.31
     },
     {
       "code": "8181",
-      "name": "東天紅",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3211,7 +3339,7 @@
     },
     {
       "code": "8095",
-      "name": "アステナホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3223,11 +3351,11 @@
       "after_3d_pct": -4.04,
       "after_5d_pct": -5.5,
       "turnover_oku_before": 0.46,
-      "current_market_cap_oku": 234.37
+      "current_market_cap_oku": 232.88
     },
     {
       "code": "7811",
-      "name": "中本パックス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3239,11 +3367,11 @@
       "after_3d_pct": 6.77,
       "after_5d_pct": 10.18,
       "turnover_oku_before": 0.36,
-      "current_market_cap_oku": 208.28
+      "current_market_cap_oku": 208.19
     },
     {
       "code": "7725",
-      "name": "インターアクション",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3255,11 +3383,11 @@
       "after_3d_pct": -3.97,
       "after_5d_pct": -3.3,
       "turnover_oku_before": 1.37,
-      "current_market_cap_oku": 154.62
+      "current_market_cap_oku": 156.04
     },
     {
       "code": "7607",
-      "name": "進和",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3271,11 +3399,11 @@
       "after_3d_pct": -2.63,
       "after_5d_pct": -4.99,
       "turnover_oku_before": 1.01,
-      "current_market_cap_oku": 362.73
+      "current_market_cap_oku": 363.4
     },
     {
       "code": "7520",
-      "name": "エコス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3287,11 +3415,11 @@
       "after_3d_pct": -2.88,
       "after_5d_pct": -2.76,
       "turnover_oku_before": 0.43,
-      "current_market_cap_oku": 269.36
+      "current_market_cap_oku": 262.35
     },
     {
       "code": "7516",
-      "name": "コーナン商事",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3303,11 +3431,11 @@
       "after_3d_pct": 7.62,
       "after_5d_pct": 8.55,
       "turnover_oku_before": 2.55,
-      "current_market_cap_oku": 1434.93
+      "current_market_cap_oku": 1404.71
     },
     {
       "code": "7512",
-      "name": "イオン北海道",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3319,11 +3447,11 @@
       "after_3d_pct": -2.38,
       "after_5d_pct": -1.66,
       "turnover_oku_before": 1.31,
-      "current_market_cap_oku": 1164.62
+      "current_market_cap_oku": 1147.93
     },
     {
       "code": "7085",
-      "name": "カーブスホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3335,11 +3463,11 @@
       "after_3d_pct": 12.28,
       "after_5d_pct": 9.59,
       "turnover_oku_before": 2.63,
-      "current_market_cap_oku": 936.36
+      "current_market_cap_oku": 914.09
     },
     {
       "code": "6432",
-      "name": "竹内製作所",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3351,11 +3479,27 @@
       "after_3d_pct": 5.49,
       "after_5d_pct": 5.49,
       "turnover_oku_before": 15.06,
-      "current_market_cap_oku": 3012.45
+      "current_market_cap_oku": 3021.31
+    },
+    {
+      "code": "6217",
+      "name": "",
+      "scheduled_date": "2026-10-13",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+      "baseline_date": "2026-10-09",
+      "after_1d_date": "2026-10-14",
+      "after_3d_date": "2026-10-16",
+      "after_5d_date": "2026-10-20",
+      "after_1d_pct": 2.99,
+      "after_3d_pct": -2.31,
+      "after_5d_pct": -9.92,
+      "turnover_oku_before": 0.45,
+      "current_market_cap_oku": 33.66
     },
     {
       "code": "4920",
-      "name": "日本色材工業研究所",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3367,11 +3511,11 @@
       "after_3d_pct": -2.04,
       "after_5d_pct": -1.33,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 21.46
+      "current_market_cap_oku": 21.52
     },
     {
       "code": "4714",
-      "name": "リソー教育グループ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3387,7 +3531,7 @@
     },
     {
       "code": "4343",
-      "name": "イオンファンタジー",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3399,11 +3543,11 @@
       "after_3d_pct": 4.75,
       "after_5d_pct": 2.49,
       "turnover_oku_before": 2.03,
-      "current_market_cap_oku": 676.54
+      "current_market_cap_oku": 668.62
     },
     {
       "code": "4199",
-      "name": "ワンダープラネット",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3415,11 +3559,11 @@
       "after_3d_pct": -1.89,
       "after_5d_pct": -4.8,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 16.22
+      "current_market_cap_oku": 16.24
     },
     {
       "code": "4198",
-      "name": "テンダ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3431,11 +3575,11 @@
       "after_3d_pct": -8.75,
       "after_5d_pct": -9.34,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 26.48
+      "current_market_cap_oku": 26.28
     },
     {
       "code": "4176",
-      "name": "ココナラ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3447,11 +3591,11 @@
       "after_3d_pct": 23.44,
       "after_5d_pct": 11.72,
       "turnover_oku_before": 0.47,
-      "current_market_cap_oku": 58.31
+      "current_market_cap_oku": 56.51
     },
     {
       "code": "3647",
-      "name": "アスリナ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3463,11 +3607,11 @@
       "after_3d_pct": -1.79,
       "after_5d_pct": -1.79,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 20.3
+      "current_market_cap_oku": 20.08
     },
     {
       "code": "3349",
-      "name": "コスモス薬品",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3479,11 +3623,11 @@
       "after_3d_pct": 1.03,
       "after_5d_pct": 2.36,
       "turnover_oku_before": 20.32,
-      "current_market_cap_oku": 4711.84
+      "current_market_cap_oku": 4618.32
     },
     {
       "code": "3297",
-      "name": "東武住販",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3495,11 +3639,11 @@
       "after_3d_pct": 72.04,
       "after_5d_pct": 71.96,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 53.57
+      "current_market_cap_oku": 53.6
     },
     {
       "code": "3267",
-      "name": "フィル・カンパニー",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3511,11 +3655,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": -1.93,
       "turnover_oku_before": 0.14,
-      "current_market_cap_oku": 28.31
+      "current_market_cap_oku": 28.2
     },
     {
       "code": "3236",
-      "name": "プロパスト",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3527,11 +3671,11 @@
       "after_3d_pct": 14.34,
       "after_5d_pct": 13.24,
       "turnover_oku_before": 0.39,
-      "current_market_cap_oku": 88.91
+      "current_market_cap_oku": 88.26
     },
     {
       "code": "3087",
-      "name": "ドトール・日レスホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3543,11 +3687,11 @@
       "after_3d_pct": 4.85,
       "after_5d_pct": 8.08,
       "turnover_oku_before": 5.37,
-      "current_market_cap_oku": 1769.35
+      "current_market_cap_oku": 1765.21
     },
     {
       "code": "3086",
-      "name": "Ｊ．フロント　リテイリング",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3559,11 +3703,11 @@
       "after_3d_pct": -2.07,
       "after_5d_pct": -1.67,
       "turnover_oku_before": 44.74,
-      "current_market_cap_oku": 7250.48
+      "current_market_cap_oku": 6919.41
     },
     {
       "code": "3080",
-      "name": "ジェーソン",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3575,11 +3719,11 @@
       "after_3d_pct": -1.78,
       "after_5d_pct": -2.02,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 106.47
+      "current_market_cap_oku": 106.59
     },
     {
       "code": "2791",
-      "name": "大黒天物産",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3591,11 +3735,11 @@
       "after_3d_pct": -8.94,
       "after_5d_pct": -5.48,
       "turnover_oku_before": 1.38,
-      "current_market_cap_oku": 492.87
+      "current_market_cap_oku": 489.52
     },
     {
       "code": "2769",
-      "name": "ヴィレッジヴァンガードコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3607,11 +3751,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 62.97
+      "current_market_cap_oku": 62.89
     },
     {
       "code": "2736",
-      "name": "フェスタリアホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3623,11 +3767,11 @@
       "after_3d_pct": 0.67,
       "after_5d_pct": 0.5,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 21.76
+      "current_market_cap_oku": 21.84
     },
     {
       "code": "2668",
-      "name": "タビオ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3639,11 +3783,11 @@
       "after_3d_pct": 1.64,
       "after_5d_pct": 0.7,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 87.39
+      "current_market_cap_oku": 87.53
     },
     {
       "code": "2379",
-      "name": "ディップ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3655,11 +3799,11 @@
       "after_3d_pct": -5.62,
       "after_5d_pct": -13.68,
       "turnover_oku_before": 3.78,
-      "current_market_cap_oku": 774.76
+      "current_market_cap_oku": 761.68
     },
     {
       "code": "2338",
-      "name": "クオンタムソリューションズ",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3671,11 +3815,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": -0.99,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 62.75
+      "current_market_cap_oku": 61.16
     },
     {
       "code": "2164",
-      "name": "地域新聞社",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3687,11 +3831,11 @@
       "after_3d_pct": -2.02,
       "after_5d_pct": -3.03,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 18.44
+      "current_market_cap_oku": 18.65
     },
     {
       "code": "1419",
-      "name": "タマホーム",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3703,11 +3847,11 @@
       "after_3d_pct": 0.32,
       "after_5d_pct": -0.64,
       "turnover_oku_before": 1.9,
-      "current_market_cap_oku": 577.73
+      "current_market_cap_oku": 567.3
     },
     {
       "code": "1401",
-      "name": "エムビーエス",
+      "name": "",
       "scheduled_date": "2026-10-13",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3719,11 +3863,11 @@
       "after_3d_pct": -2.48,
       "after_5d_pct": -4.49,
       "turnover_oku_before": 0.17,
-      "current_market_cap_oku": 112.92
+      "current_market_cap_oku": 113.89
     },
     {
       "code": "9982",
-      "name": "タキヒヨー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3735,11 +3879,11 @@
       "after_3d_pct": 1.37,
       "after_5d_pct": 0.47,
       "turnover_oku_before": 0.09,
-      "current_market_cap_oku": 238.72
+      "current_market_cap_oku": 239.48
     },
     {
       "code": "9974",
-      "name": "ベルク",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3751,11 +3895,11 @@
       "after_3d_pct": -6.17,
       "after_5d_pct": -5.25,
       "turnover_oku_before": 2.31,
-      "current_market_cap_oku": 1418.58
+      "current_market_cap_oku": 1379.01
     },
     {
       "code": "9972",
-      "name": "アルテック",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3767,11 +3911,11 @@
       "after_3d_pct": -4.24,
       "after_5d_pct": -4.24,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 34.84
+      "current_market_cap_oku": 33.87
     },
     {
       "code": "9835",
-      "name": "ジュンテンドー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3783,11 +3927,11 @@
       "after_3d_pct": 2.74,
       "after_5d_pct": 0.59,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 40.55
+      "current_market_cap_oku": 40.39
     },
     {
       "code": "9740",
-      "name": "セントラル警備保障",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3799,11 +3943,27 @@
       "after_3d_pct": -1.2,
       "after_5d_pct": -0.39,
       "turnover_oku_before": 0.54,
-      "current_market_cap_oku": 418.19
+      "current_market_cap_oku": 410.21
+    },
+    {
+      "code": "9647",
+      "name": "",
+      "scheduled_date": "2026-10-09",
+      "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+      "baseline_date": "2026-10-08",
+      "after_1d_date": "2026-10-13",
+      "after_3d_date": "2026-10-15",
+      "after_5d_date": "2026-10-19",
+      "after_1d_pct": -0.3,
+      "after_3d_pct": -1.34,
+      "after_5d_pct": -0.6,
+      "turnover_oku_before": 0.05,
+      "current_market_cap_oku": 34.09
     },
     {
       "code": "9381",
-      "name": "エーアイテイー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3815,11 +3975,11 @@
       "after_3d_pct": 3.32,
       "after_5d_pct": 4.25,
       "turnover_oku_before": 0.97,
-      "current_market_cap_oku": 537.3
+      "current_market_cap_oku": 539.88
     },
     {
       "code": "9313",
-      "name": "丸八倉庫",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3831,11 +3991,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 1.63,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 55.21
+      "current_market_cap_oku": 55.32
     },
     {
       "code": "9270",
-      "name": "バリュエンスホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3847,11 +4007,11 @@
       "after_3d_pct": 10.38,
       "after_5d_pct": 7.07,
       "turnover_oku_before": 0.97,
-      "current_market_cap_oku": 156.5
+      "current_market_cap_oku": 153.46
     },
     {
       "code": "8908",
-      "name": "毎日コムネット",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3863,11 +4023,11 @@
       "after_3d_pct": 1.98,
       "after_5d_pct": 3.38,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 147.43
+      "current_market_cap_oku": 147.08
     },
     {
       "code": "8570",
-      "name": "イオンフィナンシャルサービス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3879,11 +4039,11 @@
       "after_3d_pct": 0.17,
       "after_5d_pct": 0.61,
       "turnover_oku_before": 12.08,
-      "current_market_cap_oku": 2903.71
+      "current_market_cap_oku": 2883.2
     },
     {
       "code": "8200",
-      "name": "リンガーハット",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3895,11 +4055,11 @@
       "after_3d_pct": 4.86,
       "after_5d_pct": 4.29,
       "turnover_oku_before": 1.18,
-      "current_market_cap_oku": 667.83
+      "current_market_cap_oku": 662.39
     },
     {
       "code": "8008",
-      "name": "ヨンドシーホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3911,11 +4071,11 @@
       "after_3d_pct": -3.4,
       "after_5d_pct": -4.21,
       "turnover_oku_before": 1.98,
-      "current_market_cap_oku": 414.82
+      "current_market_cap_oku": 408.37
     },
     {
       "code": "7888",
-      "name": "三光合成",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3927,11 +4087,11 @@
       "after_3d_pct": -9.17,
       "after_5d_pct": -6.71,
       "turnover_oku_before": 1.33,
-      "current_market_cap_oku": 237.77
+      "current_market_cap_oku": 239.6
     },
     {
       "code": "7713",
-      "name": "シグマ光機",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3943,11 +4103,11 @@
       "after_3d_pct": 32.12,
       "after_5d_pct": 30.77,
       "turnover_oku_before": 1.65,
-      "current_market_cap_oku": 190.86
+      "current_market_cap_oku": 207.22
     },
     {
       "code": "7673",
-      "name": "ダイコー通産",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3963,7 +4123,7 @@
     },
     {
       "code": "7603",
-      "name": "ジーイエット",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3975,11 +4135,11 @@
       "after_3d_pct": -3.12,
       "after_5d_pct": -3.12,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 17.35
+      "current_market_cap_oku": 18.31
     },
     {
       "code": "7427",
-      "name": "エコートレーディング",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -3991,11 +4151,11 @@
       "after_3d_pct": -0.85,
       "after_5d_pct": -0.73,
       "turnover_oku_before": 0.1,
-      "current_market_cap_oku": 48.39
+      "current_market_cap_oku": 48.2
     },
     {
       "code": "6814",
-      "name": "古野電気",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4007,11 +4167,11 @@
       "after_3d_pct": 0.13,
       "after_5d_pct": 9.26,
       "turnover_oku_before": 34.85,
-      "current_market_cap_oku": 2443.65
+      "current_market_cap_oku": 2405.71
     },
     {
       "code": "6668",
-      "name": "アドテック　プラズマ　テクノロジー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4023,11 +4183,11 @@
       "after_3d_pct": 8.8,
       "after_5d_pct": 11.16,
       "turnover_oku_before": 6.67,
-      "current_market_cap_oku": 319.7
+      "current_market_cap_oku": 331.22
     },
     {
       "code": "6506",
-      "name": "安川電機",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4039,11 +4199,11 @@
       "after_3d_pct": -10.75,
       "after_5d_pct": -8.69,
       "turnover_oku_before": 169.79,
-      "current_market_cap_oku": 9674.49
+      "current_market_cap_oku": 9928.74
     },
     {
       "code": "6289",
-      "name": "技研製作所",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4055,11 +4215,11 @@
       "after_3d_pct": 3.98,
       "after_5d_pct": 3.1,
       "turnover_oku_before": 1.44,
-      "current_market_cap_oku": 483.48
+      "current_market_cap_oku": 481.7
     },
     {
       "code": "6264",
-      "name": "マルマエ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4071,11 +4231,11 @@
       "after_3d_pct": -4.99,
       "after_5d_pct": -7.49,
       "turnover_oku_before": 11.38,
-      "current_market_cap_oku": 391.7
+      "current_market_cap_oku": 407.47
     },
     {
       "code": "6136",
-      "name": "オーエスジー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4087,11 +4247,11 @@
       "after_3d_pct": 2.51,
       "after_5d_pct": 5.38,
       "turnover_oku_before": 13.55,
-      "current_market_cap_oku": 2859.6
+      "current_market_cap_oku": 2897.38
     },
     {
       "code": "5900",
-      "name": "ダイケン",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4103,11 +4263,11 @@
       "after_3d_pct": -0.35,
       "after_5d_pct": -1.97,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 45.02
+      "current_market_cap_oku": 44.43
     },
     {
       "code": "5271",
-      "name": "トーヨーアサノ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4119,11 +4279,11 @@
       "after_3d_pct": -1.06,
       "after_5d_pct": 0.48,
       "turnover_oku_before": 0.04,
-      "current_market_cap_oku": 29.57
+      "current_market_cap_oku": 30.24
     },
     {
       "code": "4992",
-      "name": "北興化学工業",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4135,11 +4295,11 @@
       "after_3d_pct": -11.57,
       "after_5d_pct": -8.68,
       "turnover_oku_before": 2.03,
-      "current_market_cap_oku": 439.57
+      "current_market_cap_oku": 438.33
     },
     {
       "code": "4760",
-      "name": "アルファ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4151,11 +4311,11 @@
       "after_3d_pct": -3.05,
       "after_5d_pct": -3.38,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 8.94
+      "current_market_cap_oku": 9.16
     },
     {
       "code": "4735",
-      "name": "京進",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4167,11 +4327,11 @@
       "after_3d_pct": 2.52,
       "after_5d_pct": 2.16,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 18.75
+      "current_market_cap_oku": 18.52
     },
     {
       "code": "4645",
-      "name": "市進ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4183,11 +4343,11 @@
       "after_3d_pct": 1.37,
       "after_5d_pct": 0.23,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 34.15
+      "current_market_cap_oku": 34.24
     },
     {
       "code": "4443",
-      "name": "Ｓａｎｓａｎ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4199,11 +4359,11 @@
       "after_3d_pct": -10.78,
       "after_5d_pct": -2.77,
       "turnover_oku_before": 22.49,
-      "current_market_cap_oku": 2270.26
+      "current_market_cap_oku": 2211.35
     },
     {
       "code": "4440",
-      "name": "ヴィッツ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4215,11 +4375,11 @@
       "after_3d_pct": -21.55,
       "after_5d_pct": -21.97,
       "turnover_oku_before": 3.06,
-      "current_market_cap_oku": 62.79
+      "current_market_cap_oku": 60.63
     },
     {
       "code": "4430",
-      "name": "東海ソフト",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4231,11 +4391,11 @@
       "after_3d_pct": -1.68,
       "after_5d_pct": -1.39,
       "turnover_oku_before": 0.13,
-      "current_market_cap_oku": 74.22
+      "current_market_cap_oku": 73.89
     },
     {
       "code": "4187",
-      "name": "大阪有機化学工業",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4247,11 +4407,11 @@
       "after_3d_pct": 7.11,
       "after_5d_pct": 6.03,
       "turnover_oku_before": 8.25,
-      "current_market_cap_oku": 1012.89
+      "current_market_cap_oku": 1021.03
     },
     {
       "code": "3996",
-      "name": "サインポスト",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4263,11 +4423,11 @@
       "after_3d_pct": 14.15,
       "after_5d_pct": 25.47,
       "turnover_oku_before": 0.07,
-      "current_market_cap_oku": 28.05
+      "current_market_cap_oku": 27.15
     },
     {
       "code": "3815",
-      "name": "メディア工房",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4279,11 +4439,11 @@
       "after_3d_pct": -0.93,
       "after_5d_pct": -0.7,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 53.88
+      "current_market_cap_oku": 55.11
     },
     {
       "code": "3627",
-      "name": "テクミラホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4295,11 +4455,11 @@
       "after_3d_pct": -2.23,
       "after_5d_pct": -3.72,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 25.95
+      "current_market_cap_oku": 26.07
     },
     {
       "code": "3501",
-      "name": "ＳＵＭＩＮＯＥ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4311,11 +4471,11 @@
       "after_3d_pct": -2.49,
       "after_5d_pct": -1.29,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 148.45
+      "current_market_cap_oku": 147.26
     },
     {
       "code": "3353",
-      "name": "メディカル一光グループ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4327,11 +4487,11 @@
       "after_3d_pct": -0.32,
       "after_5d_pct": -0.39,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 104.12
+      "current_market_cap_oku": 103.56
     },
     {
       "code": "3201",
-      "name": "日本毛織",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4343,11 +4503,11 @@
       "after_3d_pct": 9.11,
       "after_5d_pct": 9.05,
       "turnover_oku_before": 1.19,
-      "current_market_cap_oku": 1248.59
+      "current_market_cap_oku": 1225.15
     },
     {
       "code": "3063",
-      "name": "ジェイグループホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4359,11 +4519,11 @@
       "after_3d_pct": -3.16,
       "after_5d_pct": -1.9,
       "turnover_oku_before": 0.18,
-      "current_market_cap_oku": 140.09
+      "current_market_cap_oku": 138.96
     },
     {
       "code": "3048",
-      "name": "ビックカメラ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4375,11 +4535,11 @@
       "after_3d_pct": 7.63,
       "after_5d_pct": 8.34,
       "turnover_oku_before": 11.12,
-      "current_market_cap_oku": 3021.75
+      "current_market_cap_oku": 2966.95
     },
     {
       "code": "3046",
-      "name": "ジンズホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4391,11 +4551,11 @@
       "after_3d_pct": 2.5,
       "after_5d_pct": 7.33,
       "turnover_oku_before": 10.22,
-      "current_market_cap_oku": 1808.97
+      "current_market_cap_oku": 1722.6
     },
     {
       "code": "2999",
-      "name": "ホームポジション",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4407,11 +4567,11 @@
       "after_3d_pct": -3.88,
       "after_5d_pct": -2.91,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 47.45
+      "current_market_cap_oku": 47.82
     },
     {
       "code": "2747",
-      "name": "北雄ラッキー",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4427,7 +4587,7 @@
     },
     {
       "code": "2735",
-      "name": "ワッツ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4439,11 +4599,11 @@
       "after_3d_pct": 6.7,
       "after_5d_pct": 6.28,
       "turnover_oku_before": 0.28,
-      "current_market_cap_oku": 92.39
+      "current_market_cap_oku": 90.96
     },
     {
       "code": "2722",
-      "name": "ＩＫホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4455,11 +4615,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": -0.28,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 23.29
+      "current_market_cap_oku": 23.14
     },
     {
       "code": "2698",
-      "name": "キャンドゥ",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4471,11 +4631,11 @@
       "after_3d_pct": -2.02,
       "after_5d_pct": -0.47,
       "turnover_oku_before": 0.31,
-      "current_market_cap_oku": 493.81
+      "current_market_cap_oku": 489.01
     },
     {
       "code": "2687",
-      "name": "シー・ヴイ・エス・ベイエリア",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4487,11 +4647,11 @@
       "after_3d_pct": -2.26,
       "after_5d_pct": -1.85,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 23.2
+      "current_market_cap_oku": 23.1
     },
     {
       "code": "2669",
-      "name": "カネ美食品",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4503,11 +4663,11 @@
       "after_3d_pct": -0.13,
       "after_5d_pct": 0.51,
       "turnover_oku_before": 0.17,
-      "current_market_cap_oku": 363.5
+      "current_market_cap_oku": 361.61
     },
     {
       "code": "2157",
-      "name": "コシダカホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4519,11 +4679,11 @@
       "after_3d_pct": -4.27,
       "after_5d_pct": -5.39,
       "turnover_oku_before": 5.48,
-      "current_market_cap_oku": 821.28
+      "current_market_cap_oku": 809.67
     },
     {
       "code": "1997",
-      "name": "暁飯島工業",
+      "name": "",
       "scheduled_date": "2026-10-09",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4535,11 +4695,11 @@
       "after_3d_pct": -1.63,
       "after_5d_pct": -1.52,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 79.66
+      "current_market_cap_oku": 80.77
     },
     {
       "code": "9983",
-      "name": "ファーストリテイリング",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4551,11 +4711,11 @@
       "after_3d_pct": 1.42,
       "after_5d_pct": 1.07,
       "turnover_oku_before": 819.66,
-      "current_market_cap_oku": 236414.45
+      "current_market_cap_oku": 231289.68
     },
     {
       "code": "9946",
-      "name": "ミニストップ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4567,11 +4727,11 @@
       "after_3d_pct": -1.45,
       "after_5d_pct": -1.9,
       "turnover_oku_before": 0.39,
-      "current_market_cap_oku": 514.02
+      "current_market_cap_oku": 509.08
     },
     {
       "code": "9903",
-      "name": "カンセキ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4583,11 +4743,11 @@
       "after_3d_pct": -3.66,
       "after_5d_pct": -4.66,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 59.95
+      "current_market_cap_oku": 59.65
     },
     {
       "code": "9765",
-      "name": "オオバ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4599,11 +4759,11 @@
       "after_3d_pct": 0.09,
       "after_5d_pct": 2.4,
       "turnover_oku_before": 0.14,
-      "current_market_cap_oku": 171.88
+      "current_market_cap_oku": 170.56
     },
     {
       "code": "9720",
-      "name": "ホテル、ニューグランド",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4615,11 +4775,11 @@
       "after_3d_pct": -1.67,
       "after_5d_pct": -1.21,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 68.36
+      "current_market_cap_oku": 69.42
     },
     {
       "code": "9716",
-      "name": "乃村工藝社",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4631,11 +4791,11 @@
       "after_3d_pct": 4.27,
       "after_5d_pct": 5.44,
       "turnover_oku_before": 3.45,
-      "current_market_cap_oku": 1437.08
+      "current_market_cap_oku": 1412.52
     },
     {
       "code": "9414",
-      "name": "日本ＢＳ放送",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4647,11 +4807,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 0.74,
       "turnover_oku_before": 0.31,
-      "current_market_cap_oku": 172.1
+      "current_market_cap_oku": 170.31
     },
     {
       "code": "8278",
-      "name": "フジ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4663,11 +4823,11 @@
       "after_3d_pct": -4.29,
       "after_5d_pct": -2.93,
       "turnover_oku_before": 1.75,
-      "current_market_cap_oku": 1769.18
+      "current_market_cap_oku": 1732.77
     },
     {
       "code": "8203",
-      "name": "ＭｒＭａｘＨＤ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4679,11 +4839,11 @@
       "after_3d_pct": -0.7,
       "after_5d_pct": 0.7,
       "turnover_oku_before": 0.63,
-      "current_market_cap_oku": 239.18
+      "current_market_cap_oku": 236.51
     },
     {
       "code": "8194",
-      "name": "ライフコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4695,11 +4855,11 @@
       "after_3d_pct": -10.08,
       "after_5d_pct": -7.66,
       "turnover_oku_before": 4.75,
-      "current_market_cap_oku": 2426.81
+      "current_market_cap_oku": 2357.6
     },
     {
       "code": "8125",
-      "name": "ワキタ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4711,11 +4871,11 @@
       "after_3d_pct": -2.52,
       "after_5d_pct": -0.48,
       "turnover_oku_before": 2.7,
-      "current_market_cap_oku": 973.57
+      "current_market_cap_oku": 970.09
     },
     {
       "code": "8016",
-      "name": "オンワードホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4727,11 +4887,11 @@
       "after_3d_pct": 5.12,
       "after_5d_pct": 7.97,
       "turnover_oku_before": 3.46,
-      "current_market_cap_oku": 1064.35
+      "current_market_cap_oku": 1035.73
     },
     {
       "code": "7649",
-      "name": "スギホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4743,11 +4903,11 @@
       "after_3d_pct": -2.05,
       "after_5d_pct": 3.54,
       "turnover_oku_before": 21.01,
-      "current_market_cap_oku": 5139.78
+      "current_market_cap_oku": 5141.64
     },
     {
       "code": "7544",
-      "name": "スリーエフ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4759,11 +4919,11 @@
       "after_3d_pct": -1.08,
       "after_5d_pct": -0.9,
       "turnover_oku_before": 0.0,
-      "current_market_cap_oku": 40.52
+      "current_market_cap_oku": 40.75
     },
     {
       "code": "7513",
-      "name": "コジマ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4775,11 +4935,11 @@
       "after_3d_pct": 0.35,
       "after_5d_pct": 1.18,
       "turnover_oku_before": 2.5,
-      "current_market_cap_oku": 1087.67
+      "current_market_cap_oku": 1053.77
     },
     {
       "code": "7487",
-      "name": "小津産業",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4791,11 +4951,11 @@
       "after_3d_pct": 0.59,
       "after_5d_pct": -0.05,
       "turnover_oku_before": 0.07,
-      "current_market_cap_oku": 159.23
+      "current_market_cap_oku": 157.46
     },
     {
       "code": "6323",
-      "name": "ローツェ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4807,11 +4967,11 @@
       "after_3d_pct": 12.23,
       "after_5d_pct": -0.45,
       "turnover_oku_before": 74.74,
-      "current_market_cap_oku": 4815.33
+      "current_market_cap_oku": 4970.55
     },
     {
       "code": "4825",
-      "name": "ウェザーニューズ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4823,11 +4983,11 @@
       "after_3d_pct": -4.13,
       "after_5d_pct": -2.86,
       "turnover_oku_before": 3.46,
-      "current_market_cap_oku": 788.9
+      "current_market_cap_oku": 776.91
     },
     {
       "code": "4763",
-      "name": "クリーク・アンド・リバー社",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4839,11 +4999,11 @@
       "after_3d_pct": -4.24,
       "after_5d_pct": -3.84,
       "turnover_oku_before": 0.38,
-      "current_market_cap_oku": 304.29
+      "current_market_cap_oku": 299.21
     },
     {
       "code": "4728",
-      "name": "トーセ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4855,11 +5015,11 @@
       "after_3d_pct": -2.16,
       "after_5d_pct": -2.01,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 47.22
+      "current_market_cap_oku": 47.14
     },
     {
       "code": "4361",
-      "name": "川口化学工業",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4871,11 +5031,11 @@
       "after_3d_pct": 5.77,
       "after_5d_pct": 4.35,
       "turnover_oku_before": 0.15,
-      "current_market_cap_oku": 18.74
+      "current_market_cap_oku": 18.76
     },
     {
       "code": "3907",
-      "name": "シリコンスタジオ",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4887,11 +5047,11 @@
       "after_3d_pct": -2.05,
       "after_5d_pct": -5.44,
       "turnover_oku_before": 2.54,
-      "current_market_cap_oku": 24.02
+      "current_market_cap_oku": 24.4
     },
     {
       "code": "3490",
-      "name": "アズ企画設計",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4907,7 +5067,7 @@
     },
     {
       "code": "3382",
-      "name": "セブン＆アイ・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4919,11 +5079,11 @@
       "after_3d_pct": 1.78,
       "after_5d_pct": 4.14,
       "turnover_oku_before": 144.81,
-      "current_market_cap_oku": 50181.9
+      "current_market_cap_oku": 49229.72
     },
     {
       "code": "2809",
-      "name": "キユーピー",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4935,11 +5095,11 @@
       "after_3d_pct": -1.9,
       "after_5d_pct": 1.12,
       "turnover_oku_before": 24.13,
-      "current_market_cap_oku": 6620.33
+      "current_market_cap_oku": 6369.23
     },
     {
       "code": "2341",
-      "name": "アルバイトタイムス",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4955,7 +5115,7 @@
     },
     {
       "code": "2303",
-      "name": "ドーン",
+      "name": "",
       "scheduled_date": "2026-10-08",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4971,7 +5131,7 @@
     },
     {
       "code": "9846",
-      "name": "天満屋ストア",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4983,11 +5143,11 @@
       "after_3d_pct": -0.61,
       "after_5d_pct": -1.43,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 112.32
+      "current_market_cap_oku": 112.09
     },
     {
       "code": "8166",
-      "name": "タカキュー",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -4999,11 +5159,11 @@
       "after_3d_pct": -2.56,
       "after_5d_pct": -3.85,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 27.08
+      "current_market_cap_oku": 27.5
     },
     {
       "code": "6255",
-      "name": "エヌ・ピー・シー",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5015,11 +5175,11 @@
       "after_3d_pct": -10.61,
       "after_5d_pct": -14.88,
       "turnover_oku_before": 3.91,
-      "current_market_cap_oku": 117.73
+      "current_market_cap_oku": 119.2
     },
     {
       "code": "6093",
-      "name": "ミトラグループ",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5031,11 +5191,11 @@
       "after_3d_pct": -4.94,
       "after_5d_pct": -5.56,
       "turnover_oku_before": 0.2,
-      "current_market_cap_oku": 60.65
+      "current_market_cap_oku": 61.09
     },
     {
       "code": "5932",
-      "name": "三協立山",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5047,11 +5207,11 @@
       "after_3d_pct": 18.71,
       "after_5d_pct": 17.14,
       "turnover_oku_before": 0.58,
-      "current_market_cap_oku": 246.91
+      "current_market_cap_oku": 247.54
     },
     {
       "code": "3391",
-      "name": "ツルハホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5063,11 +5223,11 @@
       "after_3d_pct": -0.42,
       "after_5d_pct": 2.38,
       "turnover_oku_before": 36.45,
-      "current_market_cap_oku": 11367.47
+      "current_market_cap_oku": 11002.02
     },
     {
       "code": "2918",
-      "name": "わらべや日洋ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5079,11 +5239,11 @@
       "after_3d_pct": -0.87,
       "after_5d_pct": -0.83,
       "turnover_oku_before": 3.15,
-      "current_market_cap_oku": 485.83
+      "current_market_cap_oku": 480.61
     },
     {
       "code": "2670",
-      "name": "エービーシー・マート",
+      "name": "",
       "scheduled_date": "2026-10-07",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5095,11 +5255,11 @@
       "after_3d_pct": 3.12,
       "after_5d_pct": 4.5,
       "turnover_oku_before": 27.06,
-      "current_market_cap_oku": 8258.01
+      "current_market_cap_oku": 7983.16
     },
     {
       "code": "8011",
-      "name": "三陽商会",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5111,11 +5271,11 @@
       "after_3d_pct": -3.47,
       "after_5d_pct": -4.39,
       "turnover_oku_before": 2.06,
-      "current_market_cap_oku": 313.82
+      "current_market_cap_oku": 310.38
     },
     {
       "code": "6496",
-      "name": "中北製作所",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5127,11 +5287,11 @@
       "after_3d_pct": -13.88,
       "after_5d_pct": -13.62,
       "turnover_oku_before": 0.66,
-      "current_market_cap_oku": 155.17
+      "current_market_cap_oku": 153.94
     },
     {
       "code": "6469",
-      "name": "放電精密加工研究所",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5143,11 +5303,11 @@
       "after_3d_pct": -7.98,
       "after_5d_pct": -6.54,
       "turnover_oku_before": 2.94,
-      "current_market_cap_oku": 219.81
+      "current_market_cap_oku": 219.49
     },
     {
       "code": "5243",
-      "name": "ｎｏｔｅ",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5159,11 +5319,11 @@
       "after_3d_pct": -19.59,
       "after_5d_pct": -25.93,
       "turnover_oku_before": 23.37,
-      "current_market_cap_oku": 495.85
+      "current_market_cap_oku": 470.85
     },
     {
       "code": "3396",
-      "name": "フェリシモ",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5175,11 +5335,11 @@
       "after_3d_pct": -1.28,
       "after_5d_pct": -1.98,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 59.62
+      "current_market_cap_oku": 59.4
     },
     {
       "code": "2734",
-      "name": "サーラコーポレーション",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5191,11 +5351,11 @@
       "after_3d_pct": -5.82,
       "after_5d_pct": -6.42,
       "turnover_oku_before": 1.32,
-      "current_market_cap_oku": 652.38
+      "current_market_cap_oku": 637.73
     },
     {
       "code": "2726",
-      "name": "パルグループホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5207,11 +5367,11 @@
       "after_3d_pct": 0.99,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 11.41,
-      "current_market_cap_oku": 2422.51
+      "current_market_cap_oku": 2357.03
     },
     {
       "code": "2659",
-      "name": "サンエー",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5223,11 +5383,11 @@
       "after_3d_pct": -4.36,
       "after_5d_pct": -5.92,
       "turnover_oku_before": 6.25,
-      "current_market_cap_oku": 1988.63
+      "current_market_cap_oku": 1948.1
     },
     {
       "code": "1377",
-      "name": "サカタのタネ",
+      "name": "",
       "scheduled_date": "2026-10-06",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5239,11 +5399,11 @@
       "after_3d_pct": -0.47,
       "after_5d_pct": -1.18,
       "turnover_oku_before": 6.65,
-      "current_market_cap_oku": 1760.16
+      "current_market_cap_oku": 1751.81
     },
     {
       "code": "9793",
-      "name": "ダイセキ",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5255,11 +5415,11 @@
       "after_3d_pct": 2.01,
       "after_5d_pct": 1.72,
       "turnover_oku_before": 5.43,
-      "current_market_cap_oku": 1596.15
+      "current_market_cap_oku": 1586.69
     },
     {
       "code": "9558",
-      "name": "ジャパニアス",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5271,11 +5431,11 @@
       "after_3d_pct": 0.45,
       "after_5d_pct": 1.21,
       "turnover_oku_before": 0.16,
-      "current_market_cap_oku": 74.72
+      "current_market_cap_oku": 74.28
     },
     {
       "code": "8923",
-      "name": "トーセイ",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5287,11 +5447,11 @@
       "after_3d_pct": -6.12,
       "after_5d_pct": -1.91,
       "turnover_oku_before": 3.73,
-      "current_market_cap_oku": 1676.27
+      "current_market_cap_oku": 1636.49
     },
     {
       "code": "7679",
-      "name": "薬王堂ホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5303,11 +5463,11 @@
       "after_3d_pct": -3.53,
       "after_5d_pct": -3.53,
       "turnover_oku_before": 1.1,
-      "current_market_cap_oku": 276.4
+      "current_market_cap_oku": 272.7
     },
     {
       "code": "7630",
-      "name": "壱番屋",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5319,11 +5479,11 @@
       "after_3d_pct": -6.3,
       "after_5d_pct": -4.38,
       "turnover_oku_before": 5.43,
-      "current_market_cap_oku": 1979.41
+      "current_market_cap_oku": 1977.82
     },
     {
       "code": "6474",
-      "name": "不二越",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5335,11 +5495,11 @@
       "after_3d_pct": 1.24,
       "after_5d_pct": 3.91,
       "turnover_oku_before": 4.31,
-      "current_market_cap_oku": 1073.46
+      "current_market_cap_oku": 1096.35
     },
     {
       "code": "3612",
-      "name": "ワールド",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5351,11 +5511,11 @@
       "after_3d_pct": 1.63,
       "after_5d_pct": 2.93,
       "turnover_oku_before": 4.41,
-      "current_market_cap_oku": 1121.35
+      "current_market_cap_oku": 1100.75
     },
     {
       "code": "3498",
-      "name": "霞ヶ関キャピタル",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5367,11 +5527,11 @@
       "after_3d_pct": 1.87,
       "after_5d_pct": 0.94,
       "turnover_oku_before": 17.46,
-      "current_market_cap_oku": 1496.21
+      "current_market_cap_oku": 1456.9
     },
     {
       "code": "3377",
-      "name": "バイク王＆カンパニー",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5383,11 +5543,11 @@
       "after_3d_pct": 1.95,
       "after_5d_pct": -0.98,
       "turnover_oku_before": 0.2,
-      "current_market_cap_oku": 62.15
+      "current_market_cap_oku": 61.43
     },
     {
       "code": "3186",
-      "name": "ネクステージ",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5399,11 +5559,11 @@
       "after_3d_pct": -6.63,
       "after_5d_pct": -5.07,
       "turnover_oku_before": 21.28,
-      "current_market_cap_oku": 1919.82
+      "current_market_cap_oku": 1894.74
     },
     {
       "code": "3148",
-      "name": "クリエイトＳＤホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5415,11 +5575,11 @@
       "after_3d_pct": -4.95,
       "after_5d_pct": -3.09,
       "turnover_oku_before": 3.11,
-      "current_market_cap_oku": 2160.95
+      "current_market_cap_oku": 2109.26
     },
     {
       "code": "2789",
-      "name": "カルラ",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5431,11 +5591,11 @@
       "after_3d_pct": -1.85,
       "after_5d_pct": -1.85,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 27.38
+      "current_market_cap_oku": 27.27
     },
     {
       "code": "1376",
-      "name": "カネコ種苗",
+      "name": "",
       "scheduled_date": "2026-10-05",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5447,11 +5607,11 @@
       "after_3d_pct": -2.86,
       "after_5d_pct": -1.56,
       "turnover_oku_before": 0.28,
-      "current_market_cap_oku": 162.3
+      "current_market_cap_oku": 161.42
     },
     {
       "code": "9872",
-      "name": "北恵",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5463,11 +5623,11 @@
       "after_3d_pct": 0.1,
       "after_5d_pct": 0.21,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 81.34
+      "current_market_cap_oku": 81.52
     },
     {
       "code": "8931",
-      "name": "和田興産",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5479,11 +5639,11 @@
       "after_3d_pct": -2.96,
       "after_5d_pct": -4.62,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 126.38
+      "current_market_cap_oku": 125.61
     },
     {
       "code": "7965",
-      "name": "象印マホービン",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5495,11 +5655,11 @@
       "after_3d_pct": -0.28,
       "after_5d_pct": -1.11,
       "turnover_oku_before": 2.18,
-      "current_market_cap_oku": 925.13
+      "current_market_cap_oku": 905.44
     },
     {
       "code": "7611",
-      "name": "ハイデイ日高",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5511,11 +5671,11 @@
       "after_3d_pct": 1.4,
       "after_5d_pct": 2.35,
       "turnover_oku_before": 3.97,
-      "current_market_cap_oku": 1201.9
+      "current_market_cap_oku": 1203.65
     },
     {
       "code": "6664",
-      "name": "オプトエレクトロニクス",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5527,11 +5687,11 @@
       "after_3d_pct": 3.94,
       "after_5d_pct": -1.18,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 31.2
+      "current_market_cap_oku": 30.9
     },
     {
       "code": "6279",
-      "name": "瑞光",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5543,11 +5703,11 @@
       "after_3d_pct": -4.95,
       "after_5d_pct": -5.37,
       "turnover_oku_before": 0.16,
-      "current_market_cap_oku": 221.21
+      "current_market_cap_oku": 218.35
     },
     {
       "code": "4394",
-      "name": "エクスモーション",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5559,11 +5719,11 @@
       "after_3d_pct": -13.78,
       "after_5d_pct": -11.85,
       "turnover_oku_before": 1.54,
-      "current_market_cap_oku": 35.58
+      "current_market_cap_oku": 35.52
     },
     {
       "code": "3321",
-      "name": "ミタチ産業",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5575,11 +5735,11 @@
       "after_3d_pct": -9.07,
       "after_5d_pct": -8.81,
       "turnover_oku_before": 1.16,
-      "current_market_cap_oku": 145.15
+      "current_market_cap_oku": 145.87
     },
     {
       "code": "3035",
-      "name": "ケイティケイ",
+      "name": "",
       "scheduled_date": "2026-10-02",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5591,11 +5751,11 @@
       "after_3d_pct": -8.25,
       "after_5d_pct": -9.25,
       "turnover_oku_before": 0.13,
-      "current_market_cap_oku": 40.12
+      "current_market_cap_oku": 40.01
     },
     {
       "code": "8276",
-      "name": "平和堂",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5607,11 +5767,11 @@
       "after_3d_pct": -2.28,
       "after_5d_pct": -3.52,
       "turnover_oku_before": 3.18,
-      "current_market_cap_oku": 1315.06
+      "current_market_cap_oku": 1286.37
     },
     {
       "code": "7545",
-      "name": "西松屋チェーン",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5623,11 +5783,11 @@
       "after_3d_pct": -1.22,
       "after_5d_pct": -3.11,
       "turnover_oku_before": 4.75,
-      "current_market_cap_oku": 1065.08
+      "current_market_cap_oku": 1046.01
     },
     {
       "code": "7447",
-      "name": "ナガイレーベン",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5639,11 +5799,11 @@
       "after_3d_pct": 5.15,
       "after_5d_pct": 3.06,
       "turnover_oku_before": 1.24,
-      "current_market_cap_oku": 494.69
+      "current_market_cap_oku": 484.85
     },
     {
       "code": "5942",
-      "name": "日本フイルコン",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5655,11 +5815,11 @@
       "after_3d_pct": 4.93,
       "after_5d_pct": 1.16,
       "turnover_oku_before": 0.68,
-      "current_market_cap_oku": 118.7
+      "current_market_cap_oku": 119.28
     },
     {
       "code": "3549",
-      "name": "クスリのアオキホールディングス",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5671,11 +5831,11 @@
       "after_3d_pct": 14.03,
       "after_5d_pct": 11.7,
       "turnover_oku_before": 13.98,
-      "current_market_cap_oku": 5247.03
+      "current_market_cap_oku": 4954.26
     },
     {
       "code": "2493",
-      "name": "イーサポートリンク",
+      "name": "",
       "scheduled_date": "2026-10-01",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5687,11 +5847,11 @@
       "after_3d_pct": -2.08,
       "after_5d_pct": -2.08,
       "turnover_oku_before": 0.05,
-      "current_market_cap_oku": 41.63
+      "current_market_cap_oku": 41.68
     },
     {
       "code": "9651",
-      "name": "日本プロセス",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5703,11 +5863,11 @@
       "after_3d_pct": -3.69,
       "after_5d_pct": -3.2,
       "turnover_oku_before": 0.46,
-      "current_market_cap_oku": 161.16
+      "current_market_cap_oku": 160.19
     },
     {
       "code": "9369",
-      "name": "キユーソー流通システム",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5719,11 +5879,11 @@
       "after_3d_pct": -0.62,
       "after_5d_pct": -0.48,
       "turnover_oku_before": 2.17,
-      "current_market_cap_oku": 1065.1
+      "current_market_cap_oku": 1009.17
     },
     {
       "code": "9265",
-      "name": "ヤマシタヘルスケアホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5735,11 +5895,11 @@
       "after_3d_pct": -4.04,
       "after_5d_pct": -4.04,
       "turnover_oku_before": 0.01,
-      "current_market_cap_oku": 65.21
+      "current_market_cap_oku": 65.49
     },
     {
       "code": "6083",
-      "name": "ＥＲＩホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5751,11 +5911,11 @@
       "after_3d_pct": -21.9,
       "after_5d_pct": -20.36,
       "turnover_oku_before": 0.98,
-      "current_market_cap_oku": 290.48
+      "current_market_cap_oku": 285.54
     },
     {
       "code": "3089",
-      "name": "テクノアルファ",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5767,11 +5927,11 @@
       "after_3d_pct": -8.64,
       "after_5d_pct": -7.64,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 15.59
+      "current_market_cap_oku": 15.41
     },
     {
       "code": "2975",
-      "name": "スター・マイカ・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5783,11 +5943,11 @@
       "after_3d_pct": -9.49,
       "after_5d_pct": -8.62,
       "turnover_oku_before": 4.36,
-      "current_market_cap_oku": 404.8
+      "current_market_cap_oku": 402.14
     },
     {
       "code": "2935",
-      "name": "ピックルスホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5799,11 +5959,11 @@
       "after_3d_pct": -2.68,
       "after_5d_pct": -2.34,
       "turnover_oku_before": 0.33,
-      "current_market_cap_oku": 143.05
+      "current_market_cap_oku": 142.79
     },
     {
       "code": "2685",
-      "name": "アンドエスティＨＤ",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5815,11 +5975,11 @@
       "after_3d_pct": -1.47,
       "after_5d_pct": -1.47,
       "turnover_oku_before": 6.19,
-      "current_market_cap_oku": 1373.49
+      "current_market_cap_oku": 1344.16
     },
     {
       "code": "2354",
-      "name": "ＹＥ　ＤＩＧＩＴＡＬ",
+      "name": "",
       "scheduled_date": "2026-09-30",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5831,11 +5991,11 @@
       "after_3d_pct": -2.69,
       "after_5d_pct": -4.89,
       "turnover_oku_before": 2.76,
-      "current_market_cap_oku": 142.36
+      "current_market_cap_oku": 141.64
     },
     {
       "code": "9976",
-      "name": "セキチュー",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5847,11 +6007,11 @@
       "after_3d_pct": -9.12,
       "after_5d_pct": -10.96,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 57.87
+      "current_market_cap_oku": 58.36
     },
     {
       "code": "9253",
-      "name": "スローガン",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5863,11 +6023,11 @@
       "after_3d_pct": -3.1,
       "after_5d_pct": -7.87,
       "turnover_oku_before": 0.03,
-      "current_market_cap_oku": 18.55
+      "current_market_cap_oku": 18.5
     },
     {
       "code": "8217",
-      "name": "オークワ",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5879,11 +6039,11 @@
       "after_3d_pct": -0.9,
       "after_5d_pct": -0.64,
       "turnover_oku_before": 2.66,
-      "current_market_cap_oku": 321.15
+      "current_market_cap_oku": 314.23
     },
     {
       "code": "7921",
-      "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5895,11 +6055,11 @@
       "after_3d_pct": 0.0,
       "after_5d_pct": 1.59,
       "turnover_oku_before": 1.01,
-      "current_market_cap_oku": 556.45
+      "current_market_cap_oku": 550.64
     },
     {
       "code": "7068",
-      "name": "フィードフォースグループ",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5911,11 +6071,11 @@
       "after_3d_pct": -8.5,
       "after_5d_pct": -6.37,
       "turnover_oku_before": 0.39,
-      "current_market_cap_oku": 115.89
+      "current_market_cap_oku": 113.49
     },
     {
       "code": "3607",
-      "name": "クラウディアホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5927,11 +6087,11 @@
       "after_3d_pct": -6.6,
       "after_5d_pct": -7.92,
       "turnover_oku_before": 0.25,
-      "current_market_cap_oku": 28.46
+      "current_market_cap_oku": 28.37
     },
     {
       "code": "3050",
-      "name": "ＤＣＭホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5943,11 +6103,11 @@
       "after_3d_pct": -5.15,
       "after_5d_pct": -4.83,
       "turnover_oku_before": 6.23,
-      "current_market_cap_oku": 2256.75
+      "current_market_cap_oku": 2201.3
     },
     {
       "code": "2792",
-      "name": "ハニーズホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-29",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5959,11 +6119,11 @@
       "after_3d_pct": -2.75,
       "after_5d_pct": -2.18,
       "turnover_oku_before": 1.08,
-      "current_market_cap_oku": 384.71
+      "current_market_cap_oku": 379.7
     },
     {
       "code": "8227",
-      "name": "しまむら",
+      "name": "",
       "scheduled_date": "2026-09-28",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5975,11 +6135,11 @@
       "after_3d_pct": 1.46,
       "after_5d_pct": 0.28,
       "turnover_oku_before": 23.18,
-      "current_market_cap_oku": 7188.41
+      "current_market_cap_oku": 7016.07
     },
     {
       "code": "7624",
-      "name": "ＮａＩＴＯ",
+      "name": "",
       "scheduled_date": "2026-09-28",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -5991,11 +6151,11 @@
       "after_3d_pct": 7.06,
       "after_5d_pct": 6.47,
       "turnover_oku_before": 0.12,
-      "current_market_cap_oku": 89.26
+      "current_market_cap_oku": 88.17
     },
     {
       "code": "4465",
-      "name": "ニイタカ",
+      "name": "",
       "scheduled_date": "2026-09-25",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6011,7 +6171,7 @@
     },
     {
       "code": "3333",
-      "name": "あさひ",
+      "name": "",
       "scheduled_date": "2026-09-25",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6023,11 +6183,11 @@
       "after_3d_pct": -1.55,
       "after_5d_pct": -2.32,
       "turnover_oku_before": 2.23,
-      "current_market_cap_oku": 321.64
+      "current_market_cap_oku": 314.86
     },
     {
       "code": "2778",
-      "name": "パレモ・ホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-25",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6039,11 +6199,11 @@
       "after_3d_pct": 6.19,
       "after_5d_pct": 9.73,
       "turnover_oku_before": 0.02,
-      "current_market_cap_oku": 15.88
+      "current_market_cap_oku": 15.64
     },
     {
       "code": "2742",
-      "name": "ハローズ",
+      "name": "",
       "scheduled_date": "2026-09-25",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6055,11 +6215,11 @@
       "after_3d_pct": -4.45,
       "after_5d_pct": -6.87,
       "turnover_oku_before": 1.44,
-      "current_market_cap_oku": 787.03
+      "current_market_cap_oku": 779.55
     },
     {
       "code": "3160",
-      "name": "大光",
+      "name": "",
       "scheduled_date": "2026-09-24",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6071,11 +6231,11 @@
       "after_3d_pct": -0.34,
       "after_5d_pct": -0.17,
       "turnover_oku_before": 0.08,
-      "current_market_cap_oku": 78.66
+      "current_market_cap_oku": 78.81
     },
     {
       "code": "6905",
-      "name": "コーセル",
+      "name": "",
       "scheduled_date": "2026-09-18",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6087,11 +6247,11 @@
       "after_3d_pct": 10.61,
       "after_5d_pct": 11.74,
       "turnover_oku_before": 2.09,
-      "current_market_cap_oku": 490.32
+      "current_market_cap_oku": 496.08
     },
     {
       "code": "2796",
-      "name": "ファーマライズホールディングス",
+      "name": "",
       "scheduled_date": "2026-09-17",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6103,11 +6263,11 @@
       "after_3d_pct": -0.2,
       "after_5d_pct": 0.0,
       "turnover_oku_before": 0.06,
-      "current_market_cap_oku": 57.17
+      "current_market_cap_oku": 57.05
     },
     {
       "code": "2678",
-      "name": "アスクル",
+      "name": "",
       "scheduled_date": "2026-09-15",
       "date_kind": "JPX決算発表予定日（実際の発表日時は未確認）",
       "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
@@ -6119,11 +6279,8 @@
       "after_3d_pct": 1.14,
       "after_5d_pct": 0.9,
       "turnover_oku_before": 4.39,
-      "current_market_cap_oku": 1110.22
+      "current_market_cap_oku": 1068.14
     }
   ],
-  "generated_at": "2026-12-15T19:45:25+09:00",
-  "name_match_source": "data/earnings.json (JPX earnings calendar; match code/date, or uniquely named code)",
-  "name_missing_count": 0,
-  "name_matched_count": 382
+  "generated_at": "2026-12-16T15:28:53+09:00"
 }

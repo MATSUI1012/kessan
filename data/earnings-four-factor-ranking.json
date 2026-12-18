@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T07:09:47+09:00",
-  "description": "4項目の調査順位。本人の過去決算反応は出典のある発表予定日・カレンダー日・記事掲載日付近の株価変化。実際の発表時刻・変動原因は未確認。未取得0点は悪材料ではない。",
+  "generated_at": "2026-12-19T07:41:53+09:00",
+  "description": "現在の20候補に基づく4項目順位。本人の過去決算反応は出典付き日付で計算、実際の発表時刻未確認。未取得は0点。",
   "weights": {
     "own_earnings_reaction": 3,
     "volume_supply_demand": 3,
@@ -15,6 +15,8 @@
     "peer_reactions": 19,
     "upgrades": 0
   },
+  "research_generated_at": "2026-12-19T04:11:10+09:00",
+  "own_history_source": "保存済み出典付きの本人決算日、JPX予定日付近の終値反応。発表時刻未確認。",
   "records": [
     {
       "code": "7447",
@@ -81,16 +83,16 @@
           "next_close_pct": -5.8
         },
         {
-          "code": "3529",
-          "name": "アツギ",
-          "date": "2026-11-12",
-          "next_close_pct": -10.41
-        },
-        {
           "code": "3611",
           "name": "マツオカコーポレーション",
           "date": "2026-11-12",
           "next_close_pct": -2.32
+        },
+        {
+          "code": "3529",
+          "name": "アツギ",
+          "date": "2026-11-12",
+          "next_close_pct": -10.41
         },
         {
           "code": "8029",
@@ -245,9 +247,15 @@
       "industry": "Specialty Business Services",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 21,
+      "peer_reaction_count": 22,
       "peer_positive_count": 12,
       "peer_events": [
+        {
+          "code": "6083",
+          "name": "ＥＲＩホールディングス",
+          "date": "2026-12-15",
+          "next_close_pct": -1.23
+        },
         {
           "code": "9743",
           "name": "丹青社",
@@ -277,12 +285,6 @@
           "name": "日本創発グループ",
           "date": "2026-11-13",
           "next_close_pct": -1.58
-        },
-        {
-          "code": "7377",
-          "name": "ＤＮホールディングス",
-          "date": "2026-11-13",
-          "next_close_pct": 1.36
         }
       ],
       "volume_ratio": 0.56,
@@ -319,8 +321,8 @@
         {
           "date": "2026-09-30",
           "next_close_pct": -1.65,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WSmRFNEZNZHhlTkhIYjdOVlJjTzZ4V2taek4xR0JLb1ZxTW1QeVA0bjJqQlozZnAtZ1FUQmh1MXVnbWJNTGVHUTJWZU5jQzVoMHhVT2tIRjEwUmtJOW9GdV9ma0RfQ1R5R2c?oc=5"
         },
         {
           "date": "2026-07-07",
@@ -537,7 +539,7 @@
           "code": "2751",
           "name": "テンポスホールディングス",
           "date": "2026-12-09",
-          "next_close_pct": -1.25
+          "next_close_pct": -1.11
         },
         {
           "code": "8281",
@@ -592,7 +594,7 @@
         {
           "date": "2026-10-02",
           "next_close_pct": -1.95,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         },
         {
@@ -704,7 +706,7 @@
       "industry": "Advertising Agencies",
       "sector": "Communication Services",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 19,
+      "peer_reaction_count": 20,
       "peer_positive_count": 6,
       "peer_events": [
         {
@@ -726,6 +728,12 @@
           "next_close_pct": 7.16
         },
         {
+          "code": "6535",
+          "name": "アイモバイル",
+          "date": "2026-11-20",
+          "next_close_pct": -1.96
+        },
+        {
           "code": "9554",
           "name": "ＡＶｉＣ",
           "date": "2026-11-13",
@@ -736,12 +744,6 @@
           "name": "エフ・コード",
           "date": "2026-11-13",
           "next_close_pct": 4.82
-        },
-        {
-          "code": "7354",
-          "name": "ダイレクトマーケティングミックス",
-          "date": "2026-11-13",
-          "next_close_pct": -6.13
         }
       ],
       "volume_ratio": 1.44,
@@ -772,7 +774,7 @@
         {
           "date": "2026-09-30",
           "next_close_pct": -1.42,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         },
         {
@@ -853,7 +855,7 @@
         {
           "date": "2026-09-30",
           "next_close_pct": 2.36,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         },
         {
@@ -897,7 +899,7 @@
           "code": "3854",
           "name": "アイル",
           "date": "2026-12-07",
-          "next_close_pct": 1.01
+          "next_close_pct": 2.07
         },
         {
           "code": "2158",
@@ -972,7 +974,7 @@
           "code": "3180",
           "name": "ビューティガレージ",
           "date": "2026-12-08",
-          "next_close_pct": -3.89
+          "next_close_pct": -6.41
         },
         {
           "code": "7874",
@@ -1039,8 +1041,8 @@
         {
           "date": "2026-10-02",
           "next_close_pct": -6.67,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16RWhXSDRlNXR0MEtLclItdjFqME00b0RlUjA4LUlXaDFQRzlMVl9nRnp2SzROMFB5UjJQUEEtaUNacHdTSTlFOGJrVHJQX05YZmxBMTdUSHNpVG8xcGpvSzNjMWR5ak9XSlE?oc=5"
         },
         {
           "date": "2026-07-06",
@@ -1132,7 +1134,7 @@
         {
           "date": "2026-09-30",
           "next_close_pct": -17.75,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         },
         {
@@ -1244,7 +1246,7 @@
       "industry": "Specialty Industrial Machinery",
       "sector": "Industrials",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 44,
+      "peer_reaction_count": 45,
       "peer_positive_count": 21,
       "peer_events": [
         {
@@ -1406,8 +1408,8 @@
       "industry": "Internet Content & Information",
       "sector": "Communication Services",
       "industry_source": "Yahoo Finance company profile",
-      "peer_reaction_count": 14,
-      "peer_positive_count": 5,
+      "peer_reaction_count": 16,
+      "peer_positive_count": 6,
       "peer_events": [
         {
           "code": "6037",
@@ -1434,16 +1436,16 @@
           "next_close_pct": -2.68
         },
         {
+          "code": "3491",
+          "name": "ＧＡ　ｔｅｃｈｎｏｌｏｇｉｅｓ",
+          "date": "2026-12-02",
+          "next_close_pct": 6.67
+        },
+        {
           "code": "7047",
           "name": "ポート",
           "date": "2026-11-16",
           "next_close_pct": -25.49
-        },
-        {
-          "code": "9467",
-          "name": "アルファポリス",
-          "date": "2026-11-13",
-          "next_close_pct": -1.55
         }
       ],
       "volume_ratio": 0.68,
@@ -1480,7 +1482,7 @@
         {
           "date": "2026-10-02",
           "next_close_pct": -3.79,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         }
       ],
@@ -1636,7 +1638,7 @@
         {
           "date": "2026-10-02",
           "next_close_pct": 0.52,
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "date_kind": "JPX決算発表予定日（発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx"
         },
         {
@@ -1693,6 +1695,5 @@
         "upgrade_news_checked": true
       }
     }
-  ],
-  "own_history_source": "IR BANK上の決算短信掲載日（確認できた日付のみ）と保存済み履歴。実際の発表時刻は未確認。"
+  ]
 }

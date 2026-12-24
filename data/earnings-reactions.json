@@ -1,13 +1,31 @@
 {
-  "schema": 2,
-  "description": "TDnet決算短信の掲載日付近の終値反応。開示時刻未確認、決算による因果効果や上昇確率は示さない。",
+  "schema": 1,
+  "description": "決算カレンダー日付付近の終値反応。実際の発表時刻未検証であり、決算による因果効果・上昇確率ではありません。",
   "sources": [
-    "TDnet決算短信開示一覧（掲載日）",
-    "既存の出典付き履歴"
+    "JPX保存済み発表予定日",
+    "Yahoo Finance決算カレンダー日付（取得可能な銘柄のみ）"
   ],
-  "event_date_count": 22,
+  "event_date_count": 29,
   "with_reactions": 20,
   "records": [
+    {
+      "code": "7965",
+      "name": "象印マホービン",
+      "reactions": [
+        {
+          "event_date": "2026-10-02",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-01",
+          "baseline_close": 1437.0,
+          "after_1d_date": "2026-10-05",
+          "after_1d_pct": -1.95,
+          "after_3d_pct": -0.28,
+          "after_5d_pct": -1.11,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
     {
       "code": "3333",
       "name": "あさひ",
@@ -22,24 +40,6 @@
           "after_1d_pct": -0.15,
           "after_3d_pct": -1.55,
           "after_5d_pct": -2.32,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        }
-      ]
-    },
-    {
-      "code": "4825",
-      "name": "ウェザーニューズ",
-      "reactions": [
-        {
-          "event_date": "2026-10-08",
-          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-07",
-          "baseline_close": 1960.0,
-          "after_1d_date": "2026-10-09",
-          "after_1d_pct": -3.01,
-          "after_3d_pct": -4.13,
-          "after_5d_pct": -2.86,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -63,24 +63,6 @@
       ]
     },
     {
-      "code": "7965",
-      "name": "象印マホービン",
-      "reactions": [
-        {
-          "event_date": "2026-10-02",
-          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-01",
-          "baseline_close": 1437.0,
-          "after_1d_date": "2026-10-05",
-          "after_1d_pct": -1.95,
-          "after_3d_pct": -0.28,
-          "after_5d_pct": -1.11,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        }
-      ]
-    },
-    {
       "code": "7447",
       "name": "ナガイレーベン",
       "reactions": [
@@ -99,55 +81,19 @@
       ]
     },
     {
-      "code": "7068",
-      "name": "フィードフォースグループ",
+      "code": "4825",
+      "name": "ウェザーニューズ",
       "reactions": [
         {
-          "event_date": "2026-09-29",
+          "event_date": "2026-10-08",
           "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-28",
-          "baseline_close": 612.0,
-          "after_1d_date": "2026-09-30",
-          "after_1d_pct": -6.86,
-          "after_3d_pct": -8.5,
-          "after_5d_pct": -6.37,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        }
-      ]
-    },
-    {
-      "code": "4465",
-      "name": "ニイタカ",
-      "reactions": [
-        {
-          "event_date": "2026-09-25",
-          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-24",
-          "baseline_close": 2438.0,
-          "after_1d_date": "2026-09-28",
-          "after_1d_pct": 1.31,
-          "after_3d_pct": -0.53,
-          "after_5d_pct": 1.39,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        }
-      ]
-    },
-    {
-      "code": "6264",
-      "name": "マルマエ",
-      "reactions": [
-        {
-          "event_date": "2026-10-09",
-          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-08",
-          "baseline_close": 2084.0,
-          "after_1d_date": "2026-10-13",
-          "after_1d_pct": 9.17,
-          "after_3d_pct": -4.99,
-          "after_5d_pct": -7.49,
+          "baseline_date": "2026-10-07",
+          "baseline_close": 1960.0,
+          "after_1d_date": "2026-10-09",
+          "after_1d_pct": -3.01,
+          "after_3d_pct": -4.13,
+          "after_5d_pct": -2.86,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -171,19 +117,19 @@
       ]
     },
     {
-      "code": "7921",
-      "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
+      "code": "3321",
+      "name": "ミタチ産業",
       "reactions": [
         {
-          "event_date": "2026-09-29",
+          "event_date": "2026-10-02",
           "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-09-28",
-          "baseline_close": 1363.333,
-          "after_1d_date": "2026-09-30",
-          "after_1d_pct": 1.34,
-          "after_3d_pct": 0.0,
-          "after_5d_pct": 1.59,
+          "baseline_date": "2026-10-01",
+          "baseline_close": 1919.0,
+          "after_1d_date": "2026-10-05",
+          "after_1d_pct": -6.67,
+          "after_3d_pct": -9.07,
+          "after_5d_pct": -8.81,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -207,19 +153,19 @@
       ]
     },
     {
-      "code": "3321",
-      "name": "ミタチ産業",
+      "code": "6279",
+      "name": "瑞光",
       "reactions": [
         {
           "event_date": "2026-10-02",
           "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
           "baseline_date": "2026-10-01",
-          "baseline_close": 1919.0,
+          "baseline_close": 949.0,
           "after_1d_date": "2026-10-05",
-          "after_1d_pct": -6.67,
-          "after_3d_pct": -9.07,
-          "after_5d_pct": -8.81,
+          "after_1d_pct": -3.79,
+          "after_3d_pct": -4.95,
+          "after_5d_pct": -5.37,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -243,24 +189,6 @@
       ]
     },
     {
-      "code": "6279",
-      "name": "瑞光",
-      "reactions": [
-        {
-          "event_date": "2026-10-02",
-          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-01",
-          "baseline_close": 949.0,
-          "after_1d_date": "2026-10-05",
-          "after_1d_pct": -3.79,
-          "after_3d_pct": -4.95,
-          "after_5d_pct": -5.37,
-          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
-        }
-      ]
-    },
-    {
       "code": "9872",
       "name": "北恵",
       "reactions": [
@@ -279,19 +207,37 @@
       ]
     },
     {
-      "code": "7679",
-      "name": "薬王堂ホールディングス",
+      "code": "2918",
+      "name": "わらべや日洋ホールディングス",
       "reactions": [
         {
-          "event_date": "2026-10-05",
+          "event_date": "2026-10-07",
           "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
           "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-02",
-          "baseline_close": 1586.0,
-          "after_1d_date": "2026-10-06",
-          "after_1d_pct": -1.64,
-          "after_3d_pct": -3.53,
-          "after_5d_pct": -3.53,
+          "baseline_date": "2026-10-06",
+          "baseline_close": 2644.0,
+          "after_1d_date": "2026-10-08",
+          "after_1d_pct": -5.07,
+          "after_3d_pct": -0.87,
+          "after_5d_pct": -0.83,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
+    {
+      "code": "7921",
+      "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
+      "reactions": [
+        {
+          "event_date": "2026-09-29",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-09-28",
+          "baseline_close": 1363.333,
+          "after_1d_date": "2026-09-30",
+          "after_1d_pct": 1.34,
+          "after_3d_pct": 0.0,
+          "after_5d_pct": 1.59,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -310,6 +256,24 @@
           "after_1d_pct": -3.71,
           "after_3d_pct": -2.52,
           "after_5d_pct": -0.48,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
+    {
+      "code": "6264",
+      "name": "マルマエ",
+      "reactions": [
+        {
+          "event_date": "2026-10-09",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 2084.0,
+          "after_1d_date": "2026-10-13",
+          "after_1d_pct": 9.17,
+          "after_3d_pct": -4.99,
+          "after_5d_pct": -7.49,
           "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
         }
       ]
@@ -351,6 +315,42 @@
       ]
     },
     {
+      "code": "7679",
+      "name": "薬王堂ホールディングス",
+      "reactions": [
+        {
+          "event_date": "2026-10-05",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-02",
+          "baseline_close": 1586.0,
+          "after_1d_date": "2026-10-06",
+          "after_1d_pct": -1.64,
+          "after_3d_pct": -3.53,
+          "after_5d_pct": -3.53,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
+    {
+      "code": "9946",
+      "name": "ミニストップ",
+      "reactions": [
+        {
+          "event_date": "2026-10-08",
+          "date_kind": "JPX発表予定日（実際の発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-07",
+          "baseline_close": 1787.0,
+          "after_1d_date": "2026-10-09",
+          "after_1d_pct": -2.13,
+          "after_3d_pct": -1.45,
+          "after_5d_pct": -1.9,
+          "method": "予定/カレンダー日付の前営業日終値から、日付後の1/3/5営業日終値まで。発表当日の終値は不使用。発表時刻は未確認。"
+        }
+      ]
+    },
+    {
       "code": "2792",
       "name": "ハニーズホールディングス",
       "reactions": [
@@ -369,12 +369,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-24T04:18:26+09:00",
-  "tdnet_days_requested": 176,
-  "tdnet_days_parsed": 0,
-  "tdnet_events_found": 0,
-  "tdnet_scan_diagnostics": {
-    "missing": 176,
-    "parsed": 0
-  }
+  "generated_at": "2026-12-25T03:42:52+09:00"
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T05:52:45+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-25T06:18:44+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
     "with_history": 20,
@@ -14,8 +14,9 @@
       "events": [
         {
           "event_date": "2026-10-02",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9weU4ySzNGUXl6aUtvMFRQY2RjcmdxaFZDOHlzRG8yRFdONE9oeXZERDA0LVVWWllneXB2WkN5MmJIOUdVQ3BHRFVvaEptVWtkR3BjclBSTzJWb3I5ZzhObm93U3ktRGdrQXc?oc=5",
+          "headline": "象印マホービン[7965]：2026年11月期 第３四半期決算短信〔日本基準〕(連結) 2026年10月2日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-01",
           "baseline_close": 1437.0,
           "next_session_date": "2026-10-05",
@@ -99,8 +100,9 @@
         },
         {
           "event_date": "2026-09-25",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbmgwWll0VFFoalVpT1hpVXNqUm95VTZxSGdzaE1fT0JGMVV2WnhqeXY4NTYtbGhoSkFKaUdpOUpwRkxNVXNnUDBMNzBLenZEdmRzRmZ5YXBIZ1BHN3hRTGE5MnlBN2k1d2c?oc=5",
+          "headline": "あさひ[3333]：2027年２月期 第２四半期(中間期) 決算短信〔日本基準〕(非連結) 2026年9月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-24",
           "baseline_close": 1293.0,
           "next_session_date": "2026-09-28",
@@ -245,8 +247,9 @@
       "events": [
         {
           "event_date": "2026-10-01",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aNUNXVE9kX19rd0xYNG1rYURyRGxURDYzbV81cUsyLUpQaWMwdzdRczcySmZhSlI0Ym1JVjNxMkxLU2FxRjVNOHNwa1lBQ0R1YkNrQkJCWFF2SWhBVTZEXzZJTUt0b1J3LVE?oc=5",
+          "headline": "ナガイレーベン[7447]：2026年８月期 決算短信〔日本基準〕（連結） 2026年10月1日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-30",
           "baseline_close": 1632.0,
           "next_session_date": "2026-10-02",
@@ -330,8 +333,9 @@
         },
         {
           "event_date": "2026-10-08",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXWlFmZEtZdGpOcllIdnd2RTB6RTEzWFJoOFlKMzBhMzdlaDNuV0xWYkdZV1JJSENmbVpGS0doMl9jQUg0Vm9IbFFXRGtNRkFNYzBZQktoVkFITlpSeGdOTEdCRXJhLWZUOXc?oc=5",
+          "headline": "ウェザーニューズ[4825]：2027年５月期 第１四半期決算短信〔日本基準〕（連結） 2026年10月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-07",
           "baseline_close": 1960.0,
           "next_session_date": "2026-10-09",
@@ -428,8 +432,9 @@
         },
         {
           "event_date": "2026-09-25",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWG1vbEtIZm00bVM1ejZtSklVWGx6S255eEZ0aExqeDRudHdpckpWMEpTd3p6SGhWeEZqY3ZZY0lvdENEVFlta0JBb1JUUTRJTkI3cThIVUNwVWtmR3R6SWg3Z1dnQlg5T1E?oc=5",
+          "headline": "ハローズ[2742]：2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（非連結） 2026年9月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-09-24",
           "baseline_close": 3930.0,
           "next_session_date": "2026-09-28",
@@ -1001,8 +1006,9 @@
       "events": [
         {
           "event_date": "2026-10-08",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQNXFfLVVhcTRDVm9TbHRvSjNLXzlxV003cUNRb1RKal91ODhsQ1JtMjlILUgyUC1xZ1Q3SjBtYmM4a3ltUU5Fd2pRc0hNZW5RUHY4WkQ2YkZFUW5DalhjQnpjMmFxLUlKcHc?oc=5",
+          "headline": "ワキタ[8125]：2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-07",
           "baseline_close": 1862.0,
           "next_session_date": "2026-10-09",
@@ -1020,8 +1026,9 @@
       "events": [
         {
           "event_date": "2026-10-09",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFVm1vYld2djRVZldmb0ItT3IwdUlxRlZiRXdSTHZYdXJ6ZDVVUENKZ0ZabUFDTC10OFN6X3EwMlJnajdaUUYwcU9fNkMteVhtVHNSSWVUVGRMb3BQQ1cxaElTNGttMmw1V0E?oc=5",
+          "headline": "マルマエ[6264]：2026年8月期 決算短信[日本基準](連結) 2026年10月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-08",
           "baseline_close": 2084.0,
           "next_session_date": "2026-10-13",
@@ -1175,8 +1182,9 @@
       "events": [
         {
           "event_date": "2026-10-06",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fXzNCazZnYjJBUzA3bEMwbV9XelptcGRJQWEwSUdFRGczYnpOeV83V3dkNkEtbnF2cXZGVkttTnBhNEtTaTZILTNpRDI3ZDBvalRFYUJqV0ROS1ZhbkZhUVVodWJyT3dYd0E?oc=5",
+          "headline": "三陽商会[8011]：2027年２月期 第２四半期（中間期）決算短信〔日本基準〕（連結） 2026年10月6日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-05",
           "baseline_close": 1297.0,
           "next_session_date": "2026-10-07",
@@ -1271,8 +1279,9 @@
       "events": [
         {
           "event_date": "2026-10-08",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nLTRRODM2RkFpZVNISmIyQUlYNjg2am5INDJhSWJRbjZIdEktTjFjRzJGU3llM3lMS2VHNDFTdUl4Y0VTYmJqbEhQSlhXTTU2MGdweXVBRE0wRW9qQXVsd3ZUT1BYTEM5M2c?oc=5",
+          "headline": "ミニストップ[9946]：2027年２月期第２四半期（中間期）決算短信〔日本基準〕(連結) 2026年10月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-07",
           "baseline_close": 1787.0,
           "next_session_date": "2026-10-09",

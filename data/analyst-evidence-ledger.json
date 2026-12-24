@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T09:46:23+09:00",
+  "updated_at": "2026-12-24T09:50:19+09:00",
   "description": "Yahoo Finance EPS 60日トレンドと証券会社の格付け履歴。値がない場合は未確認。EPSの変化日は特定できない。原本の証券会社発表は未照合。",
   "coverage": {
     "current_candidates": 20,
@@ -1496,7 +1496,7 @@
       "code": "2742",
       "name": "ハローズ",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -1545,6 +1545,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -1632,6 +1638,36 @@
           "earnings_date": "2026-12-09",
           "eps_estimate_current": null,
           "revenue_mean_current": 16708000000.0
+        }
+      ],
+      "broker_upgrades_history": []
+    },
+    {
+      "code": "2792",
+      "name": "ハニーズホールディングス",
+      "earnings_date": "2027-01-06",
+      "observed_at": "2026-12-24T09:50:19+09:00",
+      "eps_consensus": {
+        "period": "0q",
+        "current": null,
+        "days_30_ago": null,
+        "days_60_ago": null,
+        "available": false,
+        "increased_last_60_days": null
+      },
+      "revenue_mean_current": 0.0,
+      "broker_history_available": false,
+      "broker_upgrades_61d": [],
+      "evidence_complete": false,
+      "supported_positive_signals": [],
+      "diagnostics": {},
+      "observed_consensus_up_revision": [],
+      "snapshots": [
+        {
+          "date": "2026-12-24",
+          "earnings_date": "2027-01-06",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
         }
       ],
       "broker_upgrades_history": []
@@ -1862,7 +1898,7 @@
       "code": "2935",
       "name": "ピックルスホールディングス",
       "earnings_date": "2026-12-29",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -1893,6 +1929,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-29",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 9450000000.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-29",
           "eps_estimate_current": null,
           "revenue_mean_current": 9450000000.0
@@ -2666,7 +2708,7 @@
       "code": "3321",
       "name": "ミタチ産業",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -2715,6 +2757,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -2810,7 +2858,7 @@
       "code": "3333",
       "name": "あさひ",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -2859,6 +2907,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 18444000000.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 18444000000.0
@@ -5348,7 +5402,7 @@
       "code": "4465",
       "name": "ニイタカ",
       "earnings_date": "2026-12-24",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -5397,6 +5451,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-24",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-24",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -5962,7 +6022,7 @@
       "code": "4825",
       "name": "ウェザーニューズ",
       "earnings_date": "2026-12-28",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -6011,6 +6071,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-28",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 6382000000.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-28",
           "eps_estimate_current": null,
           "revenue_mean_current": 6382000000.0
@@ -7798,7 +7864,7 @@
       "code": "6083",
       "name": "ＥＲＩホールディングス",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -7847,6 +7913,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -8412,7 +8484,7 @@
       "code": "6264",
       "name": "マルマエ",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -8461,6 +8533,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -8532,7 +8610,7 @@
       "code": "6279",
       "name": "瑞光",
       "earnings_date": "2026-12-28",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -8563,6 +8641,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-28",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-28",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -10262,7 +10346,7 @@
       "code": "7068",
       "name": "フィードフォースグループ",
       "earnings_date": "2026-12-24",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -10311,6 +10395,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-24",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-24",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -10838,7 +10928,7 @@
       "code": "7447",
       "name": "ナガイレーベン",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -10887,6 +10977,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 3120000000.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 3120000000.0
@@ -11379,7 +11475,7 @@
       "code": "7679",
       "name": "薬王堂ホールディングス",
       "earnings_date": "2027-01-05",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -11404,6 +11500,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2027-01-05",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2027-01-05",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -11757,7 +11859,7 @@
       "code": "7921",
       "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -11806,6 +11908,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -11871,7 +11979,7 @@
       "code": "7965",
       "name": "象印マホービン",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -11923,6 +12031,12 @@
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 24690000000.0
+        },
+        {
+          "date": "2026-12-24",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 24690000000.0
         }
       ],
       "broker_upgrades_history": []
@@ -11961,7 +12075,7 @@
       "code": "8011",
       "name": "三陽商会",
       "earnings_date": "2026-12-28",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -12010,6 +12124,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-28",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-28",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -12137,6 +12257,36 @@
         {
           "date": "2026-11-04",
           "earnings_date": "2026-11-04",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        }
+      ],
+      "broker_upgrades_history": []
+    },
+    {
+      "code": "8125",
+      "name": "ワキタ",
+      "earnings_date": "2027-01-07",
+      "observed_at": "2026-12-24T09:50:19+09:00",
+      "eps_consensus": {
+        "period": "0q",
+        "current": null,
+        "days_30_ago": null,
+        "days_60_ago": null,
+        "available": false,
+        "increased_last_60_days": null
+      },
+      "revenue_mean_current": 0.0,
+      "broker_history_available": false,
+      "broker_upgrades_61d": [],
+      "evidence_complete": false,
+      "supported_positive_signals": [],
+      "diagnostics": {},
+      "observed_consensus_up_revision": [],
+      "snapshots": [
+        {
+          "date": "2026-12-24",
+          "earnings_date": "2027-01-07",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
         }
@@ -12357,7 +12507,7 @@
       "code": "8217",
       "name": "オークワ",
       "earnings_date": "2026-12-25",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -12406,6 +12556,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-25",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-25",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -13842,7 +13998,7 @@
       "code": "9651",
       "name": "日本プロセス",
       "earnings_date": "2026-12-28",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -13891,6 +14047,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-28",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-28",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0
@@ -14172,7 +14334,7 @@
       "code": "9872",
       "name": "北恵",
       "earnings_date": "2026-12-28",
-      "observed_at": "2026-12-23T09:46:23+09:00",
+      "observed_at": "2026-12-24T09:50:19+09:00",
       "eps_consensus": {
         "period": "0q",
         "current": null,
@@ -14221,6 +14383,12 @@
         },
         {
           "date": "2026-12-23",
+          "earnings_date": "2026-12-28",
+          "eps_estimate_current": null,
+          "revenue_mean_current": 0.0
+        },
+        {
+          "date": "2026-12-24",
           "earnings_date": "2026-12-28",
           "eps_estimate_current": null,
           "revenue_mean_current": 0.0

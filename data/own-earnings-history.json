@@ -1,11 +1,12 @@
 {
-  "schema": 2,
-  "updated_at": "2026-12-25T06:57:54+09:00",
-  "method": "複数のニュースRSS、JPX決算予定日、Yahoo決算カレンダーの出典日付を株価と照合。単なる記事配信日から開示日を推定しない。",
+  "schema": 3,
+  "updated_at": "2026-12-25T07:12:44+09:00",
+  "method": "IR BANKの銘柄別開示一覧で決算短信の行に記載された日付とYahoo日足を照合。日付や終値が未確認なら過去履歴を保持しつつ加点しない。",
   "coverage": {
     "candidates": 20,
     "with_history": 20,
-    "events": 88
+    "events": 88,
+    "new_events": 0
   },
   "records": [
     {
@@ -78,11 +79,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "3333",
@@ -168,11 +170,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "2935",
@@ -247,11 +250,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "7447",
@@ -323,11 +327,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "4825",
@@ -426,11 +431,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 6,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "2742",
@@ -516,11 +522,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "3321",
@@ -605,11 +612,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "6279",
@@ -642,11 +650,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "9651",
@@ -744,11 +753,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "9872",
@@ -833,11 +843,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "2918",
@@ -856,11 +867,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "7921",
@@ -944,11 +956,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 2,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "6083",
@@ -1046,11 +1059,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "8125",
@@ -1070,11 +1084,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "6264",
@@ -1159,11 +1174,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "8217",
@@ -1234,11 +1250,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "8011",
@@ -1297,11 +1314,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "7679",
@@ -1320,11 +1338,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "2792",
@@ -1343,11 +1362,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 0,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     },
     {
       "code": "9946",
@@ -1367,11 +1387,12 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "status": "出典の日付と日足を照合",
-      "source_diagnostics": {
-        "google_and_bing_results": 3,
-        "rss_failures": 0
-      }
+      "status": "決算短信の日付と終値照合済",
+      "irbank_diagnostics": [
+        "HTTP 403",
+        "HTTP 403"
+      ],
+      "new_events": 0
     }
   ]
 }

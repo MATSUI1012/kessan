@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:55:59+09:00",
-  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
+  "updated_at": "2026-12-30T07:14:11+09:00",
+  "method": "JPX予定日・Yahoo決算カレンダー・決算短信見出し内の適時開示日から本人の過去実績を取得。記事発信日をそのまま開示日として推定しない。",
   "coverage": {
     "candidates": 20,
     "with_history": 20,
-    "events": 20
+    "events": 21
   },
   "records": [
     {
@@ -14,8 +14,9 @@
       "events": [
         {
           "event_date": "2026-10-07",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vdjNjbGo5LWZYMkpldGZJUnlHd1BXUDVjMFM5YU5uQTBSNVNxZXMwei1QMFpuSFlLaTJ6QlprbUJFZ2dsOVRDZWVfY0NjMS16UGptTXZoLTcyQ3YxZ203ckdoSF9EbUFjWnc?oc=5",
+          "headline": "三協立山[5932]：2027年5月期 第1四半期決算短信〔日本基準〕(連結) 2026年10月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-06",
           "baseline_close": 636.0,
           "next_session_date": "2026-10-08",
@@ -52,8 +53,9 @@
       "events": [
         {
           "event_date": "2026-10-09",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDN3ItZ05DOTA0ZU1WMXJqaFNsaFpwQUxnZ3VqZHVON1hMejlxa3ZKYUtBRXY0QVFvTUdqekxJNmJISkpsM2lMU0MwZmVKQTBydjhpTkVLZ2RRNG9ELXJ5TndVYkxIbkM1eXc?oc=5",
+          "headline": "コシダカホールディングス[2157]：2026年８月期決算短信〔日本基準〕(連結) 2026年10月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
           "baseline_date": "2026-10-08",
           "baseline_close": 984.0,
           "next_session_date": "2026-10-13",
@@ -107,6 +109,19 @@
       "code": "8185",
       "name": "チヨダ",
       "events": [
+        {
+          "event_date": "2026-10-09",
+          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00UElTT0Q4US1jcVNjSjl0VlBsUHF0MzFZUXBhZFBUemZSejR2TE52b2EwSWt4enltUzVDaUVYRXJoVmtxdFhyYXhqVHVCMlFTdnhqMTRqVDFFc1VvXzVRNGYxWmcycVJ5MWc?oc=5",
+          "headline": "チヨダ[8185]：2027年２月期 第２四半期（中間期）決算短信[日本基準]（連結） 2026年10月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 986.0,
+          "next_session_date": "2026-10-13",
+          "next_close_pct": -3.96,
+          "after_3d_pct": -4.87,
+          "after_5d_pct": -5.38,
+          "price_source": "Yahoo Finance 日足"
+        },
         {
           "event_date": "2026-04-10",
           "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",

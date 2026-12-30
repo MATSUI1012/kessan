@@ -1,37 +1,50 @@
 {
-  "schema": 4,
-  "updated_at": "2026-12-30T08:45:57+09:00",
+  "schema": 1,
+  "updated_at": "2026-12-31T06:41:01+09:00",
+  "method": "候補自身の出典のある過去決算日付とYahoo日足を照合。記事掲載日は実際の発表日と異なる場合がある。",
   "coverage": {
     "candidates": 20,
     "with_history": 20,
-    "events": 21,
-    "new_events": 0
+    "events": 21
   },
-  "method": "IR BANK決算短信の開示履歴に明記された日付とYahoo日足を照合。未確認は推測しない。",
   "records": [
     {
-      "code": "5932",
-      "name": "三協立山",
+      "code": "3063",
+      "name": "ジェイグループホールディングス",
       "events": [
         {
-          "event_date": "2026-10-07",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vdjNjbGo5LWZYMkpldGZJUnlHd1BXUDVjMFM5YU5uQTBSNVNxZXMwei1QMFpuSFlLaTJ6QlprbUJFZ2dsOVRDZWVfY0NjMS16UGptTXZoLTcyQ3YxZ203ckdoSF9EbUFjWnc?oc=5",
-          "headline": "三協立山[5932]：2027年5月期 第1四半期決算短信〔日本基準〕(連結) 2026年10月7日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-10-06",
-          "baseline_close": 636.0,
-          "next_session_date": "2026-10-08",
-          "next_close_pct": 14.62,
-          "after_3d_pct": 18.71,
-          "after_5d_pct": 17.14,
+          "event_date": "2026-10-09",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 1108.0,
+          "next_session_date": "2026-10-13",
+          "next_close_pct": -0.81,
+          "after_3d_pct": -3.16,
+          "after_5d_pct": -1.9,
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/5932/ir: HTTP 403",
-        "https://irbank.net/5932: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "4714",
+      "name": "リソー教育グループ",
+      "events": [
+        {
+          "event_date": "2026-10-13",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-09",
+          "baseline_close": 209.0,
+          "next_session_date": "2026-10-14",
+          "next_close_pct": 41.15,
+          "after_3d_pct": 40.67,
+          "after_5d_pct": 40.67,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "9414",
@@ -50,58 +63,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9414/ir: HTTP 403",
-        "https://irbank.net/9414: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2157",
-      "name": "コシダカホールディングス",
-      "events": [
-        {
-          "event_date": "2026-10-09",
-          "date_kind": "決算短信の見出しに記載された適時開示日（発表時刻未確認）",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDN3ItZ05DOTA0ZU1WMXJqaFNsaFpwQUxnZ3VqZHVON1hMejlxa3ZKYUtBRXY0QVFvTUdqekxJNmJISkpsM2lMU0MwZmVKQTBydjhpTkVLZ2RRNG9ELXJ5TndVYkxIbkM1eXc?oc=5",
-          "headline": "コシダカホールディングス[2157]：2026年８月期決算短信〔日本基準〕(連結) 2026年10月9日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-          "baseline_date": "2026-10-08",
-          "baseline_close": 984.0,
-          "next_session_date": "2026-10-13",
-          "next_close_pct": -2.95,
-          "after_3d_pct": -4.27,
-          "after_5d_pct": -5.39,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2157/ir: HTTP 403",
-        "https://irbank.net/2157: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "3063",
-      "name": "ジェイグループホールディングス",
-      "events": [
-        {
-          "event_date": "2026-10-09",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-08",
-          "baseline_close": 1108.0,
-          "next_session_date": "2026-10-13",
-          "next_close_pct": -0.81,
-          "after_3d_pct": -3.16,
-          "after_5d_pct": -1.9,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/3063/ir: HTTP 403",
-        "https://irbank.net/3063: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "3353",
@@ -120,11 +82,64 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/3353/ir: HTTP 403",
-        "https://irbank.net/3353: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "2157",
+      "name": "コシダカホールディングス",
+      "events": [
+        {
+          "event_date": "2026-10-09",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 984.0,
+          "next_session_date": "2026-10-13",
+          "next_close_pct": -2.95,
+          "after_3d_pct": -4.27,
+          "after_5d_pct": -5.39,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "5932",
+      "name": "三協立山",
+      "events": [
+        {
+          "event_date": "2026-10-07",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-06",
+          "baseline_close": 636.0,
+          "next_session_date": "2026-10-08",
+          "next_close_pct": 14.62,
+          "after_3d_pct": 18.71,
+          "after_5d_pct": 17.14,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "8008",
+      "name": "ヨンドシーホールディングス",
+      "events": [
+        {
+          "event_date": "2026-10-09",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 2091.0,
+          "next_session_date": "2026-10-13",
+          "next_close_pct": -3.11,
+          "after_3d_pct": -3.4,
+          "after_5d_pct": -4.21,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "8185",
@@ -157,57 +172,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/8185/ir: HTTP 403",
-        "https://irbank.net/8185: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "8008",
-      "name": "ヨンドシーホールディングス",
-      "events": [
-        {
-          "event_date": "2026-10-09",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-08",
-          "baseline_close": 2091.0,
-          "next_session_date": "2026-10-13",
-          "next_close_pct": -3.11,
-          "after_3d_pct": -3.4,
-          "after_5d_pct": -4.21,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/8008/ir: HTTP 403",
-        "https://irbank.net/8008: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "4714",
-      "name": "リソー教育グループ",
-      "events": [
-        {
-          "event_date": "2026-10-13",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-09",
-          "baseline_close": 209.0,
-          "next_session_date": "2026-10-14",
-          "next_close_pct": 41.15,
-          "after_3d_pct": 40.67,
-          "after_5d_pct": 40.67,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/4714/ir: HTTP 403",
-        "https://irbank.net/4714: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7679",
@@ -226,11 +191,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7679/ir: HTTP 403",
-        "https://irbank.net/7679: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2792",
@@ -249,34 +210,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2792/ir: HTTP 403",
-        "https://irbank.net/2792: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2918",
-      "name": "わらべや日洋ホールディングス",
-      "events": [
-        {
-          "event_date": "2026-10-07",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-06",
-          "baseline_close": 2644.0,
-          "next_session_date": "2026-10-08",
-          "next_close_pct": -5.07,
-          "after_3d_pct": -0.87,
-          "after_5d_pct": -0.83,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2918/ir: HTTP 403",
-        "https://irbank.net/2918: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "9946",
@@ -295,34 +229,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9946/ir: HTTP 403",
-        "https://irbank.net/9946: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "9846",
-      "name": "天満屋ストア",
-      "events": [
-        {
-          "event_date": "2026-10-07",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-06",
-          "baseline_close": 981.0,
-          "next_session_date": "2026-10-08",
-          "next_close_pct": -1.02,
-          "after_3d_pct": -0.61,
-          "after_5d_pct": -1.43,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/9846/ir: HTTP 403",
-        "https://irbank.net/9846: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "1997",
@@ -341,11 +248,26 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/1997/ir: HTTP 403",
-        "https://irbank.net/1997: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "9846",
+      "name": "天満屋ストア",
+      "events": [
+        {
+          "event_date": "2026-10-07",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-06",
+          "baseline_close": 981.0,
+          "next_session_date": "2026-10-08",
+          "next_close_pct": -1.02,
+          "after_3d_pct": -0.61,
+          "after_5d_pct": -1.43,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "8908",
@@ -364,11 +286,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/8908/ir: HTTP 403",
-        "https://irbank.net/8908: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "7487",
@@ -387,11 +305,26 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/7487/ir: HTTP 403",
-        "https://irbank.net/7487: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "2918",
+      "name": "わらべや日洋ホールディングス",
+      "events": [
+        {
+          "event_date": "2026-10-07",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-06",
+          "baseline_close": 2644.0,
+          "next_session_date": "2026-10-08",
+          "next_close_pct": -5.07,
+          "after_3d_pct": -0.87,
+          "after_5d_pct": -0.83,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "2303",
@@ -410,57 +343,7 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/2303/ir: HTTP 403",
-        "https://irbank.net/2303: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "2735",
-      "name": "ワッツ",
-      "events": [
-        {
-          "event_date": "2026-10-09",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-08",
-          "baseline_close": 716.0,
-          "next_session_date": "2026-10-13",
-          "next_close_pct": 6.15,
-          "after_3d_pct": 6.7,
-          "after_5d_pct": 6.28,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/2735/ir: HTTP 403",
-        "https://irbank.net/2735: HTTP 403"
-      ],
-      "new_events": 0
-    },
-    {
-      "code": "8931",
-      "name": "和田興産",
-      "events": [
-        {
-          "event_date": "2026-10-02",
-          "date_kind": "JPX決算予定日（発表時刻未確認）",
-          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
-          "baseline_date": "2026-10-01",
-          "baseline_close": 1319.0,
-          "next_session_date": "2026-10-05",
-          "next_close_pct": -1.9,
-          "after_3d_pct": -2.96,
-          "after_5d_pct": -4.62,
-          "price_source": "Yahoo Finance 日足"
-        }
-      ],
-      "archive_diagnostics": [
-        "https://irbank.net/8931/ir: HTTP 403",
-        "https://irbank.net/8931: HTTP 403"
-      ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
     },
     {
       "code": "9740",
@@ -479,11 +362,45 @@
           "price_source": "Yahoo Finance 日足"
         }
       ],
-      "archive_diagnostics": [
-        "https://irbank.net/9740/ir: HTTP 403",
-        "https://irbank.net/9740: HTTP 403"
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "2735",
+      "name": "ワッツ",
+      "events": [
+        {
+          "event_date": "2026-10-09",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-08",
+          "baseline_close": 716.0,
+          "next_session_date": "2026-10-13",
+          "next_close_pct": 6.15,
+          "after_3d_pct": 6.7,
+          "after_5d_pct": 6.28,
+          "price_source": "Yahoo Finance 日足"
+        }
       ],
-      "new_events": 0
+      "status": "過去日付と翌営業日の終値を照合"
+    },
+    {
+      "code": "8931",
+      "name": "和田興産",
+      "events": [
+        {
+          "event_date": "2026-10-02",
+          "date_kind": "JPX決算予定日（発表時刻未確認）",
+          "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan08_1002.xlsx",
+          "baseline_date": "2026-10-01",
+          "baseline_close": 1319.0,
+          "next_session_date": "2026-10-05",
+          "next_close_pct": -1.9,
+          "after_3d_pct": -2.96,
+          "after_5d_pct": -4.62,
+          "price_source": "Yahoo Finance 日足"
+        }
+      ],
+      "status": "過去日付と翌営業日の終値を照合"
     }
   ]
 }

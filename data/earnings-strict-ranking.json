@@ -1,40 +1,71 @@
 {
-  "schema": 2,
-  "generated_at": "2026-12-29T12:14:26+09:00",
-  "description": "本人過去決算反応、出来高、同業反応、Yahoo EPS60日前比較および証券会社格付け履歴が揃った銘柄だけ表示。取れない項目を0点にしない。Yahooは二次データで証券会社原本未照合。",
-  "research_generated_at": "2026-12-29T08:55:23+09:00",
+  "schema": 1,
+  "generated_at": "2026-12-30T10:28:07+09:00",
+  "description": "4項目すべての根拠が確認できた銘柄だけ正式に採点。未取得を0点扱いしない。ニュース見出しのみではレーティング変更なしと認定しない。",
+  "research_generated_at": "2026-12-30T06:27:50+09:00",
   "coverage": {
     "screened": 20,
     "formally_ranked": 0,
     "own_history_available": 20,
     "volume_available": 20,
-    "peers_available": 16,
+    "peers_available": 15,
     "analyst_revision_verified": 0,
-    "eps_trend_60d_available": 0,
-    "broker_history_available": 0
+    "new_own_events": 0
   },
   "records": [],
   "audits": [
     {
-      "code": "2935",
-      "name": "ピックルスホールディングス",
+      "code": "5932",
+      "name": "三協立山",
+      "earnings_date": "2027-01-07",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
         "recent_industry_peers": true,
         "analyst_upgrades_61d": false
       },
-      "own_events": 4,
-      "peer_events": 3,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "own_events": 1,
+      "peer_events": 2,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "9414",
+      "name": "日本ＢＳ放送",
+      "earnings_date": "2027-01-07",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": false,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 0,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "2157",
+      "name": "コシダカホールディングス",
+      "earnings_date": "2027-01-08",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 1,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
       "code": "3063",
       "name": "ジェイグループホールディングス",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -43,15 +74,14 @@
       },
       "own_events": 1,
       "peer_events": 7,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
-      "code": "1997",
-      "name": "暁飯島工業",
+      "code": "3353",
+      "name": "メディカル一光グループ",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -59,203 +89,31 @@
         "analyst_upgrades_61d": false
       },
       "own_events": 1,
-      "peer_events": 5,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "2157",
-      "name": "コシダカホールディングス",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 1,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "peer_events": 2,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
       "code": "8185",
       "name": "チヨダ",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
         "recent_industry_peers": true,
         "analyst_upgrades_61d": false
       },
-      "own_events": 1,
+      "own_events": 2,
       "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
       "code": "8008",
       "name": "ヨンドシーホールディングス",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "4714",
-      "name": "リソー教育グループ",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": false,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 0,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "7679",
-      "name": "薬王堂ホールディングス",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": false,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 0,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "8125",
-      "name": "ワキタ",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 1,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "5932",
-      "name": "三協立山",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 1,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "9414",
-      "name": "日本ＢＳ放送",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": false,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 0,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "9846",
-      "name": "天満屋ストア",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "7487",
-      "name": "小津産業",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 1,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "2792",
-      "name": "ハニーズホールディングス",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "2918",
-      "name": "わらべや日洋ホールディングス",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -264,32 +122,16 @@
       },
       "own_events": 1,
       "peer_events": 3,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": [
+        "analyst_news_HTTPError"
+      ]
     },
     {
-      "code": "2303",
-      "name": "ドーン",
-      "covered": {
-        "own_earnings_reaction": true,
-        "volume_supply_demand": true,
-        "recent_industry_peers": true,
-        "analyst_upgrades_61d": false
-      },
-      "own_events": 1,
-      "peer_events": 8,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
-    },
-    {
-      "code": "9740",
-      "name": "セントラル警備保障",
+      "code": "4714",
+      "name": "リソー教育グループ",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -298,15 +140,30 @@
       },
       "own_events": 1,
       "peer_events": 0,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
-      "code": "2735",
-      "name": "ワッツ",
+      "code": "7679",
+      "name": "薬王堂ホールディングス",
+      "earnings_date": "2027-01-05",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": false,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 0,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "2792",
+      "name": "ハニーズホールディングス",
+      "earnings_date": "2027-01-06",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -315,15 +172,30 @@
       },
       "own_events": 1,
       "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "2918",
+      "name": "わらべや日洋ホールディングス",
+      "earnings_date": "2027-01-07",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 3,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     },
     {
       "code": "9946",
       "name": "ミニストップ",
+      "earnings_date": "2027-01-07",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -332,15 +204,67 @@
       },
       "own_events": 1,
       "peer_events": 2,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": [
+        "analyst_news_HTTPError",
+        "analyst_news_HTTPError"
+      ]
     },
     {
-      "code": "8931",
-      "name": "和田興産",
+      "code": "9846",
+      "name": "天満屋ストア",
+      "earnings_date": "2027-01-07",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 2,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "1997",
+      "name": "暁飯島工業",
+      "earnings_date": "2027-01-07",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 5,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": [
+        "news_HTTPError"
+      ]
+    },
+    {
+      "code": "8908",
+      "name": "毎日コムネット",
+      "earnings_date": "2027-01-08",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": false,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 0,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "7487",
+      "name": "小津産業",
+      "earnings_date": "2027-01-08",
       "covered": {
         "own_earnings_reaction": true,
         "volume_supply_demand": true,
@@ -349,11 +273,73 @@
       },
       "own_events": 1,
       "peer_events": 1,
-      "eps_60d_available": false,
-      "broker_history_available": false,
-      "eps_up": null,
-      "broker_upgrades": 0,
-      "diagnostics": {}
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "2303",
+      "name": "ドーン",
+      "earnings_date": "2027-01-07",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 9,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "2735",
+      "name": "ワッツ",
+      "earnings_date": "2027-01-08",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 2,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "8931",
+      "name": "和田興産",
+      "earnings_date": "2027-01-08",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": true,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 1,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
+    },
+    {
+      "code": "9740",
+      "name": "セントラル警備保障",
+      "earnings_date": "2027-01-08",
+      "covered": {
+        "own_earnings_reaction": true,
+        "volume_supply_demand": true,
+        "recent_industry_peers": false,
+        "analyst_upgrades_61d": false
+      },
+      "own_events": 1,
+      "peer_events": 0,
+      "analyst_headline_indications": [],
+      "newly_collected_own_events": 0,
+      "fetch_diagnostics": []
     }
   ]
 }

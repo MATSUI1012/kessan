@@ -7,18 +7,41 @@
     "minimum_turnover_oku": 0
   },
   "coverage": {
-    "events_recent_eligible": 23,
-    "nextday_available": 1610,
-    "ohlc_complete": 1608,
+    "events_recent_eligible": 22,
+    "nextday_available": 1611,
+    "ohlc_complete": 1609,
     "close_only": 2,
     "fetch": {
-      "yahoo_ok": 23
+      "yahoo_ok": 22
     },
-    "missing": {
-      "missing_pre_or_post_close": 1
-    }
+    "missing": {}
   },
   "records": [
+    {
+      "code": "2935",
+      "name": "ピックルスホールディングス",
+      "scheduled_date": "2026-12-29",
+      "date_kind": "JPX決算発表予定日（発表時刻未確認）",
+      "source_url": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/tvdivq0000001ofb-att/kessan11_1204.xlsx",
+      "market_cap_oku": 149.84,
+      "baseline_date": "2026-12-28",
+      "baseline_close": 1158.0,
+      "next_session_date": "2026-12-30",
+      "next_open": 1160.0,
+      "next_high": 1193.0,
+      "next_low": 1160.0,
+      "next_close": 1191.0,
+      "next_volume": 78900.0,
+      "gap_open_pct": 0.17,
+      "high_pct": 3.02,
+      "low_pct": 0.17,
+      "next_close_pct": 2.85,
+      "intraday_open_to_close_pct": 2.67,
+      "after_3d_pct": null,
+      "after_5d_pct": null,
+      "price_source": "Yahoo Finance 日足",
+      "ohlc_complete": true
+    },
     {
       "code": "9872",
       "name": "北恵",
@@ -164,7 +187,7 @@
       "low_pct": -0.39,
       "next_close_pct": 1.94,
       "intraday_open_to_close_pct": 2.07,
-      "after_3d_pct": null,
+      "after_3d_pct": 2.84,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -189,7 +212,7 @@
       "low_pct": -3.48,
       "next_close_pct": -2.63,
       "intraday_open_to_close_pct": -0.44,
-      "after_3d_pct": null,
+      "after_3d_pct": -2.77,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -214,7 +237,7 @@
       "low_pct": 10.33,
       "next_close_pct": 11.97,
       "intraday_open_to_close_pct": -0.51,
-      "after_3d_pct": null,
+      "after_3d_pct": 9.12,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -239,7 +262,7 @@
       "low_pct": -2.35,
       "next_close_pct": -1.11,
       "intraday_open_to_close_pct": 0.25,
-      "after_3d_pct": null,
+      "after_3d_pct": -1.73,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -264,7 +287,7 @@
       "low_pct": -4.17,
       "next_close_pct": -2.38,
       "intraday_open_to_close_pct": -0.74,
-      "after_3d_pct": null,
+      "after_3d_pct": 2.32,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -289,7 +312,7 @@
       "low_pct": -8.9,
       "next_close_pct": -5.93,
       "intraday_open_to_close_pct": 2.99,
-      "after_3d_pct": null,
+      "after_3d_pct": -0.23,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -314,7 +337,7 @@
       "low_pct": -6.02,
       "next_close_pct": -5.7,
       "intraday_open_to_close_pct": -3.9,
-      "after_3d_pct": null,
+      "after_3d_pct": -4.15,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -339,7 +362,7 @@
       "low_pct": -3.53,
       "next_close_pct": -1.21,
       "intraday_open_to_close_pct": -1.52,
-      "after_3d_pct": null,
+      "after_3d_pct": 3.38,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -364,7 +387,7 @@
       "low_pct": -2.11,
       "next_close_pct": -0.26,
       "intraday_open_to_close_pct": -0.92,
-      "after_3d_pct": null,
+      "after_3d_pct": 1.45,
       "after_5d_pct": null,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
@@ -440,7 +463,7 @@
       "next_close_pct": -1.78,
       "intraday_open_to_close_pct": -9.78,
       "after_3d_pct": -4.14,
-      "after_5d_pct": null,
+      "after_5d_pct": -0.59,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
     },
@@ -465,7 +488,7 @@
       "next_close_pct": 0.0,
       "intraday_open_to_close_pct": -0.36,
       "after_3d_pct": 0.0,
-      "after_5d_pct": null,
+      "after_5d_pct": 1.45,
       "price_source": "Yahoo Finance 日足",
       "ohlc_complete": true
     },
@@ -40270,5 +40293,5 @@
       "ohlc_complete": true
     }
   ],
-  "generated_at": "2026-12-31T05:55:54+09:00"
+  "generated_at": "2027-01-01T06:05:51+09:00"
 }

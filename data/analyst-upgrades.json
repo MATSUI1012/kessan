@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T06:06:53+09:00",
-  "window_start": "2026-11-01",
-  "window_end": "2027-01-01",
+  "updated_at": "2027-01-02T06:30:17+09:00",
+  "window_start": "2026-11-02",
+  "window_end": "2027-01-02",
   "description": "ニュース見出しを用いた暫定検出。原文の格付け変更・コンセンサス時系列を検証したものではない。目標株価の引き上げ単独では加点しない。",
   "records": [
     {
@@ -105,15 +105,6 @@
       "status": "確認できる上方修正記事なし"
     },
     {
-      "code": "7487",
-      "name": "小津産業",
-      "events": [],
-      "rating_upgrade_points": 0,
-      "consensus_revision_points": 0,
-      "score": 0,
-      "status": "確認できる上方修正記事なし"
-    },
-    {
       "code": "8908",
       "name": "毎日コムネット",
       "events": [],
@@ -152,6 +143,15 @@
     {
       "code": "8931",
       "name": "和田興産",
+      "events": [],
+      "rating_upgrade_points": 0,
+      "consensus_revision_points": 0,
+      "score": 0,
+      "status": "確認できる上方修正記事なし"
+    },
+    {
+      "code": "7487",
+      "name": "小津産業",
       "events": [],
       "rating_upgrade_points": 0,
       "consensus_revision_points": 0,
